@@ -1,6 +1,6 @@
 # 나만의 반복학습 AR 콘텐츠 제작 프로그램
 
-**ar-repeat-learning | v0.1 | 2026-12-16**
+**ar-repeat-learning | v0.2 | 2026-12-16**
 
 ## 1. 개발 목적
 
@@ -9,7 +9,7 @@
 ## 2. 저장소 및 배포
 
 - 저장소: https://github.com/imm-content/ar-repeat-learning
-- GitHub Pages 예정 주소: https://imm-content.github.io/ar-repeat-learning/
+- GitHub Pages 배포 주소: https://imm-content.github.io/ar-repeat-learning/
 - 배포 설정: Settings → Pages → Deploy from a branch → main → / (root) → Save
 
 ```text
@@ -103,6 +103,8 @@ flowchart TD
 |---|---|---|---|
 | 2026-12-15 | 기획 | 공통 프로그램 배포 및 개인별 스마트폰 내부 저장 방식 설계 | 설계 |
 | 2026-12-16 | v0.1 | GitHub 저장소 생성, 테스트 이미지 6장 준비, 통합 index.html 초안 및 README 작성 | 배포 및 실기기 검증 전 |
+
+| 2026-12-16 | v0.2 | PC에서 배포 화면 표시 확인. Three.js CSS3DRenderer 모듈 경로 해석 오류 발생 → import map에 three/addons/ 경로 추가 (Three.js 0.160.0 유지) | 수정 후 재배포 및 재검증 전 |
 
 향후 버전 변경 시 날짜, 수정 사항, 오류 원인, 해결 방법 및 기기별 재검증 결과를 추가한다.
 
