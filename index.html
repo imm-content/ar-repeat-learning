@@ -1,6 +1,8 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>나만의 반복학습 AR</title><style>
+<!doctype html>
+<!-- Copyright © 2026 IMM-CONTENT. All rights reserved for copyrightable original contributions. Applicable law, GitHub terms and third-party licenses remain unaffected. -->
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>테스트</title><!-- v1.2 --><style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#19374c,#071321 55%);color:#edf6ff;font:16px system-ui,sans-serif;min-height:100dvh}main{max-width:600px;margin:auto;padding:22px 16px 120px}h1{font-size:25px;margin:4px 0}h2{font-size:19px}small,.muted{color:#a9c1d3}section,.card{background:linear-gradient(145deg,#1c3a50,#102236);border:1px solid #416079;border-radius:20px;padding:18px;margin:16px 0;box-shadow:0 9px 20px #0005,inset 0 1px 0 #ffffff16}button,input{font:inherit}button{cursor:pointer;color:#fff;background:linear-gradient(#31566d,#1b344b);border:1px solid #53798e;border-radius:12px;padding:12px;min-height:46px;box-shadow:0 3px 0 #071321}button:disabled{opacity:.45;cursor:default}.primary{background:linear-gradient(145deg,#159e90,#08665f);border-color:#72d8cb;width:100%;font-weight:bold;font-size:18px;padding:18px}.hero{display:flex;align-items:center;gap:8px}.hero svg{width:115px;flex-shrink:0}.hero h2{font-size:23px}.count{display:flex;justify-content:space-between;align-items:end;margin:15px 0 8px}.count strong{font-size:30px}.bar{height:8px;background:#081725;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:#6ee7d2}.item{display:flex;align-items:center;gap:8px;border-top:1px solid #395267;padding:14px 0}.thumb{width:64px;height:64px;object-fit:contain;background:#091929;border-radius:10px}.detail{flex:1;min-width:0;text-align:left;background:none;border:0;box-shadow:none;padding:0;overflow-wrap:anywhere}.learn{background:#117e79;border-color:#72d8cb;min-width:58px}.del{background:#482c3a;border-color:#885763;color:#ffc0c5;font-size:14px;min-width:60px}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,600px);display:flex;gap:6px;background:#0b1b2cf5;border-top:1px solid #416079;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:5}.nav button{flex:1;font-size:13px;background:transparent;border:0;box-shadow:none}.nav button.active{background:#20505c;color:#9bffeb}.nav span{display:block;font-size:23px}input[type=text]{width:100%;padding:13px;background:#091929;border:1px solid #52768b;border-radius:10px;color:white;margin-top:10px}.pick{display:flex;gap:8px}.pick button{flex:1}.preview{display:block;width:100%;height:155px;object-fit:contain;background:#091929;border-radius:12px;margin:12px 0}.preview:not([src]){display:none}.placeholder{padding:25px;text-align:center;background:#091929;border:1px dashed #52768b;border-radius:12px;margin:12px 0}.preview[src]+.placeholder{display:none}#status{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;color:#b8d7e2}#ar{position:fixed;inset:0;background:#000;display:none;overflow:hidden;z-index:20}#close{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;z-index:30}#hint{position:absolute;bottom:25px;left:5%;width:90%;background:#000b;text-align:center;padding:12px;z-index:30}dialog{background:#172e43;color:white;border:1px solid #63879b;border-radius:18px;width:min(92%,480px)}dialog::backdrop{background:#000b}dialog img{width:100%;max-height:220px;object-fit:contain} [hidden]{display:none!important}progress{width:100%;accent-color:#65dfc8}
-textarea{width:100%;min-height:120px;background:#091929;color:white;border:1px solid #52768b;border-radius:10px;padding:12px;font:inherit} .notice{padding:12px;border:1px solid #ad8a52;background:#392e20;color:#ffe1a0;border-radius:12px;margin:12px 0} .step{display:flex;gap:14px;align-items:center;margin:12px 0;padding:12px;background:#0b2032;border-radius:12px}.step b{font-size:26px;color:#82e5d5;min-width:48px;text-align:center}.arrow{text-align:center;color:#82e5d5;font-size:24px}#speakAR{position:absolute;bottom:calc(85px + env(safe-area-inset-bottom));left:10%;width:80%;z-index:31;background:#117e79}#status{min-height:24px} </style></head><body><main><header><small>IMM-CONTENT · 머릿속에 남는 배움</small><h1>나만의 반복학습 AR</h1></header><div id="home"><section><div class="hero"><div><small>MY LEARNING SPACE</small><h2>오늘도 한 걸음 더</h2><small>반복하는 만큼 기억에 남습니다.</small></div><svg viewBox="0 0 120 120"><defs><linearGradient id="g"><stop stop-color="#a4fff0"/><stop offset="1" stop-color="#278b99"/></linearGradient></defs><ellipse cx="60" cy="105" rx="48" ry="9" fill="#071321" stroke="#459d9e"/><path d="M60 8 108 35 60 62 12 35Z" fill="url(#g)"/><path d="M12 35 60 62 60 102 12 75Z" fill="#287b89" stroke="#76c8ca"/><path d="M60 62 108 35 108 75 60 102Z" fill="#214c69" stroke="#76c8ca"/><path d="M72 66 96 52 M72 76 96 62 M72 86 90 75" stroke="#a7e4e5" stroke-width="3"/></svg></div><div class="count"><div><small>등록 현황</small><br><strong id="count">0</strong> / 15개</div><div id="remaining"></div></div><div class="bar"><i id="bar"></i></div><p class="muted" id="size"></p></section><section><h2>나의 학습 콘텐츠</h2><p class="muted">학습하고 싶은 콘텐츠를 선택하세요.</p><div id="list"></div><small>암기한 콘텐츠는 삭제하고 새로운 문제를 등록하세요.</small></section></div><div id="create" hidden><h2 id="formtitle">새로운 콘텐츠 제작</h2><p class="muted">사진 두 장으로 만드는 나만의 AR 학습자료</p><section><label>콘텐츠 이름<input id="name" type="text" maxlength="80" placeholder="예: 산업안전기사 취약 문제 01"></label></section><div id="picks"></div><section><h2>학습문제 음성 설정 <small>선택</small></h2><p class="muted">문자를 추출하거나 직접 입력하세요. 수식과 보기 번호는 반드시 확인하세요.</p><button id="ocr">▣ 이미지에서 문자 추출</button><p id="ocrStatus" role="status"></p><textarea id="speechText" placeholder="음성으로 읽을 문제와 보기를 입력하세요."></textarea><div class="pick"><button id="previewSpeech">▶ 음성 미리 듣기</button><button id="stopSpeech">■ 정지</button></div></section><div id="limitNotice" class="notice" hidden>최대 등록 개수(15개)에 도달했습니다. 홈에서 암기한 콘텐츠를 삭제한 후 등록해 주세요.</div><button id="save" class="primary" disabled>AR 콘텐츠 생성 및 저장</button><p class="muted">신규 또는 변경된 인지대상만 AR 인식 데이터를 생성합니다.</p></div><div id="help" hidden><section><h2>이용 안내</h2><p>사진 두 장으로 만드는 나만의 반복학습</p><div class="step"><b>01<br>▧</b><div><strong>인지대상 준비</strong><p>일상에서 반복해서 볼 수 있는 선명한 사진이나 출력물을 준비합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>02<br>▤</b><div><strong>학습문제 준비</strong><p>문제와 보기가 잘 보이도록 촬영하거나 파일을 선택합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>03<br>⊕</b><div><strong>콘텐츠 제작</strong><p>이름과 사진 두 장을 등록합니다. 음성이 필요하면 문자 추출 후 수정하고 미리 듣습니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>04<br>▣</b><div><strong>생성 및 저장</strong><p>처리가 끝나면 홈에서 썸네일과 등록 개수를 확인합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>05<br>◎</b><div><strong>AR 반복학습</strong><p>홈에서 원하는 콘텐츠의 학습 버튼을 누르고 카메라 권한을 허용한 뒤 인지대상을 비춥니다. 음성 버튼은 등록된 문자가 있을 때 사용할 수 있습니다.</p></div></div></section><section><h2>15개 순환학습</h2><div class="step"><b>↻</b><div>최대 15개 등록 → 2~3일 반복 → 암기한 문제 삭제 → 새로운 문제 등록</div></div><p>홈의 콘텐츠 이름을 누르면 확인 및 수정할 수 있습니다.</p></section><section><h2>문제가 발생하면</h2><div class="step"><b>!</b><div>진행률이 멈추면 잠시 기다리세요. 안내가 나타나면 새로고침하여 기존 목록을 확인하고 다시 등록하세요.</div></div><div class="step"><b>↻</b><div>이미지를 읽을 수 없으면 다시 선택하거나 촬영한 후 저장을 재시도하세요. 계속 실패하면 브라우저를 종료하고 다시 접속하세요.</div></div><p>카메라 오류 시 다른 카메라 앱을 종료하고 권한을 확인하세요. OCR 오류 시 직접 입력할 수 있습니다. 음성이 나오지 않으면 기기 음량과 한국어 음성 지원을 확인하세요.</p><p>비슷한 인지대상은 혼동될 수 있습니다. 반사광과 흐릿한 사진을 피하세요. 사이트 데이터 삭제 시 학습자료가 사라질 수 있으므로 원본을 보관하세요. OCR 초기 실행에는 인터넷 연결이 필요합니다.</p></section></div><progress id="progress" max="100" hidden></progress><p id="status" role="status">준비 중…</p></main><nav class="nav"><button data-page="home" class="active"><span>⌂</span>홈</button><button data-page="create"><span>⊕</span>콘텐츠 제작</button><button data-page="help"><span>ⓘ</span>이용 안내</button></nav><dialog id="dialog"></dialog><div id="ar"><button id="close">종료</button><button id="speakAR" hidden>🔊 문제 음성 듣기</button><div id="hint"></div></div><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script><script type="module">
+textarea{width:100%;min-height:160px;background:#091929;color:white;border:1px solid #52768b;border-radius:10px;padding:12px;font:inherit} .notice{padding:12px;border:1px solid #ad8a52;background:#392e20;color:#ffe1a0;border-radius:12px;margin:12px 0} .step{display:flex;gap:14px;align-items:center;margin:12px 0;padding:12px;background:#0b2032;border-radius:12px}.step b{font-size:26px;color:#82e5d5;min-width:48px;text-align:center}.arrow{text-align:center;color:#82e5d5;font-size:24px}#speakAR{position:absolute;bottom:calc(85px + env(safe-area-inset-bottom));left:10%;width:80%;z-index:31;background:#117e79}#status{min-height:24px} #cancelOCR{margin-top:8px;background:#482c3a;border-color:#885763}#ocrDiag{margin:10px 0;color:#b8d7e2;font-size:13px}#ocrDiag summary{cursor:pointer;padding:8px 0}#ocrVisuals figure{margin:10px 0}#ocrVisuals img{width:100%;display:block;background:white;border:1px solid #52768b;border-radius:8px;cursor:zoom-in}#ocrVisuals figcaption{margin:5px 0;color:#d3e9f0}#ocrZoom{width:min(96vw,1100px);max-height:90dvh;padding:10px;background:#0b2032;color:white;border:1px solid #52768b;border-radius:12px;overflow:auto}#ocrZoom img{display:block;max-width:none;min-width:100%;height:auto;margin:8px 0}#ocrZoom button{position:sticky;top:0;z-index:1}#ocrLog{white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto;background:#091929;padding:10px;border-radius:10px;font-size:12px;line-height:1.5}  .ocr-engines{display:grid;gap:8px}.ocr-engines button{width:100%;text-align:left}#paddleOCR{background:linear-gradient(145deg,#226c69,#194b56);border-color:#69b9ad;font-weight:600}.ocr-note{font-size:13px;line-height:1.45;margin:8px 0}#ocrAdvanced{margin:10px 0 12px;padding:8px 10px;border:1px solid #39566a;border-radius:9px}#ocrAdvanced>summary{color:#b8d7e2;cursor:pointer;font-size:14px}#ocrAdvanced>button{width:100%;margin:8px 0}#paddleChoice{margin:12px 0}#paddleChoice select{display:block;width:100%;background:#091929;border:1px solid #52768b;border-radius:8px;padding:10px;color:white;font:inherit;margin:8px 0}#paddleMeta{font-size:12px;line-height:1.4}#paddleFiles{margin:8px 0 12px;font-size:13px;color:#b8d7e2}#paddleFiles summary{cursor:pointer}.model-file{display:grid;gap:6px;margin:10px 0}.model-file a{color:#91ead7}.model-file input{max-width:100%;font-size:12px}#paddleClearFiles{font-size:12px;min-height:36px;padding:8px}</style></head><body><main><header><small>TEST ENVIRONMENT</small><h1>테스트</h1></header><div id="home"><section><div class="hero"><div><small>TEST ENVIRONMENT</small><h2>테스트 환경</h2><small>기능을 확인하세요.</small></div><svg viewBox="0 0 120 120"><defs><linearGradient id="g"><stop stop-color="#a4fff0"/><stop offset="1" stop-color="#278b99"/></linearGradient></defs><ellipse cx="60" cy="105" rx="48" ry="9" fill="#071321" stroke="#459d9e"/><path d="M60 8 108 35 60 62 12 35Z" fill="url(#g)"/><path d="M12 35 60 62 60 102 12 75Z" fill="#287b89" stroke="#76c8ca"/><path d="M60 62 108 35 108 75 60 102Z" fill="#214c69" stroke="#76c8ca"/><path d="M72 66 96 52 M72 76 96 62 M72 86 90 75" stroke="#a7e4e5" stroke-width="3"/></svg></div><div class="count"><div><small>등록 현황</small><br><strong id="count">0</strong> / 15개</div><div id="remaining"></div></div><div class="bar"><i id="bar"></i></div><p class="muted" id="size"></p></section><section><h2>등록 콘텐츠</h2><p class="muted">콘텐츠를 선택하세요.</p><div id="list"></div><small>필요에 따라 콘텐츠를 삭제하거나 추가하세요.</small></section></div><div id="create" hidden><h2 id="formtitle">새로운 콘텐츠 제작</h2><p class="muted">테스트 데이터를 등록하세요.</p><section><label>콘텐츠 이름<input id="name" type="text" maxlength="80" placeholder="예: 테스트 01"></label></section><div id="picks"></div><section><h2>학습문제 음성 설정 <small>선택</small></h2><p class="muted">문자를 추출하거나 직접 입력하세요. 수식과 보기 번호는 반드시 확인하세요.</p><div class="ocr-engines"><button id="paddleOCR" type="button">▣ 이미지에서 문자 추출</button></div><details id="ocrAdvanced"><summary>OCR 고급 설정</summary><label style="display:flex;align-items:center;gap:8px;margin:8px 0 12px;color:#c8dee8;font-size:14px"><input type="checkbox" id="forcePhotoOCR" style="width:18px;height:18px;accent-color:#159e90">필기·형광펜 사진 정밀 분석·복원 (자동 감지 외 강제 적용)</label><label class="ocr-note" style="display:flex;align-items:center;gap:8px;color:#c8dee8"><input type="checkbox" id="paddleCompareAll" style="width:18px;height:18px;accent-color:#159e90">전처리 이미지도 모두 비교 (선택)</label><p class="muted ocr-note">원본 이미지를 우선 인식하고 필요하면 전처리 영상과 비교합니다. 최초 실행 시 모델 다운로드가 필요합니다.</p><button id="ocr" type="button">▣ 기존 OCR (Tesseract)</button><div id="paddleChoice" hidden><label for="paddleVariant">인식 후보 변경</label><select id="paddleVariant" aria-label="음성 문자로 반영할 인식 후보"></select><p id="paddleMeta" class="muted ocr-note"></p></div><details id="paddleFiles"><summary>모델 다운로드 오류 시 (선택)</summary><p class="muted ocr-note">자동 다운로드가 안 될 때만 공식 파일 두 개를 내려받아 지정하세요. 별도 설치는 필요 없습니다.</p><div class="model-file"><a href="https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx/resolve/5c6f574b8e2230adf4287b33e736d71b9fabd28e/inference.onnx" target="_blank" rel="noopener noreferrer">inference.onnx (약 13.4MB)</a><input id="paddleLocalOnnx" type="file" accept=".onnx" aria-label="ONNX 모델 파일"></div><div class="model-file"><a href="https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx/resolve/5c6f574b8e2230adf4287b33e736d71b9fabd28e/inference.yml" target="_blank" rel="noopener noreferrer">inference.yml (문자 사전 및 설정)</a><input id="paddleLocalYaml" type="file" accept=".yml,.yaml" aria-label="YAML 모델 설정"></div><button id="paddleClearFiles" type="button">모델 파일 선택 해제</button></details></details><button id="cancelOCR" type="button" hidden>문자 추출 취소</button><p id="ocrStatus" role="status" aria-live="polite"></p><details id="ocrDiag" hidden><summary>OCR 진단 정보</summary><details id="ocrImageDetails" hidden><summary>OCR 전처리 이미지 비교</summary><p class="muted">이미지를 누르면 확대합니다. 복원 영상은 문자 추출 전용 후보이며 실제 AR 이미지는 변경하지 않습니다.</p><div id="ocrVisuals"></div></details><pre id="ocrLog" tabindex="0"></pre></details><label for="speechText">음성 문자</label><textarea id="speechText" placeholder="추출한 문자가 자동으로 표시됩니다. 직접 입력하거나 수정할 수 있습니다."></textarea><div class="pick"><button id="previewSpeech">▶ 음성 미리 듣기</button><button id="stopSpeech">■ 정지</button></div></section><div id="limitNotice" class="notice" hidden>최대 등록 개수(15개)에 도달했습니다. 홈에서 콘텐츠를 삭제한 후 등록해 주세요.</div><button id="save" class="primary" disabled>AR 콘텐츠 생성 및 저장</button><p class="muted">신규 또는 변경된 인지대상만 AR 인식 데이터를 생성합니다.</p></div><div id="help" hidden><section><h2>이용 안내</h2><p>기능 테스트 안내</p><div class="step"><b>01<br>▧</b><div><strong>인지대상 준비</strong><p>선명한 사진이나 출력물을 준비합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>02<br>▤</b><div><strong>학습문제 준비</strong><p>문제와 보기가 잘 보이도록 촬영하거나 파일을 선택합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>03<br>⊕</b><div><strong>콘텐츠 제작</strong><p>이름과 사진 두 장을 등록합니다. 음성이 필요하면 문자 추출 후 수정하고 미리 듣습니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>04<br>▣</b><div><strong>생성 및 저장</strong><p>처리가 끝나면 홈에서 썸네일과 등록 개수를 확인합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>05<br>◎</b><div><strong>AR 실행</strong><p>홈에서 원하는 콘텐츠의 학습 버튼을 누르고 카메라 권한을 허용한 뒤 인지대상을 비춥니다. 음성 버튼은 등록된 문자가 있을 때 사용할 수 있습니다.</p></div></div></section><section><h2>등록 관리</h2><div class="step"><b>↻</b><div>최대 15개 등록 가능. 필요에 따라 삭제 및 추가하세요.</div></div><p>홈의 콘텐츠 이름을 누르면 확인 및 수정할 수 있습니다.</p></section><section><h2>문제가 발생하면</h2><div class="step"><b>!</b><div>진행률이 멈추면 잠시 기다리세요. 안내가 나타나면 새로고침하여 기존 목록을 확인하고 다시 등록하세요.</div></div><div class="step"><b>↻</b><div>이미지를 읽을 수 없으면 다시 선택하거나 촬영한 후 저장을 재시도하세요. 계속 실패하면 브라우저를 종료하고 다시 접속하세요.</div></div><p>카메라 오류 시 다른 카메라 앱을 종료하고 권한을 확인하세요. OCR은 원본의 글자 위치를 분석하고 필요한 줄을 다시 읽습니다. 완료 안내가 표시되어도 원본과 비교하세요. 오류 시 진단 정보를 펼쳐 확인하거나 직접 입력할 수 있습니다. 음성이 나오지 않으면 기기 음량과 한국어 음성 지원을 확인하세요.</p><p>비슷한 인지대상은 혼동될 수 있습니다. 반사광과 흐릿한 사진을 피하세요. 사이트 데이터 삭제 시 학습자료가 사라질 수 있으므로 원본을 보관하세요. OCR 초기 실행에는 인터넷 연결이 필요합니다. 사진 정밀 모드는 별도 한글 모델을 내려받을 수 있으며, 실패하면 기본 OCR로 계속합니다. [이미지에서 문자 추출]을 누르면 PaddleOCR가 원본을 먼저 읽고 인식된 문자를 음성 문자란에 표시합니다. 원본과 대조하여 필요한 부분을 수정한 뒤 미리 들으세요. 다른 영상 비교, 필기 사진 정밀 분석, 기존 OCR(Tesseract)은 OCR 고급 설정에서 사용할 수 있습니다.</p></section></div><progress id="progress" max="100" hidden></progress><p id="status" role="status">준비 중…</p></main><dialog id="ocrZoom"><button type="button" id="ocrZoomClose">닫기</button><img id="ocrZoomImage" alt="OCR 전처리 이미지 확대"></dialog><nav class="nav"><button data-page="home" class="active"><span>⌂</span>홈</button><button data-page="create"><span>⊕</span>콘텐츠 제작</button><button data-page="help"><span>ⓘ</span>이용 안내</button></nav><dialog id="dialog"></dialog><div id="ar"><button id="close">종료</button><button id="speakAR" hidden>🔊 문제 음성 듣기</button><div id="hint"></div></div><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script><script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 import {MindARThree} from 'https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-three.prod.js';
 import {Compiler} from 'https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image.prod.js';
@@ -10,15 +12,1643 @@ function cancelSpeech(){if('speechSynthesis' in window)speechSynthesis.cancel();
 $('previewSpeech').onclick=()=>speak($('speechText').value);$('stopSpeech').onclick=cancelSpeech;
 $('speakAR').onclick=()=>{if(speaking){cancelSpeech();return}if(!activeRecord?.speechText)return;speaking=true;$('speakAR').textContent='■ 음성 정지';speak(activeRecord.speechText,()=>{speaking=false;$('speakAR').textContent='🔊 문제 음성 듣기'})};
 let ocrLoad;function loadOCR(){if(!ocrLoad)ocrLoad=new Promise((resolve,reject)=>{const el=document.createElement('script');el.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';el.onload=()=>resolve(window.Tesseract);el.onerror=()=>{el.remove();ocrLoad=null;reject(Error('OCR 라이브러리 다운로드 실패'))};document.head.append(el)});return ocrLoad}
-async function ocrCanvas(blob){const im=await image(blob),c=document.createElement('canvas');const w=im.naturalWidth,h=im.naturalHeight,scale=Math.min(3,2200/Math.max(w,h));c.width=Math.round(w*scale)+32;c.height=Math.round(h*scale)+32;const ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(im,16,16,c.width-32,c.height-32);const d=ctx.getImageData(0,0,c.width,c.height);for(let i=0;i<d.data.length;i+=4){const v=Math.max(0,Math.min(255,(.299*d.data[i]+.587*d.data[i+1]+.114*d.data[i+2]-128)*1.25+128));d.data[i]=d.data[i+1]=d.data[i+2]=v}ctx.putImageData(d,0,0);im.src='';return c}
-// Conservative Korean spacing: join only known complete words split by OCR.
-const spacingWords=['동물의','이름은','무엇입니까','무엇인가요','무엇인가','다음','중에서','올바른','올바르지','않은','해당하는','안전관리','산업안전','작업장','보호구','설명으로','적절한','적절하지','보이는'];
-function repairSpacing(line){for(const word of spacingWords){const pattern=[...word].join('[ \\t]*');line=line.replace(new RegExp('(^|[^가-힣])('+pattern+')(?=$|[^가-힣])','g'),(_,prefix)=>prefix+word)}return line}
-function cleanOCR(text){const lines=text.split(/\r?\n/).map(x=>repairSpacing(x.trim())).filter(Boolean);const marker=/^([①②③④⑤]|[1-5][.)]|[0Oㅇ][)]|@)\s*(\S.*)$/;let repaired=false;for(let i=1;i+3<lines.length;i++){const group=lines.slice(i,i+4).map(x=>x.match(marker));if(!group.every(Boolean)||!/[?？]\s*$/.test(lines[i-1])|| (i+4<lines.length&&marker.test(lines[i+4])))continue;const nums=group.map(m=>{const n='①②③④⑤'.indexOf(m[1]);return n>=0?n+1:/^[1-5]/.test(m[1])?Number(m[1][0]):0});if(!nums.some(Boolean)||!nums.every((n,j)=>!n||n===j+1))continue;group.forEach((m,j)=>{if(!nums[j])repaired=true;lines[i+j]='①②③④'[j]+' '+m[2]});i+=3}return {text:lines.map(x=>x.replace(/^([1-5])[.)]\s+/,(_,n)=>'①②③④⑤'[Number(n)-1]+' ')).join('\n'),repaired}}
-function speechForTTS(text){return text.split(/\r?\n/).map(line=>{const m=line.trim().match(/^([①②③④⑤]|[1-5][.)])\s*(.+)$/);if(!m)return line.trim();const n='①②③④⑤'.indexOf(m[1]);return (n>=0?n+1:Number(m[1][0]))+'번, '+m[2]+(/[.!?。！？]$/.test(m[2])?'':'.')}).join('\n')}
-$('ocr').onclick=async()=>{if(busy||ocrBusy)return;if(!draft.question){$('ocrStatus').textContent='학습문제 이미지를 먼저 선택하세요.';return}if($('speechText').value.trim()&&!confirm('기존 음성 문자를 새 추출 결과로 교체할까요?'))return;ocrBusy=true;busy=true;update();let worker,n;try{$('ocrStatus').textContent='OCR 준비 중… (최초 다운로드는 시간이 걸립니다)';const T=await loadOCR();const source=draft.question;n={canvas:await ocrCanvas(source)};worker=await T.createWorker('kor+eng',1,{logger:m=>{$('ocrStatus').textContent='문자 추출: '+m.status+' '+Math.round((m.progress||0)*100)+'%'}});await worker.setParameters({tessedit_pageseg_mode:'6',preserve_interword_spaces:'0'});const result=await worker.recognize(n.canvas);if(draft.question!==source)throw Error('학습문제 이미지가 변경되었습니다.');const cleaned=cleanOCR(result.data.text);$('speechText').value=cleaned.text;$('ocrStatus').textContent=cleaned.repaired?'추출 완료. 보기 번호를 추정 보정했습니다. 원본과 반드시 비교하세요.':'추출 완료. 문제와 보기, 띄어쓰기, 수식을 확인하고 수정하세요.'}catch(e){$('ocrStatus').textContent='문자 추출 실패. 다시 시도하거나 직접 입력하세요. '+describe(e)}finally{if(worker)try{await worker.terminate()}catch{}if(n)n.canvas.width=n.canvas.height=1;ocrBusy=false;busy=false;update()}};
+// Generic image-only layout analysis (no expected answer text).
+const median=a=>{const b=a.filter(Number.isFinite).sort((a,b)=>a-b);return b.length?b[Math.floor(b.length/2)]:0};
+function runs(n,active,bridge=0){const a=[];let start=-1,last=-1;for(let i=0;i<n;i++){if(active(i)){if(start<0)start=i;else if(i-last>bridge+1){a.push([start,last+1]);start=i}last=i}}if(start>=0)a.push([start,last+1]);return a}
+function threshold(gray){const h=new Uint32Array(256);for(const v of gray)h[v]++;let sum=0;for(let i=0;i<256;i++)sum+=i*h[i];let n=0,s=0,score=-1,t=128;for(let i=0;i<256;i++){n+=h[i];s+=i*h[i];if(!n||n===gray.length)continue;const d=s/n-(sum-s)/(gray.length-n),q=n*(gray.length-n)*d*d;if(q>score){score=q;t=i}}return Math.min(205,Math.max(70,t+9))}
+function analyzeLayout(gray,w,h){
+ const t=threshold(gray),mask=Uint8Array.from(gray,v=>+(v<t));
+ const longRows=[];for(let y=0;y<h;y++){let best=null;for(const [a,b] of runs(w,x=>mask[y*w+x],Math.max(1,Math.round(w*.002))))if(b-a>w*.48&&(!best||b-a>best[1]-best[0]))best=[a,b];if(best)longRows.push({y,a:best[0],b:best[1]})}
+ // Collapse adjacent dark rows; reject thick image areas and bound worst-case work.
+ const stripes=[];for(let i=0;i<longRows.length;){let j=i+1;while(j<longRows.length&&longRows[j].y<=longRows[j-1].y+1)j++;if(j-i<=Math.max(6,h*.025)){stripes.push(longRows[i]);if(j-i>1)stripes.push(longRows[j-1]);}i=j}
+ longRows.length=0;if(stripes.length<=60)longRows.push(...stripes);
+ let frame=null,area=0;
+ // Only a pair of long, aligned horizontal lines with actual side boundaries is a frame.
+ for(let i=0;i<longRows.length;i++){const p=longRows[i];for(let j=i+1;j<longRows.length;j++){const q=longRows[j],hh=q.y-p.y,ww=Math.min(p.b,q.b)-Math.max(p.a,q.a);if(hh<h*.13||ww<w*.45||Math.abs(p.a-q.a)>w*.018||Math.abs(p.b-q.b)>w*.018||hh*ww<=area)continue;
+ let left=0,right=0;const tol=Math.max(2,Math.round(w*.004));for(let y=p.y+1;y<q.y;y++){let l=0,r=0;for(let z=-tol;z<=tol;z++){let x=Math.round((p.a+q.a)/2)+z;if(x>=0&&x<w)l|=mask[y*w+x];x=Math.round((p.b+q.b)/2)-1+z;if(x>=0&&x<w)r|=mask[y*w+x]}left+=l;right+=r}if(left/hh<.72||right/hh<.72)continue;
+ frame={x0:Math.max(p.a,q.a)+tol,y0:p.y+Math.max(2,Math.round(h*.005)),x1:Math.min(p.b,q.b)-tol,y1:q.y-Math.max(1,Math.round(h*.005))};area=hh*ww}}
+ // Reject frame cropping if much other ink exists outside it (except frame strokes).
+ if(frame){let outer=0,inner=0;const d=Math.max(4,Math.round(Math.max(w,h)*.012));for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(mask[y*w+x]){if(x>=frame.x0&&x<frame.x1&&y>=frame.y0&&y<frame.y1)inner++;else if(x<frame.x0-d||x>=frame.x1+d||y<frame.y0-d||y>=frame.y1+d)outer++}if(outer>Math.max(20,inner*.06))frame=null}
+ const box=frame||{x0:0,y0:0,x1:w,y1:h};const bw=box.x1-box.x0,bh=box.y1-box.y0;
+ const projection=new Uint32Array(bh),rules=[];
+ for(let y=box.y0;y<box.y1;y++){let count=0;for(let x=box.x0;x<box.x1;x++)count+=mask[y*w+x];projection[y-box.y0]=count}
+ // Ignore a thin separator spanning most of a confirmed frame for row detection only.
+ if(frame){for(const [a,b] of runs(bh,i=>projection[i]>bw*.78)){if(b-a<=Math.max(3,bh*.025)){for(let i=a;i<b;i++)projection[i]=0;rules.push([a+box.y0,b+box.y0])}}}
+ const bands=runs(bh,i=>projection[i]>=Math.max(2,Math.round(bw*.002)),1);
+ const rows=[];
+ for(const [a,b] of bands){const y0=a+box.y0,y1=b+box.y0;if(b-a<2)continue;const cols=new Uint32Array(bw);
+ for(let y=y0;y<y1;y++)for(let x=box.x0;x<box.x1;x++)cols[x-box.x0]+=mask[y*w+x];
+ const xs=runs(bw,i=>cols[i]>0,0).map(([l,r])=>[l+box.x0,r+box.x0]);if(!xs.length)continue;
+ const x0=xs[0][0],x1=xs.at(-1)[1],hh=y1-y0;
+ rows.push({x0,y0,x1,y1,h:hh,xs});}
+ const typical=median(rows.map(r=>r.h));const good=rows.filter(r=>r.h>=Math.max(3,typical*.40)&&r.h<=typical*2.2&&r.x1-r.x0>=r.h*.5);
+ for(const r of good){const first=r.xs[0],next=r.xs[1];if(!next)continue;const [a,b]=first,ww=b-a,hh=r.h,g=next[0]-b;if(ww/hh<.48||ww/hh>1.4||g<hh*.22)continue;
+ // Check a real dark outer circular rim in angular sectors, not the OCR string.
+ let covered=0;for(let j=0;j<16;j++){const angle=2*Math.PI*j/16;let ok=false;for(const rad of [.70,.80,.90,.98]){const x=Math.round((a+b-1)/2+Math.cos(angle)*(ww-1)/2*rad),y=Math.round((r.y0+r.y1-1)/2+Math.sin(angle)*(hh-1)/2*rad);if(mask[y*w+x])ok=true}covered+=+ok}
+ if(covered>=12)r.ring={x0:a,x1:b,bodyX:next[0],coverage:covered,gap:g};}
+ const candidates=good.map((r,i)=>r.ring?i:-1).filter(i=>i>=0);let choices=[];
+ if(candidates.length>=2&&candidates.length<=8&&candidates[0]>0){const ref=good[candidates[0]],aligned=candidates.every(i=>Math.abs(good[i].x0-ref.x0)<typical*.65&&Math.abs(good[i].ring.bodyX-ref.ring.bodyX)<typical*.75);
+ // Continuation lines must be indented into body. Avoid interpreting question text or a table as options.
+ const tail=good.slice(candidates[0]);const safe=tail.every(r=>r.ring||r.x0>=ref.ring.bodyX-typical*.25);
+ if(aligned&&safe)choices=candidates;}
+ const multiColumn=good.some(r=>r.xs.some((x,i)=>i>0&&x[0]-r.xs[i-1][1]>typical*4));
+ const reliable=(!!frame||choices.length>=2)&&good.length>=1&&good.length<=24&&good.length===rows.length&&typical>=5&&!multiColumn;
+ return {w,h,threshold:t,frame,box,rules,rows:good,choices,typical,reliable};
+}
 
-function openDB(){return new Promise((resolve,reject)=>{const r=indexedDB.open('ar-repeat-learning',1);r.onupgradeneeded=()=>r.result.createObjectStore('content');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+// v0.5 photo branch: independent image variants; no lexical dictionary or expected question.
+// A tile upper percentile estimates paper tone, then interpolation removes gradual shading.
+// Selective color variant lifts colored red/yellow/green pen/highlighter while blue ink remains.
+function paperVariants(rgba,w,h){
+ const n=w*h,lum=new Uint8Array(n),color=new Uint8Array(n);
+ let sat=0;for(let i=0,j=0;i<n;i++,j+=4){const r=rgba[j],g=rgba[j+1],b=rgba[j+2],l=Math.round(.299*r+.587*g+.114*b),hi=Math.max(r,g,b),lo=Math.min(r,g,b);lum[i]=l;
+  const chroma=hi-lo;const warm=r-b>15&&(r>=g-12||g-b>20),green=g-r>12&&g-b>12;
+  color[i]=(chroma>21&&(warm||green))?Math.round(l+.92*(hi-l)):l;if(chroma>22)sat++}
+ const step=Math.max(24,Math.round(Math.min(w,h)/9)),nx=Math.ceil(w/step),ny=Math.ceil(h/step);
+ function flatten(input,boost){
+  const grid=new Float32Array(nx*ny),hist=new Uint32Array(256);
+  for(let gy=0;gy<ny;gy++)for(let gx=0;gx<nx;gx++){
+   const x0=Math.max(0,gx*step-Math.floor(step/3)),x1=Math.min(w,(gx+1)*step+Math.floor(step/3)),y0=Math.max(0,gy*step-Math.floor(step/3)),y1=Math.min(h,(gy+1)*step+Math.floor(step/3));hist.fill(0);let count=0;
+   for(let y=y0;y<y1;y+=2)for(let x=x0;x<x1;x+=2){hist[input[y*w+x]]++;count++}
+   let c=0,v=255;for(let a=255;a>=0;a--){c+=hist[a];if(c>=count*.18){v=a;break}}
+   grid[gy*nx+gx]=Math.max(35,v);
+  }
+  const out=new Uint8Array(n);
+  for(let y=0;y<h;y++){const z=Math.max(0,Math.min(ny-1,(y+.5)/step-.5)),a=Math.floor(z),b=Math.min(ny-1,a+1),fy=z-a;
+    for(let x=0;x<w;x++){const z2=Math.max(0,Math.min(nx-1,(x+.5)/step-.5)),c=Math.floor(z2),d=Math.min(nx-1,c+1),fx=z2-c;
+      const bg=(grid[a*nx+c]*(1-fx)+grid[a*nx+d]*fx)*(1-fy)+(grid[b*nx+c]*(1-fx)+grid[b*nx+d]*fx)*fy;
+      const v=input[y*w+x],dark=(bg-v)*boost*255/Math.max(100,bg);out[y*w+x]=Math.max(0,Math.min(255,Math.round(255-dark)));
+    }
+  }return out;
+ }
+ return {normal:flatten(lum,1.28),color:flatten(color,1.4),sat:sat/n};
+}
+// Image-only robust row extraction for photos. Ignore sparse bleed/pen strokes in row detection
+// but keep padded row crops. No deletion of pixels on original stored image.
+function analyzePhotoLayout(gray,w,h){
+ const t=threshold(gray),cut=Math.min(222,Math.max(t,170));
+ const mask=Uint8Array.from(gray,v=>+(v<cut)),proj=new Uint32Array(h);
+ for(let y=0;y<h;y++){let c=0;for(let x=0;x<w;x++)c+=mask[y*w+x];proj[y]=c;}
+ const max=Math.max(...proj),min=Math.max(3,Math.round(w*.008),Math.round(max*.065));
+ const bands=runs(h,y=>proj[y]>=min,Math.max(1,Math.round(h*.003)));
+ const coarse=bands.map(([y0,y1])=>({y0,y1,h:y1-y0})).filter(r=>r.h>=Math.max(3,h*.009));
+ const typical=median(coarse.filter(r=>r.h>=h*.017).map(r=>r.h))||median(coarse.map(r=>r.h));
+ const rows=[];
+ // Split a merged tall band at sustained low ink density; handwritten loops/underlines
+ // often bridge two printed rows. Keep original/whole candidates for anything ambiguous.
+ const divided=[];
+ for(const r of coarse){
+  if(r.h<=typical*1.65){divided.push(r);continue;}
+  let peak=0;for(let y=r.y0;y<r.y1;y++)peak=Math.max(peak,proj[y]);
+  const high=runs(r.h,i=>proj[r.y0+i]>=Math.max(min,peak*.28),Math.max(1,Math.round(typical*.055))).map(([a,b])=>({y0:r.y0+a,y1:r.y0+b,h:b-a})).filter(q=>q.h>=typical*.43);
+  if(high.length>=2)divided.push(...high);else divided.push(r);
+ }
+ for(const r of divided){
+  if(r.h<Math.max(4,typical*.27))continue;
+  const cols=new Uint32Array(w);let ink=0;for(let y=r.y0;y<r.y1;y++)for(let x=0;x<w;x++)if(mask[y*w+x]){cols[x]++;ink++}
+  const xs=runs(w,x=>cols[x]>=Math.max(1,Math.round(r.h*.055)),0);
+  if(!xs.length)continue;const x0=xs[0][0],x1=xs.at(-1)[1];
+  if(x1-x0<Math.max(r.h*.9,typical*1.1)||ink<typical*typical*.06)continue;
+  rows.push({...r,x0,x1,xs,ink});
+ }
+ // Find the circled marker independently of text-height projection using a weaker mask and
+ // a bounded ellipse score around the first ink group. Bodies never include the marker crop.
+ for(const r of rows){
+  const windows=runs(w,x=>{let k=0;for(let y=r.y0;y<r.y1;y++)if(gray[y*w+x]<230)k++;return k>=Math.max(2,r.h*.08)},0);
+  const first=windows.find(v=>v[1]>=r.x0-r.h*.4&&v[0]<r.x0+r.h*.45);
+  if(!first)continue;
+  const start=first[0],h0=Math.min(r.h,typical*1.3);
+  // Initial marker can be split into pieces; bridge only small internal gaps, not marker/body gap.
+  let end=first[1];for(const p of windows){if(p[0]<end)continue;if(p[0]-end<=h0*.105&&p[1]-start<=h0*1.18)end=p[1];else break}
+  const next=windows.find(p=>p[0]>=end&&p[0]-end>=h0*.10);
+  if(!next||end-start<h0*.34||end-start>h0*1.24||next[0]-end>h0*1.15)continue;
+  let top=r.y1,bottom=r.y0;
+  for(let y=Math.max(0,r.y0-Math.round(h0*.16));y<Math.min(h,r.y1+Math.round(h0*.16));y++){
+   let c=0;for(let x=start;x<end;x++)if(gray[y*w+x]<230)c++;
+   if(c>=Math.max(2,(end-start)*.07)){top=Math.min(top,y);bottom=Math.max(bottom,y+1)}
+  }
+  if(bottom<=top|| (end-start)/(bottom-top)<.50||(end-start)/(bottom-top)>1.5)continue;
+  let covered=0;const cx=(start+end-1)/2,cy=(top+bottom-1)/2,rx=(end-start-1)/2,ry=(bottom-top-1)/2;
+  for(let j=0;j<24;j++){const a=2*Math.PI*j/24;let yes=false;for(const rr of [.69,.80,.9,1,1.08]){const x=Math.round(cx+Math.cos(a)*rx*rr),y=Math.round(cy+Math.sin(a)*ry*rr);if(x>=0&&y>=0&&x<w&&y<h&&gray[y*w+x]<230){yes=true;break}}covered+=+yes}
+  if(covered>=16)r.ring={x0:start,x1:end,bodyX:next[0],coverage:covered,gap:next[0]-end};
+ }
+ // Search one aligned, consecutive run of marker rows. Stop at independently aligned text after
+ // the last option, so concept heading/explanation are new lines rather than appended to option 4.
+ let choices=[],tailStart=rows.length;
+ const possible=rows.map((r,i)=>r.ring?i:-1).filter(i=>i>=0);
+ for(let j=0;j<possible.length;j++){
+  const seq=[possible[j]],ref=rows[seq[0]];
+  if(!seq[0])continue;
+  for(let k=j+1;k<possible.length;k++){
+   const i=possible[k],prev=seq.at(-1),r=rows[i];if(i-prev>4||Math.abs(r.ring.x0-ref.ring.x0)>typical*.47||Math.abs(r.ring.bodyX-ref.ring.bodyX)>typical*.65)break;
+   if(rows.slice(prev+1,i).some(q=>q.x0<ref.ring.bodyX-typical*.26))break;seq.push(i);
+  }
+  if(seq.length>=2&&seq.length<=8&&seq.length>choices.length)choices=seq;
+ }
+ if(choices.length){const last=choices.at(-1),ref=rows[choices[0]];
+  for(let i=last+1;i<rows.length;i++){
+    const gap=rows[i].y0-rows[i-1].y1;
+    if(rows[i].x0<ref.ring.bodyX-typical*.27||gap>typical*1.12){tailStart=i;break}
+  }
+ }
+ const multiColumn=rows.slice(0,tailStart).filter(r=>r.xs.some((x,i)=>i>0&&x[0]-r.xs[i-1][1]>typical*5)).length>=2;
+ const reliable=rows.length>=2&&rows.length<=24&&typical>=5&&!multiColumn;
+ return {w,h,threshold:cut,frame:null,box:{x0:0,y0:0,x1:w,y1:h},rows,choices,typical,reliable,tailStart,photo:true};
+}
+function photoLayoutScore(l){
+ const sizes=l.rows.map(r=>r.h/l.typical),noise=sizes.filter(x=>x<.55||x>1.6).length;
+ return (l.reliable?25:0)+l.choices.length*12-noise*9-(l.rows.length>24?25:0)+(l.tailStart<l.rows.length?2:0);
+}
+// Leading reverse-color text block (e.g. white text on colored rectangle).
+function reverseLabelBox(gray,w,r,t){
+ const hh=r.y1-r.y0;if(hh<8)return null;
+ const maxX=Math.min(r.x1,r.x0+Math.round(hh*6));
+ const counts=new Uint16Array(maxX-r.x0);
+ for(let y=r.y0;y<r.y1;y++)for(let x=r.x0;x<maxX;x++)if(gray[y*w+x]<t)counts[x-r.x0]++;
+ const bands=runs(counts.length,x=>counts[x]>=hh*.45,Math.max(1,Math.round(hh*.13)));
+ const leading=bands.find(p=>p[0]<=hh*.24&&p[1]-p[0]>=hh*1.25&&p[1]-p[0]<=hh*5);
+ if(!leading)return null;
+ const x0=r.x0+leading[0],x1=r.x0+leading[1];
+ let ink=0;for(let i=leading[0];i<leading[1];i++)ink+=counts[i];if(ink/((x1-x0)*hh)<.50)return null;
+ // Body begins after a visible gap. If absent do not split the line.
+ const body=r.xs.find(p=>p[0]>=x1+hh*.12);
+ if(!body||body[0]-x1>hh*1.3||r.x1-body[0]<hh*.8)return null;
+ const pad=Math.max(1,Math.round(hh*.055));
+ return {label:{x0:x0+pad,x1:x1-pad,y0:r.y0+pad,y1:r.y1-pad},body:{x0:body[0],x1:r.x1,y0:r.y0,y1:r.y1}};
+}
+// Split long photo rows only on reliable blank gaps. Never split formulas blindly: used as an
+// extra OCR candidate, original whole/line candidate remains. Bound to <=4 chunks.
+function photoChunks(gray,w,r,body,t){
+ const h=r.h;if(r.x1-body<h*12)return [];
+ const n=r.x1-body,cols=new Uint16Array(n);
+ for(let y=r.y0;y<r.y1;y++)for(let x=body;x<r.x1;x++)if(gray[y*w+x]<t)cols[x-body]++;
+ const spans=runs(n,x=>cols[x]>=Math.max(1,Math.round(h*.055)));
+ const gaps=[];for(let i=1;i<spans.length;i++){const a=spans[i-1][1],b=spans[i][0];if(b-a>=h*.25)gaps.push({a,b,mid:body+Math.floor((a+b)/2),size:b-a})}
+ const cuts=[];let last=body;
+ while(r.x1-last>h*12&&cuts.length<3){const g=gaps.filter(x=>x.mid-last>h*5&&x.mid-last<h*12&&r.x1-x.mid>h*3).sort((a,b)=>(b.size-a.size)-.12*(Math.abs(b.mid-last-h*8)-Math.abs(a.mid-last-h*8)))[0];if(!g)break;cuts.push(g.mid);last=g.mid}
+ if(!cuts.length)return [];
+ const all=[body,...cuts,r.x1];return all.slice(0,-1).map((x,i)=>({x0:x,x1:all[i+1],y0:r.y0,y1:r.y1}));
+}
+
+// OCR v0.6 – clean-image v0.4 path retained; v0.5 photo layout + detail recognition.
+// v0.6: optional photo detail only. Coordinates and pixels—not exam vocabulary.
+// Detect ink outside the printed row and localized changes between two color variants.
+function photoMarkRegions(ac,r,body,typical){
+ const w=ac.canvas.width,h=ac.canvas.height,gh=Math.max(5,Math.min(r.h,typical)),step=Math.max(3,Math.round(gh*.48)),edge=Math.round(gh*.42);
+ const a=Math.max(0,body),b=Math.min(w,r.x1),bands=[];
+ for(let x0=a;x0<b;x0+=step){
+  const x1=Math.min(b,x0+step);let ext=0,en=0,diff=0,dn=0;
+  for(let y=Math.max(0,r.y0-edge);y<Math.min(h,r.y1+edge);y+=2)for(let x=x0;x<x1;x+=2){
+   const i=y*w+x;if(y<r.y0||y>=r.y1){en++;if(ac.gray[i]<218)ext++}
+   else {dn++;if(ac.otherGray&&Math.abs(ac.gray[i]-ac.otherGray[i])>=24)diff++}
+  }
+  if(ext/Math.max(1,en)>.065||diff/Math.max(1,dn)>.085)bands.push([x0,x1]);
+ }
+ const merged=[];for(const [a,b] of bands){if(merged.length&&a-merged.at(-1)[1]<=step)merged.at(-1)[1]=b;else merged.push([a,b])}
+ return merged.filter(([a,b])=>b-a>=step*1.5).map(([x0,x1])=>({x0,x1}));
+}
+// A local, soft adaptive threshold (integral mean/variance) suppresses weak pencil/background.
+// Two independently processed variants: dark-ink contrast and local adaptive threshold.
+// Never eliminate lines/circles geometrically through printed glyphs; original row remains.
+function photoDetailRaster(gray,w,h,b,glyph,mode){
+ const sw=b.x1-b.x0,sh=b.y1-b.y0,out=new Uint8Array(sw*sh),stride=sw+1;
+ if(sw<2||sh<2)return out;
+ const ii=new Float64Array((sw+1)*(sh+1)),sq=new Float64Array(ii.length);
+ for(let y=1;y<=sh;y++){let s=0,q=0;for(let x=1;x<=sw;x++){const v=gray[(b.y0+y-1)*w+b.x0+x-1];s+=v;q+=v*v;const i=y*stride+x;ii[i]=ii[i-stride]+s;sq[i]=sq[i-stride]+q}}
+ const radius=Math.max(3,Math.round(glyph*.42)),clamp=(v,a,z)=>Math.max(a,Math.min(z,v));
+ const rect=(m,a,c,d,e)=>m[e*stride+d]-m[c*stride+d]-m[e*stride+a]+m[c*stride+a];
+ // robust low-percentile estimate per row: light printed fonts remain eligible.
+ const hist=new Uint32Array(256);for(let y=b.y0;y<b.y1;y++)for(let x=b.x0;x<b.x1;x++)hist[gray[y*w+x]]++;
+ let n=0,p=0;for(;p<255;p++){n+=hist[p];if(n>=sw*sh*.13)break}
+ const strong=clamp(p+55,112,205);
+ for(let y=0;y<sh;y++)for(let x=0;x<sw;x++){
+  const a=Math.max(0,x-radius),c=Math.max(0,y-radius),d=Math.min(sw,x+radius+1),e=Math.min(sh,y+radius+1),n=(d-a)*(e-c),mean=rect(ii,a,c,d,e)/n,sd=Math.sqrt(Math.max(0,rect(sq,a,c,d,e)/n-mean*mean));
+  const v=gray[(b.y0+y)*w+b.x0+x];let z;
+  if(mode===0){
+   const cut=clamp(Math.min(strong,mean-10),93,208);
+   z=180+(v-cut)*2.1;
+  }else{
+   const cut=clamp(mean*(1+.22*(sd/128-1)),88,218);
+   z=128+(v-cut)*3.1;
+  }
+  out[y*sw+x]=Math.round(clamp(z,0,255));
+ }return out;
+}
+function photoDetailPre(ac,box,r,mode){
+ const b={x0:Math.max(0,Math.floor(box.x0)),x1:Math.min(ac.canvas.width,Math.ceil(box.x1)),y0:Math.max(0,Math.floor(box.y0)),y1:Math.min(ac.canvas.height,Math.ceil(box.y1))};
+ // Prefer color-suppressed ink for the dark-ink pass, selected normalized luminance
+ // for the adaptive pass. Both derive from the image, not a text correction model.
+ const gray=mode===0&&ac.restoredGray?ac.restoredGray:(mode===0&&ac.photoKey!=='color'&&ac.otherGray)?ac.otherGray:ac.gray;
+ const local=grayCanvas(photoDetailRaster(gray,ac.canvas.width,ac.canvas.height,b,r.h,mode),b.x1-b.x0,b.y1-b.y0);
+ try{const pre=cropOCR(local,{x0:0,y0:0,x1:local.width,y1:local.height},{scale:Math.min(6,Math.max(1,88/r.h)),pad:28});return {...pre,box:b};}finally{freeCanvas(local)}
+}
+// Save word-to-source-coordinate evidence only when the returned word sequence
+// exactly matches the OCR text, so substitutions cannot drift to a different word.
+function photoWordEvidence(data,pre,raw,wordList){
+ if(!pre)return null;
+ const words=(wordList||getWords(data||{})).filter(w=>w.bbox&&w.text?.trim()).sort((a,b)=>a.bbox.x0-b.bbox.x0);
+ if(!words.length||words.map(w=>compactText(w.text)).join('')!==compactText(raw))return null;
+ let pos=0;const sx=x=>pre.box.x0+(x-pre.pad)/pre.kx,sy=y=>pre.box.y0+(y-pre.pad)/pre.ky;
+ const out=words.map(w=>{const text=compactText(w.text),start=pos;pos+=text.length;return {text,start,end:pos,x0:sx(w.bbox.x0),x1:sx(w.bbox.x1),y0:sy(w.bbox.y0),y1:sy(w.bbox.y1),confidence:Number(w.confidence)||0}});
+ return out.every((z,i)=>z.x1>z.x0&&z.y1>z.y0&&(!i||z.x0>=out[i-1].x0))?out:null;
+}
+function photoProse(s){
+ const chars=compactText(s),ko=(chars.match(/[가-힣]/g)||[]).length;
+ return ko>=5&&ko/Math.max(1,chars.length)>=.75&&!/[A-Za-z]{2,}|[=×÷√∑±≤≥^]|\d{2,}|\d[.,]\d/.test(s);
+}
+function photoLocalPlans(x,marks,layout){
+ if(!photoProse(x.text))return [];
+ const key=compactText(x.text);
+ const matches=x.list.filter(c=>c.evidence&&compactText(c.text)===key).sort((a,b)=>b.evidence.length-a.evidence.length||b.confidence-a.confidence);
+ const ev=matches[0]?.evidence;if(!ev||ev.length<3)return [];
+ const h=x.r.h,marked=i=>marks.some(m=>ev[i].x1>=m.x0-h*.14&&ev[i].x0<=m.x1+h*.14);
+ const disputed=i=>x.list.some(c=>c.evidence&&compactText(c.text)!==key&&c.evidence.some(z=>Math.abs(z.x0-ev[i].x0)<h*.22&&Math.abs(z.x1-ev[i].x1)<h*.30&&z.text!==ev[i].text));
+ const regions=[];
+ for(let i=0;i<ev.length;){
+  if(!(marked(i)||ev[i].confidence<73||disputed(i))){i++;continue}
+  let a=i,z=i+1;while(z<ev.length&&(marked(z)||ev[z].confidence<73||disputed(z)))z++;
+  // Extend marked span to adjacent words: a loop may touch the preceding/following glyph.
+  // Keep a separate unchanged anchor outside it. A wide mark can cover multiple adjacent words.
+  const hasMark=Array.from({length:z-a},(_,k)=>marked(a+k)).some(Boolean);
+  const lo=hasMark?Math.max(0,a-1):a,hi=hasMark?Math.min(ev.length,z+1):z;
+  for(let j=lo;j<hi;j+=10)regions.push({a:j,z:Math.min(hi,j+10),marked:hasMark});
+  i=z;
+ }
+ const plans=[];
+ for(const reg of regions){
+  const {a,z}=reg;let L=Math.max(0,a-1),R=Math.min(ev.length,z+1);
+  let left=ev.slice(L,a).map(t=>t.text).join(''),right=ev.slice(z,R).map(t=>t.text).join('');
+  if(left&&left.length<2&&L>0){L--;left=ev[L].text+left}
+  if(right&&right.length<2&&R<ev.length){right+=ev[R].text;R++}
+  if(left.length+right.length<2||((R-L>=ev.length)&&(!left||!right||(ev[z-1].end-ev[a].start)>key.length*.70)))continue;
+  // Use midpoints between adjacent OCR word boxes, not the ink centroid of a handwritten ring.
+  const x0=L?Math.floor((ev[L-1].x1+ev[L].x0)/2):x.b.x0,x1=R<ev.length?Math.ceil((ev[R-1].x1+ev[R].x0)/2):x.b.x1;
+  const b={x0:Math.max(x.b.x0,x0),x1:Math.min(x.b.x1,x1),y0:x.b.y0,y1:x.b.y1};
+  if(b.x1-b.x0<h*.9)continue;
+  plans.push({b,start:ev[a].start,end:ev[z-1].end,left,right,old:key.slice(ev[a].start,ev[z-1].end),oldTokens:ev.slice(a,z).map(t=>t.text),noisyTokens:ev.slice(a,z).filter(t=>/[0-9()@®]/.test(t.text)),marked:reg.marked,confidence:Math.min(...ev.slice(a,z).map(t=>t.confidence)),priority:(reg.marked?35:0)+(100-Math.min(...ev.slice(a,z).map(t=>t.confidence)))});
+ }
+ return plans.filter((p,i)=>plans.findIndex(q=>q.start===p.start&&q.end===p.end)===i).sort((a,b)=>b.priority-a.priority);
+}
+// A replacement must be confirmed by two separate raster passes, both with
+// matching unchanged surrounding words and adequate measured coverage.
+function photoLocalAgreement(plan,first,second){
+ if(!first||!second||first.confidence<78||second.confidence<78||(first.confidence+second.confidence)/2<84)return null;
+ if(first.coverage===null||second.coverage===null||Math.min(first.coverage,second.coverage)<.68)return null;
+ const a=compactText(first.text),b=compactText(second.text);if(!a||a!==b||!a.startsWith(plan.left)||!a.endsWith(plan.right))return null;
+ const end=a.length-plan.right.length;if(end<=plan.left.length)return null;
+ const replacement=a.slice(plan.left.length,end);
+ if(replacement===plan.old||replacement.length<Math.max(1,plan.old.length*.58)||replacement.length>plan.old.length*1.45+1)return null;
+ if(!/^[가-힣]+[.!?。！？]?$/.test(replacement))return null;
+ // Preserve genuine numbers, formulas, and contextual punctuation. Only allow isolated
+ // noisy one-character tokens in an annotated Korean prose segment to disappear.
+ if(/[A-Za-z=×÷√∑±≤≥^]|\d{2,}/.test(plan.old))return null;
+ if(/[0-9()@®]/.test(plan.old)&&(!plan.marked||plan.confidence>=78||!(plan.oldTokens||[]).every(t=>!/[0-9()@®]/.test(t)||/^[0-9()@®]$/.test(t))||!(plan.noisyTokens||[]).every(t=>t.confidence<78)||/\([^)]*\)/.test(plan.old)))return null;
+ const p=s=>(s.match(/[.!?。！？]/g)||[]).join('');
+ if(p(plan.old)!==p(replacement))return null;
+ // Take observed spacing from one of the two reads, with exact anchor offsets.
+ const raw=String(first.text).trim().replace(/\s+/g,' '),idx=[];for(let i=0;i<raw.length;i++)if(!/\s/.test(raw[i]))idx.push(i);
+ return raw.slice(idx[plan.left.length],idx[end-1]+1).trim();
+}
+function replaceCompactSpan(text,start,end,replacement){
+ const idx=[];for(let i=0;i<text.length;i++)if(!/\s/.test(text[i]))idx.push(i);
+ if(start<0||end<=start||end>idx.length)return text;
+ return text.slice(0,idx[start])+replacement+text.slice(idx[end-1]+1);
+}
+
+// v0.8: independent high-accuracy LSTM weights, anchored partial evidence and glyph pitch.
+const PHOTO_BEST_PATH='https://cdn.jsdelivr.net/gh/tesseract-ocr/tessdata_best@4.1.0';
+function photoReversePre(source,box,h,thresholded){
+ const pre=cropOCR(source,box,{scale:Math.min(6,Math.max(2,100/h)),mode:3,pad:36});
+ try{
+  const c=pre.canvas,ctx=c.getContext('2d',{willReadFrequently:true}),d=ctx.getImageData(0,0,c.width,c.height),hist=new Uint32Array(256);let n=0;
+  for(let y=pre.pad;y<c.height-pre.pad;y++)for(let x=pre.pad;x<c.width-pre.pad;x++){hist[d.data[(y*c.width+x)*4]]++;n++;}
+  const quant=q=>{let sum=0;for(let i=0;i<256;i++){sum+=hist[i];if(sum>=n*q)return i;}return 255};
+  const lo=quant(.07),hi=quant(.88);if(hi-lo<20)return pre;
+  for(let y=pre.pad;y<c.height-pre.pad;y++)for(let x=pre.pad;x<c.width-pre.pad;x++){const i=(y*c.width+x)*4,g=clamp((d.data[i]-lo)*255/(hi-lo),0,255),z=thresholded?(g<128?0:255):g;d.data[i]=d.data[i+1]=d.data[i+2]=z;}
+  ctx.putImageData(d,0,0);
+ }catch{}return pre;
+}
+function photoGlyphEvidence(data,pre,raw,wordList){
+ if(!pre)return null;
+ const words=(wordList||getWords(data||{})).filter(w=>w.bbox&&w.text?.trim()).sort((a,b)=>a.bbox.x0-b.bbox.x0);
+ if(words.map(w=>compactText(w.text)).join('')!==compactText(raw))return null;
+ let pos=0;const out=[],sx=x=>pre.box.x0+(x-pre.pad)/pre.kx;
+ for(const w of words){
+  const key=compactText(w.text),zs=(w.symbols||[]).filter(z=>z.bbox&&z.text?.trim());
+  const charBoxes=zs.every(z=>compactText(z.text).length===1)&&zs.map(z=>compactText(z.text)).join('')===key?zs:(key.length===1?[w]:[]);
+  for(let j=0;j<charBoxes.length;j++){const z=charBoxes[j],a=sx(z.bbox.x0),b=sx(z.bbox.x1);if(b>a)out.push({at:pos+j,ch:key[j],cx:(a+b)/2,w:b-a,confidence:Number(z.confidence??w.confidence)||0});}
+  pos+=key.length;
+ }
+ return out.length>=4&&out.every((z,i)=>!i||z.cx>out[i-1].cx)?out:null;
+}
+// Character alignment is bounded; ties prefer diagonal matches. No dictionary / question template.
+function photoAlign(a,b){
+ if(!a||!b||a.length>240||b.length>240||Math.abs(a.length-b.length)>Math.max(6,a.length*.24))return null;
+ const n=a.length,m=b.length,dp=Array.from({length:n+1},()=>new Uint16Array(m+1));
+ for(let i=0;i<=n;i++)dp[i][0]=i;for(let j=0;j<=m;j++)dp[0][j]=j;
+ for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)dp[i][j]=Math.min(dp[i-1][j]+1,dp[i][j-1]+1,dp[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+ if(dp[n][m]>Math.max(3,Math.floor(n*.24)))return null;
+ const ops=[];let i=n,j=m;
+ while(i||j){
+  if(i&&j&&dp[i][j]===dp[i-1][j-1]+(a[i-1]===b[j-1]?0:1)){ops.push({a:i-1,b:j-1,same:a[i-1]===b[j-1]});i--;j--;}
+  else if(i&&dp[i][j]===dp[i-1][j]+1){ops.push({a:i-1,b:j,same:false,del:true});i--;}
+  else{ops.push({a:i,b:j-1,same:false,ins:true});j--;}
+ }
+ return ops.reverse();
+}
+function photoEdits(a,b){
+ const ops=photoAlign(a,b);if(!ops)return [];
+ const edits=[];let ai=0,bi=0;
+ for(let k=0;k<ops.length;){
+  if(ops[k].same){ai++;bi++;k++;continue;}
+  const start=ai,from=bi,first=k;
+  while(k<ops.length&&!ops[k].same){if(!ops[k].ins)ai++;if(!ops[k].del)bi++;k++;}
+  let left=0,right=0;for(let u=first-1;u>=0&&ops[u].same;u--)left++;for(let u=k;u<ops.length&&ops[u].same;u++)right++;
+  const anchored=(left>=2||start===0)&&(right>=2||ai===a.length)&&left+right>=4;
+  if(anchored&&ai>start&&(bi>from||a.slice(start,ai)==='/'))edits.push({start,end:ai,from,to:bi,old:a.slice(start,ai),value:b.slice(from,bi)});
+ }
+ return edits;
+}
+function photoFamily(c){return c.family||c.label||'OCR'}
+function photoSegmentSafe(p){
+ // Literal Hangul substitutions only. Do not insert/delete digits, formulas, punctuation or
+ // valid answer markers; no inferred antonyms or missing sentences.
+ return /^[가-힣]{1,8}$/.test(p.old)&&/^[가-힣]{1,8}$/.test(p.value)&&Math.abs(p.old.length-p.value.length)<=1;
+}
+function photoLocalEvidence(base,plan,c,family){
+ if(!c||c.confidence<78||c.coverage===null||c.coverage<.68||compactText(base).slice(plan.start,plan.end)!==plan.old)return null;
+ const raw=String(c.text||'').trim(),key=compactText(raw);
+ if(!key.startsWith(plan.left)||!key.endsWith(plan.right)||key.length<=plan.left.length+plan.right.length)return null;
+ const stop=key.length-plan.right.length,idx=[];for(let i=0;i<raw.length;i++)if(!/\s/.test(raw[i]))idx.push(i);
+ const replacement=raw.slice(idx[plan.left.length],idx[stop-1]+1);
+ if(Math.abs(compactText(replacement).length-plan.old.length)>3)return null;
+ return {text:replaceCompactSpan(base,plan.start,plan.end,replacement),confidence:c.confidence,coverage:c.coverage,family,label:'구간 '+family,local:true,baseKey:compactText(base),observed:[plan.start,plan.end],detailOnly:true};
+}
+function photoSegmentPatches(base,candidates,marks=[]){
+ const a=compactText(base);if(!photoProse(base))return [];
+ const viable=candidates.filter(c=>(!c.local||c.baseKey===a)&&c.text&&c.confidence>=76&&(c.coverage===null?false:c.coverage>=.73)&&photoProse(c.text));
+ const groups=new Map();
+ for(const c of viable){
+  const b=compactText(c.text);
+  for(const p of photoEdits(a,b)){
+   const slash=p.old==='/'&&p.value===''&&hangul.test(a[p.start-1]||'')&&hangul.test(a[p.end]||'')&&marks.length>0&&candidates.some(q=>compactText(q.text)===a&&q.evidence?.some(z=>z.start===p.start&&z.end===p.end&&z.confidence<80&&marks.some(m=>z.x1>=m.x0&&z.x0<=m.x1)));
+   if((!photoSegmentSafe(p)&&!slash)||c.local&&(!c.observed||p.start<c.observed[0]||p.end>c.observed[1]))continue;
+   const key=p.start+':'+p.end+':'+p.value,g=groups.get(key)||{...p,votes:new Map()};
+   const fam=photoFamily(c),prior=g.votes.get(fam);
+   if(!prior||prior.confidence<c.confidence)g.votes.set(fam,c);groups.set(key,g);
+  }
+ }
+ const picked=[];
+ for(const g of groups.values()){
+  const v=[...g.votes.values()],best=v.filter(c=>c.bestModel),locals=v.filter(c=>c.local);
+  const avg=v.reduce((s,c)=>s+c.confidence,0)/v.length;
+  // Two independent high-accuracy rasters, or a best-model read plus another independent
+  // read, or corroborated full-line + actual local crop. Ordinary full-page duplicates alone
+  // cannot change a selected character, even if their confidence is high.
+  const corroborated=v.length>=2&&avg>=84&&(best.length>=1||locals.length>=1&&v.some(c=>!c.local))&&(g.old!=='/'||best.length>=2);
+  if(!corroborated)continue;
+  const rival=[...groups.values()].filter(q=>q!==g&&q.start<g.end&&g.start<q.end);
+  const score=q=>{const all=[...q.votes.values()];const sum=(filter,weight)=>all.filter(filter).reduce((s,c)=>s+weight*c.confidence/100,0);
+   // Many default-engine variants can reproduce the same systematic error. Cap their
+   // influence rather than letting identical-model repetitions outvote two precise reads.
+   return Math.min(4.6,sum(c=>c.bestModel,2.2))+Math.min(1.75,sum(c=>!c.bestModel&&!c.local,1))+Math.min(1.4,sum(c=>!c.bestModel&&c.local,1.5));
+  };
+  if(rival.some(q=>score(q)>=score(g)*.80))continue;
+  // A high-quality competing read from BOTH precise rasters vetoes the change.
+  const bestSame=viable.filter(c=>{if(!c.bestModel||c.confidence<84||c.local&&(!c.observed||g.start<c.observed[0]||g.end>c.observed[1]))return false;const ops=photoAlign(a,compactText(c.text));return !!ops&&ops.filter(z=>z.same&&z.a>=g.start&&z.a<g.end).length===g.end-g.start;});
+  if(!best.length&&new Set(bestSame.map(photoFamily)).size>=2)continue;
+  picked.push({...g,replacement:g.value,support:v.map(c=>photoFamily(c)+' '+Math.round(c.confidence)).join(' / '),score:score(g)});
+ }
+ const result=[];for(const p of picked.sort((a,b)=>b.score-a.score)){if(!result.some(q=>q.start<p.end&&p.start<q.end))result.push(p);}
+ return result;
+}
+// Observe actual adjacent character centres, rather than the edge gap between differently
+// shaped Hangul syllables. Only remove an existing space with independent consistent votes.
+function photoCenterSpacing(text,candidates,r){
+ if(!photoProse(text)||!/^[가-힣\s/(),]+[?!.！？。]?$/.test(text))return null;
+ const a=compactText(text),existing=new Set();let j=0;for(const ch of text){if(/\s/.test(ch))existing.add(j);else j++;}
+ const observations=new Map();
+ for(const c of candidates){
+  const b=compactText(c.text),ops=photoAlign(a,b);if(!c.glyphs||!ops||c.confidence<70)continue;
+  const mapped=new Map(ops.filter(z=>z.same).map(z=>[z.a,z.b])),gs=new Map(c.glyphs.map(z=>[z.at,z])),gaps=[];
+  for(let k=1;k<a.length;k++){if(!hangul.test(a[k-1])||!hangul.test(a[k]))continue;const u=gs.get(mapped.get(k-1)),v=gs.get(mapped.get(k));if(!u||!v||v.at!==u.at+1||u.confidence<55||v.confidence<55)continue;
+   const d=v.cx-u.cx;if(d>r.h*.45&&d<r.h*2)gaps.push({k,d});}
+  if(gaps.length<6)continue;
+  const sorted=gaps.map(z=>z.d).sort((x,y)=>x-y),pitch=median(sorted.slice(0,Math.ceil(sorted.length*.55)));
+  const wide=sorted.filter(d=>d>=pitch*1.20&&d<=pitch*1.8);
+  if(pitch<r.h*.55||wide.length<2||median(wide)<pitch*1.24)continue;
+  for(const {k,d} of gaps){if(!existing.has(k))continue;const ratio=d/pitch;const vote=ratio<=1.10?'join':ratio>=1.20?'keep':'?';const m=observations.get(k)||new Map();m.set(photoFamily(c),vote);observations.set(k,m);}
+ }
+ const remove=new Set();for(const [k,m] of observations){const votes=[...m.values()];if(votes.filter(v=>v==='join').length>=2&&!votes.includes('keep'))remove.add(k);}
+ if(!remove.size)return null;let at=0,out='';for(const ch of text){if(/\s/.test(ch)){if(!remove.has(at))out+=ch;}else{out+=ch;at++;}}
+ return compactText(out)===a?{text:out,count:remove.size}:null;
+}
+
+const OCR_VERSION='1.2',CIRCLES='①②③④⑤⑥⑦⑧⑨⑩';
+const ocrDiag=$('ocrDiag'),ocrLog=$('ocrLog');
+let ocrAbort=null;
+const hangul=/[가-힣]/;
+function setOCRStatus(s){$('ocrStatus').textContent=s}
+function resetOCRDiag(){ocrDiag.hidden=true;ocrDiag.open=false;ocrLog.textContent='';const d=$('ocrImageDetails'),v=$('ocrVisuals');if(d){d.hidden=true;d.open=false}if(v?.replaceChildren)v.replaceChildren();const z=$('ocrZoom');if(z?.open)z.close();$('ocrZoomImage')?.removeAttribute?.('src')}
+function publishOCRPreviews(ac,preferOriginal=false){
+ if(!ac?.photo||(!ac.restoredCanvas&&!preferOriginal)||!document.createElement)return;
+ const wrap=$('ocrVisuals'),d=$('ocrImageDetails');if(!wrap||!d)return;
+ wrap.replaceChildren();const list=[['1. 원본 이미지'+(preferOriginal?' (OCR 우선)':''),ac.originalCanvas],['2. 기존 명암·색 표시 완화',ac.canvas],['3. v0.7 필기 흔적 완화'+(ac.restorationOK?(preferOriginal?' (비교 후보)':' (OCR 우선 후보)'):' (구조 비교 보류)'),ac.restoredCanvas]].filter(([,source])=>!!source);
+ for(const [label,source] of list){const c=imgCanvas(source.width*Math.min(1,1400/source.width),source.height*Math.min(1,1400/source.width));try{
+ const ctx=c.getContext('2d');ctx.drawImage(source,0,0,c.width,c.height);const uri=c.toDataURL('image/jpeg',.92),figure=document.createElement('figure'),caption=document.createElement('figcaption'),im=document.createElement('img');caption.textContent=label;im.src=uri;im.alt=label;im.tabIndex=0;im.setAttribute('role','button');const open=()=>{const z=$('ocrZoom'),zi=$('ocrZoomImage');zi.src=uri;zi.alt=label;z.showModal()};im.onclick=open;im.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};figure.append(caption,im);wrap.append(figure);
+ }finally{freeCanvas(c)}}
+ d.hidden=false;
+}
+$('ocrZoomClose').onclick=()=>{$('ocrZoom').close();$('ocrZoomImage').removeAttribute('src')};
+
+function appendOCRLog(s){ocrLog.textContent+=s+'\n';ocrDiag.hidden=false}
+function imgCanvas(w,h){const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c}
+function freeCanvas(c){if(c)c.width=c.height=1}
+async function analysisCanvas(blob){
+ const im=await image(blob);const w=im.naturalWidth,h=im.naturalHeight,k=Math.min(1,2200/Math.max(w,h),Math.sqrt(3300000/(w*h)));
+ const c=imgCanvas(w*k,h*k),ctx=c.getContext('2d',{willReadFrequently:true});ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(im,0,0,c.width,c.height);im.src='';
+ const pixels=ctx.getImageData(0,0,c.width,c.height).data,g=new Uint8Array(c.width*c.height);
+ for(let j=0,i=0;j<g.length;j++,i+=4)g[j]=Math.round(.299*pixels[i]+.587*pixels[i+1]+.114*pixels[i+2]);
+ return {canvas:c,gray:g,rgba:pixels,originalWidth:w,originalHeight:h};
+}
+function grayCanvas(gray,w,h){
+ const c=imgCanvas(w,h),ctx=c.getContext('2d'),d=ctx.createImageData(w,h);
+ for(let i=0,j=0;i<gray.length;i++,j+=4){d.data[j]=d.data[j+1]=d.data[j+2]=gray[i];d.data[j+3]=255}
+ ctx.putImageData(d,0,0);return c;
+}
+// v0.7 restoration. Analyze stable print layout first, remove annotation candidates
+// on a separate raster BEFORE OCR. Original and v0.6 raster stay available.
+function restoreAnnotationRaster(ac,layout){
+ const {w,h,rows}=layout,src=ac.gray,out=new Uint8Array(src),mask=new Uint8Array(w*h),marks=[],stats={color:0,shape:0,gutter:0,protected:0};
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+ const ink=(x,y,t=208)=>x>=0&&x<w&&y>=0&&y<h&&src[y*w+x]<t;
+ function nearInk(x,y,rad,t=208){
+  x=Math.round(x);y=Math.round(y);
+  for(let dy=-rad;dy<=rad;dy+=Math.max(1,Math.floor(rad/2)))for(let dx=-rad;dx<=rad;dx+=Math.max(1,Math.floor(rad/2)))if(ink(x+dx,y+dy,t))return true;
+  return ink(x,y,t);
+ }
+ // Extent of each annotation candidate in the margin above a physical text line.
+ function exteriorBands(x0,x1,y0,y1,gh){
+  if(y1-y0<gh*.12||x1<=x0)return [];
+  const col=new Uint16Array(x1-x0);
+  for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++)if(ink(x,y))col[x-x0]++;
+  return runs(col.length,i=>col[i]>=Math.max(1,Math.round(gh*.035)),Math.round(gh*.62)).map(([a,b])=>{
+   let top=y1,bottom=y0,n=0;for(let y=y0;y<y1;y++)for(let x=x0+a;x<x0+b;x++)if(ink(x,y)){top=Math.min(top,y);bottom=Math.max(bottom,y+1);n++}
+   return {x0:x0+a,x1:x0+b,y0:top,y1:bottom,n};
+  }).filter(b=>b.x1-b.x0>=gh*.60&&b.x1-b.x0<=gh*7&&b.y1-b.y0>=gh*.13&&b.n>=gh*gh*.027);
+ }
+ // Sample both outer arcs/edges. Interior glyphs cannot vote for the fit.
+ function shapePoints(cx,cy,rx,ry,kind){
+  const points=[];for(let i=0;i<64;i++){
+   const a=2*Math.PI*i/64,c=Math.cos(a),s=Math.sin(a);
+   if(kind==='box'){const k=Math.max(Math.abs(c),Math.abs(s));points.push([cx+rx*c/k,cy+ry*s/k]);}
+   else points.push([cx+rx*c,cy+ry*s]);
+  }return points;
+ }
+ function fitMark(r,top,lower,gh,limits){
+  const center=(top.x0+top.x1)/2,half=(top.x1-top.x0)/2,mid=(r.y0+r.y1)/2;
+  // Find external ink below the same span, not a long underline far away.
+  const x0=Math.max(limits.x0,Math.floor(top.x0-gh*.55)),x1=Math.min(limits.x1,Math.ceil(top.x1+gh*.55));
+  let bot=-1,n=0;
+  for(let y=r.y1+Math.round(gh*.08);y<lower;y++)for(let x=x0;x<x1;x++)if(ink(x,y)){bot=Math.max(bot,y+1);n++}
+  if(bot<r.y1+gh*.13||n<gh*gh*.04)return null;
+  const expectedCY=(top.y0+bot)/2,expectedRY=(bot-top.y0)/2;
+  if(expectedRY<gh*.55||expectedRY>gh*1.65||Math.abs(expectedCY-mid)>gh*.40)return null;
+  const radius=Math.max(1,Math.round(gh*.105));let best=null;
+  // Use the actual external stroke samples as well as contour hits. Otherwise a
+  // narrow ellipse may accidentally fit the middle of a broad pencilled ring.
+  const outer=[];const sample=Math.max(2,Math.round(gh*.12));
+  for(let y=top.y0;y<top.y1;y+=sample)for(let x=top.x0;x<top.x1;x+=sample)if(ink(x,y))outer.push([x,y,1]);
+  for(let y=r.y1+Math.round(gh*.11);y<lower;y+=sample)for(let x=x0;x<x1;x+=sample)if(ink(x,y))outer.push([x,y,0]);
+  // Grid refinement uses only external evidence, with bounded centers and radii.
+  for(const kind of ['ellipse','box'])for(const shift of [-.28,-.14,0,.14,.28])for(const factor of [1,1.12,1.25,1.42,1.60])for(const cyShift of [-.12,0,.12])for(const ryFactor of [.88,1,1.12]){
+   const cx=center+shift*gh,cy=expectedCY+cyShift*gh,rx=Math.max(gh*.40,half*factor),ry=expectedRY*ryFactor;
+   if(cx-rx<limits.x0||cx+rx>limits.x1||cy-ry<limits.y0||cy+ry>limits.y1)continue;
+   const pts=shapePoints(cx,cy,rx,ry,kind);let nt=0,nb=0,at=0,ab=0;
+   for(const [x,y] of pts){if(y<r.y0-gh*.07){nt++;at+=+nearInk(x,y,radius)}else if(y>r.y1+gh*.07){nb++;ab+=+nearInk(x,y,radius)}}
+   if(nt<7||nb<7||at/nt<.62||ab/nb<.62)continue;
+   let tc=0,tt=0,bc=0,bt=0;
+   for(const [x,y,up] of outer){const nx=(x-cx)/rx,ny=(y-cy)/ry,rad=kind==='box'?Math.max(Math.abs(nx),Math.abs(ny)):Math.hypot(nx,ny),d=Math.abs(rad-1)*Math.min(rx,ry),hit=d<=gh*.18; if(up){tt++;tc+=+hit}else {bt++;bc+=+hit}}
+   const score=.72*(at+ab)/(nt+nb)+.21*tc/Math.max(1,tt)+.07*bc/Math.max(1,bt)-.014*Math.abs(shift)-.015*Math.abs(factor-1)-.015*Math.abs(ryFactor-1)-(kind==='box'?.020:0);
+   if(!best||score>best.score)best={cx,cy,rx,ry,kind,score,top:at/nt,bottom:ab/nb};
+  }
+  return best&&best.score>=.72?best:null;
+ }
+ // Mark shape's approximate stroke corridor. Within print band, do NOT whiten
+ // dense/dark ink or invent missing strokes where annotation actually occludes them.
+ for(let ri=0;ri<rows.length;ri++){
+  const r=rows[ri],gh=Math.max(5,Math.min(r.h,layout.typical||r.h));if(!layout.reliable||gh<8)continue;
+  // Reverse-color labels, option markers, and dense graphical rows stay untouched.
+  if(reverseLabelBox(src,w,r,layout.threshold)||r.x1-r.x0<gh*3)continue;
+  const body=layout.choices.includes(ri)&&r.ring?r.ring.bodyX:r.x0;
+  const limits={x0:Math.max(0,Math.floor(body-gh*.05)),x1:Math.min(w,Math.ceil(r.x1+gh*.3)),y0:Math.max(0,Math.floor(r.y0-gh*.86),ri?Math.ceil((rows[ri-1].y1+r.y0)/2):0),y1:Math.min(h,Math.ceil(r.y1+gh*.86),ri+1<rows.length?Math.floor((r.y1+rows[ri+1].y0)/2):h)};
+  const topBands=exteriorBands(limits.x0,limits.x1,limits.y0,r.y0-Math.round(gh*.065),gh);
+  for(const band of topBands.slice(0,12)){
+   const f=fitMark(r,band,limits.y1,gh,limits);if(!f||marks.some(m=>m.row===ri&&Math.abs(m.cx-f.cx)<gh*.55))continue;
+   marks.push({...f,row:ri,kind:f.kind});
+   const radius=gh*.17+1,ax=Math.max(limits.x0,Math.floor(f.cx-f.rx-radius)),bx=Math.min(limits.x1,Math.ceil(f.cx+f.rx+radius)),ay=Math.max(limits.y0,Math.floor(f.cy-f.ry-radius)),by=Math.min(limits.y1,Math.ceil(f.cy+f.ry+radius));
+   // Estimate local dark print threshold from the row's own dark pixels. Keep the darkest core.
+   const hist=new Uint32Array(256);let n=0;for(let y=r.y0;y<r.y1;y+=2)for(let x=body;x<r.x1;x+=2){const v=src[y*w+x];if(v<195){hist[v]++;n++}}
+   let p=0,c=0;for(;p<195;p++){c+=hist[p];if(c>=n*.38)break}
+   const keep=clamp(p+8,45,132);
+   for(let y=ay;y<by;y++)for(let x=ax;x<bx;x++){
+    const nx=(x-f.cx)/f.rx,ny=(y-f.cy)/f.ry,rad=f.kind==='box'?Math.max(Math.abs(nx),Math.abs(ny)):Math.hypot(nx,ny);
+    const d=Math.abs(rad-1)*Math.min(f.rx,f.ry);
+    const ext=y<r.y0-Math.round(gh*.055)||y>=r.y1+Math.round(gh*.055);
+    if(d>radius+(ext?gh*.095:0))continue;
+    const j=y*w+x,v=src[j];if(v>=249)continue;
+    if(ext){out[j]=255;mask[j]=2;stats.gutter++;continue}
+    if(v<=keep){stats.protected++;continue}
+    // Soft corridor gain; the dark core and any nearby strong ink are kept.
+    const near=nearInk(x,y,Math.max(1,Math.round(gh*.025)),keep+1);
+    const gain=near?.38:.86;const nv=Math.round(v+(255-v)*gain);
+    if(nv>out[j]){out[j]=nv;mask[j]=1;stats.shape++;}
+   }
+  }
+  // Isolated horizontal strokes in the row gutter. No removal inside text line
+  // (math fraction bars, underscores, etc. may be literal text).
+  const lo=r.y1+Math.max(2,Math.round(gh*.105)),hi=Math.min(limits.y1,r.y1+Math.round(gh*.68));
+  // Group columns with sustained margin ink. A broad connected underline
+  // can slope across several scan-lines: remove only in the verified gutter,
+  // and only if the band is much longer than tall.
+  if(hi>lo){
+   const col=new Uint16Array(limits.x1-limits.x0);
+   for(let y=lo;y<hi;y++)for(let x=limits.x0;x<limits.x1;x++)if(out[y*w+x]<214)col[x-limits.x0]++;
+   const bands=runs(col.length,i=>col[i]>=Math.max(1,Math.round(gh*.055)),Math.round(gh*.10));
+   for(const [a,b] of bands){if(b-a<gh*3.9)continue;
+    let top=hi,bot=lo,n=0;for(let y=lo;y<hi;y++)for(let x=limits.x0+a;x<limits.x0+b;x++)if(out[y*w+x]<214){top=Math.min(top,y);bot=Math.max(bot,y+1);n++}
+    if(bot<=top||b-a<(bot-top)*5||n<(b-a)*Math.max(2,gh*.055))continue;
+    for(let y=Math.max(lo,top-1);y<Math.min(hi,bot+1);y++)for(let x=limits.x0+a;x<limits.x0+b;x++){const j=y*w+x;if(out[j]<249){out[j]=255;mask[j]=2;stats.gutter++}}
+   }
+  }
+  for(let y=lo;y<hi;y++){
+   const spans=runs(limits.x1-limits.x0,i=>ink(limits.x0+i,y,205),Math.max(1,Math.round(gh*.07))).filter(([a,b])=>b-a>=gh*2.6);
+   for(const [a,b] of spans){let n=0;for(let x=limits.x0+a;x<limits.x0+b;x++)n+=+ink(x,y,218);if(n<(b-a)*.72)continue;
+    for(let x=limits.x0+a;x<limits.x0+b;x++){const j=y*w+x;if(out[j]<249){out[j]=255;mask[j]=2;stats.gutter++;}}
+   }
+  }
+ }
+ // The existing channel-based color raster suppresses warm/green marks. Further
+ // lift only chromatic pixels which were already identified as changed; keep dark
+ // neutral print and color titles/markers untouched. Do not alter other rows.
+ if(ac.originalRGBA&&layout.reliable){
+  const rgba=ac.originalRGBA;
+  for(let ri=0;ri<rows.length;ri++){
+   const r=rows[ri],gh=r.h;if(reverseLabelBox(src,w,r,layout.threshold))continue;
+   const body=layout.choices.includes(ri)&&r.ring?r.ring.bodyX:r.x0;
+   for(let y=Math.max(0,r.y0);y<Math.min(h,r.y1);y++)for(let x=body;x<r.x1;x++){
+    const i=y*w+x,k=i*4,R=rgba[k],G=rgba[k+1],B=rgba[k+2],span=Math.max(R,G,B)-Math.min(R,G,B);
+    if(span<32||!((R-B>28&&R>=G-12)||(G-R>18&&G-B>22))||!ac.otherGray||Math.abs(src[i]-ac.otherGray[i])<16||src[i]<95)continue;
+    const v=Math.round(src[i]+(255-src[i])*.65);if(v>out[i]){out[i]=v;mask[i]=3;stats.color++}
+   }
+  }
+ }
+ return {gray:out,mask,marks,stats,changed:stats.color+stats.shape+stats.gutter};
+}
+function restorationStructureOK(a,b){
+ if(!a.reliable||!b.reliable||a.rows.length!==b.rows.length||a.choices.join(',')!==b.choices.join(',')||(a.tailStart??a.rows.length)!==(b.tailStart??b.rows.length))return false;
+ return a.rows.every((r,i)=>{const s=b.rows[i],overlap=Math.min(r.y1,s.y1)-Math.max(r.y0,s.y0),sameBand=overlap>=r.h*.76&&Math.abs((r.y0+r.y1)-(s.y0+s.y1))<=r.h*.42&&Math.abs(r.x0-s.x0)<=r.h*.40&&s.x1>=r.x1-r.h*.48;
+ return sameBand&&(!a.choices.includes(i)||Math.abs(r.x1-s.x1)<=r.h*.5&&!!s.ring&&Math.abs(r.ring.x0-s.ring.x0)<=r.h*.3);});
+}
+
+// A final photo-only spacing vote: change spaces, never any literal character.
+// Multiple thresholds and independent rasters must support the same segmentation.
+function photoSpacingConsensus(text,ac,r,body,t){
+ if(!/^[가-힣\s]+[?!.！？。]?$/.test(text)||compactText(text).length<5)return null;
+ const sources=[ac.gray,ac.otherGray,ac.restoredGray].filter((v,i,a)=>v&&a.indexOf(v)===i),votes=new Map();let total=0;
+ for(let i=0;i<sources.length;i++)for(const off of [-25,-12,0,12,24]){
+  const fit=sourceWordSpacing(text,{gray:sources[i],canvas:ac.canvas},r,body,Math.max(100,Math.min(235,t+off)));
+  if(!fit||fit.score>.25||compactText(fit.text)!==compactText(text))continue;
+  const q=votes.get(fit.text)||{text:fit.text,count:0,sources:new Set(),score:0};q.count++;q.sources.add(i);q.score+=fit.score;votes.set(fit.text,q);total++;
+ }
+ const ranked=[...votes.values()].sort((a,b)=>b.count-a.count||a.score/a.count-b.score/b.count),best=ranked[0];
+ if(!best||best.text===text||best.count<3||best.count/Math.max(1,total)<.72||best.sources.size<2||best.count-(ranked[1]?.count||0)<2)return null;
+ return {text:best.text,count:best.count,total,sources:best.sources.size};
+}
+// A spacing vote alone may merge real words around an annotation. Require source
+// OCR bounding boxes to support each removed boundary and never create/delete
+// characters, numbers, punctuation, or previously absent spaces here.
+function photoVerifiedSpacing(text,candidates,ac,r,body,t){
+ if(!/^[가-힣\s]+[?!.！？。]?$/.test(text)||compactText(text).length<5)return null;
+ const literal=compactText(text),evidence=candidates.filter(c=>(!c.detailOnly||c.bestModel)&&c.evidence&&compactText(c.text)===literal),pixel=photoSpacingConsensus(text,ac,r,body,t);
+ if(!evidence.length)return null;
+ const boundarySet=s=>{let k=0,a=new Set();for(const c of s){if(/\s/.test(c)){if(k>0)a.add(k)}else k++}return a};
+ const existing=boundarySet(text),proposed=pixel?boundarySet(pixel.text):null,observations=new Map();
+ for(const c of evidence){
+  const ev=c.evidence;for(let j=1;j<ev.length;j++){
+   const a=ev[j-1],b=ev[j],at=a.end;if(at!==b.start||!existing.has(at)||!hangul.test(literal[at-1]||'')||!hangul.test(literal[at]||''))continue;
+   const gh=Math.max(5,Math.min(r.h,((a.y1-a.y0)+(b.y1-b.y0))/2)),gap=(b.x0-a.x1)/gh;
+   if(gap<-.12||gap>1.5)continue;
+   const q=observations.get(at)||new Map();q.set(c.label||'OCR',gap);observations.set(at,q);
+  }
+ }
+ const all=[...observations.values()].flatMap(m=>[...m.values()]),large=all.filter(g=>g>=.30);
+ if(large.length<2)return null;const typical=median(large),limit=Math.min(.205,typical*.56);
+ const removed=[];
+ for(const [at,obs] of observations){
+  const values=[...obs.values()],small=values.filter(g=>g<=limit),agree=small.length>=2&&small.length/values.length>=.75;
+  const corroborated=pixel&&proposed&&!proposed.has(at)&&small.length>=1&&values.every(g=>g<=limit);
+  if(agree||corroborated)removed.push(at);
+ }
+ if(!removed.length)return null;
+ let k=0,out='';for(const c of text){if(/\s/.test(c)){if(!removed.includes(k))out+=c;}else{k++;out+=c}}
+ return compactText(out)===literal?{text:out,count:removed.length,pixelVotes:pixel?.count||0}:null;
+}
+
+function selectOCRLayout(ac,forcePhoto=false,preferOriginal=false){
+ const original=analyzeLayout(ac.gray,ac.canvas.width,ac.canvas.height),samples=[];
+ const w0=ac.canvas.width,area=original.frame||{x0:0,y0:0,x1:w0,y1:ac.canvas.height};
+ const step=Math.max(1,Math.floor(Math.sqrt((area.x1-area.x0)*(area.y1-area.y0)/6000)));let marked=0;
+ for(let y=area.y0;y<area.y1;y+=step)for(let x=area.x0;x<area.x1;x+=step){
+  const i=y*w0+x;samples.push(ac.gray[i]);if(ac.rgba){const r=ac.rgba[i*4],g=ac.rgba[i*4+1],b=ac.rgba[i*4+2];if((r-b>38&&r>=g-12)||(g-r>28&&g-b>30))marked++}
+ }
+ // Preserve v0.4 only for well-lit, structurally reliable lists without substantial warm-color marks.
+ // A dim/annotated page may itself have a printed border; a frame alone must not force the clean path.
+ if(!forcePhoto&&original.reliable&&original.choices.length&&median(samples)>=215&&marked/Math.max(1,samples.length)<.012){
+  const exterior=original.rows.some(r=>photoMarkRegions(ac,r,r.ring?.bodyX??r.x0,original.typical).length);
+  let pencil=false;if(exterior&&ac.rgba)try{const probe=restoreAnnotationRaster(ac,original);pencil=probe.marks.length>0&&probe.stats.shape>0;}catch{}
+  if(!pencil)return original;
+  appendOCRLog('밝은 이미지에서도 필기 경로 후보 검출, 사진 복원 적용');
+ }
+ if(forcePhoto)appendOCRLog('사용자 선택: 필기·형광펜 정밀 복원 강제 적용');
+ if(!ac.rgba)return original;
+ const w=ac.canvas.width,h=ac.canvas.height,v=paperVariants(ac.rgba,w,h);
+ const normal=analyzePhotoLayout(v.normal,w,h),color=analyzePhotoLayout(v.color,w,h);
+ const pick=photoLayoutScore(color)>=photoLayoutScore(normal)-.1?{key:'color',layout:color,gray:v.color,other:v.normal}:{key:'normal',layout:normal,gray:v.normal,other:v.color};
+ // Do not discard a verified original sequence in favor of a weaker normalized layout.
+ if(original.reliable&&original.choices.length&&(!pick.layout.reliable||original.choices.length>pick.layout.choices.length))pick.layout={...original,photo:true,tailStart:original.rows.length};
+ ac.originalCanvas=ac.canvas;ac.originalGray=ac.gray;ac.canvas=grayCanvas(pick.gray,w,h);ac.gray=pick.gray;ac.otherCanvas=grayCanvas(pick.other,w,h);ac.otherGray=pick.other;ac.photo=true;ac.photoKey=pick.key;ac.photoThreshold=pick.layout.threshold;
+ // Restoration is a separate OCR raster. Keep selected v0.6 geometry and raster unchanged.
+ ac.originalRGBA=ac.rgba;ac.rgba=null;
+ try{
+  const restored=restoreAnnotationRaster(ac,pick.layout);
+  if(restored.changed){
+   ac.restoredCanvas=grayCanvas(restored.gray,w,h);const after=analyzePhotoLayout(restored.gray,w,h);
+   ac.restorationOK=restorationStructureOK(pick.layout,after);
+   ac.restoredGray=ac.restorationOK?restored.gray:null;
+   ac.restoredRows=pick.layout.rows.map(r=>{let n=0;for(let y=r.y0;y<r.y1;y++)for(let x=r.x0;x<r.x1;x++)if(restored.mask[y*w+x])n++;return n>=Math.max(6,r.h*r.h*.035)});
+   appendOCRLog('v0.7 복원: '+restored.marks.length+'개 원/네모 후보, 색 '+restored.stats.color+' / 획 완화 '+restored.stats.shape+' / 여백 '+restored.stats.gutter+'픽셀 처리 (중복 가능) / 진한 획 보호 '+restored.stats.protected+'\n복원 구조 '+after.rows.length+'행·'+after.choices.length+'번호 / '+(ac.restorationOK?(preferOriginal?'복원 영상 비교 후보 준비 / 원본 우선 OCR':'복원 영상 우선 OCR 및 원본 후보 대조'):(preferOriginal?'구조 불일치, 복원 영상 비교 제외':'구조 불일치, v0.6 영상으로 OCR')));
+   appendOCRLog('복원 영역: '+restored.marks.map(m=>(m.row+1)+'행 '+m.kind+'(x='+Math.round(m.cx)+', y='+Math.round(m.cy)+')').join(', ')+' / 영향 행 '+ac.restoredRows.map((v,i)=>v?i+1:0).filter(Boolean).join(', '));
+  }else appendOCRLog('v0.7: 제거 근거가 충분한 필기 후보 없음, 기존 사진 전처리 사용');
+ }catch(e){ac.restorationOK=false;ac.restoredGray=null;appendOCRLog('복원 생략, 기존 사진 OCR 유지: '+(e?.message||e));}
+ finally{ac.originalRGBA=null;}
+
+ appendOCRLog('사진 전처리: '+pick.key+' / 그늘·명암 보정 및 색 펜 완화 후보 / 원본도 대조');
+ appendOCRLog('전처리별 행·번호: 명암 '+normal.rows.length+'·'+normal.choices.length+', 색 완화 '+color.rows.length+'·'+color.choices.length+' / 선택 '+pick.key);
+ return pick.layout;
+}
+function cropOCR(source,box,{scale=1,mode=0,pad=24,threshold=150}={}){
+ const sw=box.x1-box.x0,sh=box.y1-box.y0,k=Math.min(scale,2600/Math.max(sw,sh),Math.sqrt(3200000/(sw*sh)));
+ const c=imgCanvas(sw*k+pad*2,sh*k+pad*2),ctx=c.getContext('2d',{willReadFrequently:true});ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(source,box.x0,box.y0,sw,sh,pad,pad,c.width-pad*2,c.height-pad*2);
+ const d=ctx.getImageData(0,0,c.width,c.height);for(let i=0;i<d.data.length;i+=4){let g=.299*d.data[i]+.587*d.data[i+1]+.114*d.data[i+2];if(mode===1)g=Math.max(0,Math.min(255,(g-128)*1.45+128));if(mode===2)g=g<threshold?0:255;if(mode===3){const j=i/4,x=j%c.width,y=Math.floor(j/c.width);g=x>=pad&&x<c.width-pad&&y>=pad&&y<c.height-pad?255-g:255;}d.data[i]=d.data[i+1]=d.data[i+2]=g}ctx.putImageData(d,0,0);
+ return {canvas:c,box,kx:(c.width-2*pad)/sw,ky:(c.height-2*pad)/sh,pad};
+}
+function getWords(data){
+ if(Array.isArray(data.words)&&data.words.length)return data.words;
+ return (data.blocks||[]).flatMap(b=>(b.paragraphs||[]).flatMap(p=>(p.lines||[]).flatMap(l=>l.words||[])));
+}
+// v0.4: estimate word boundaries from original pixel ink, independent of OCR's word/symbol boxes.
+// Only for Korean syllable lines with optional final punctuation. Latin, numbers, math and mixed scripts
+// keep their OCR spacing unless other OCR passes independently agree. No vocabulary substitutions.
+function sourceWordSpacing(raw,ac,r,body,t){
+ const text=String(raw||'').replace(/\s+/g,' ').trim(),compact=text.replace(/ /g,'');
+ const m=compact.match(/^([가-힣]+)([?!.！？。]?)$/u);
+ if(!m||m[1].length<2||!ac?.gray||!r)return null;
+ const n=m[1].length,punct=m[2],w=ac.canvas.width,g=ac.gray;
+ const x0=Math.max(0,body),x1=Math.min(w,r.x1),y0=r.y0,y1=r.y1,cols=new Uint16Array(x1-x0);
+ let top=y1,bottom=y0,ink=0;
+ for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++)if(g[y*w+x]<t){cols[x-x0]++;top=Math.min(top,y);bottom=Math.max(bottom,y+1);ink++}
+ const h=bottom-top;if(h<8||!ink||ink/(h*cols.length)>.75)return null;
+ const parts=runs(cols.length,i=>cols[i]>0);
+ if(!parts.length||parts.length>n*5+5)return null;
+ const first=parts[0][0],last=parts.at(-1)[1],span=last-first;
+ // Candidate word groups at several physically plausible gap thresholds. Each must account for
+ // every OCR syllable, including terminal punctuation (normally a narrower glyph).
+ const hypotheses=new Map();
+ for(const gapRatio of [.24,.27,.30,.33,.36,.39,.43,.47,.52]){
+  const groups=[];for(const [a,b] of parts){if(groups.length&&a-groups.at(-1)[1]<h*gapRatio)groups.at(-1)[1]=b;else groups.push([a,b])}
+  if(groups.length>n)continue;
+  const key=groups.map(v=>v.join(':')).join('|');if(hypotheses.has(key))continue;
+  const widths=groups.map(([a,b])=>b-a);
+  const p=(widths.reduce((a,b)=>a+b,0)+groups.length*h*.12)/(n+(punct?.45:0));
+  if(p/h<.76||p/h>1.25)continue;
+  const counts=widths.map((v,i)=>Math.round((v+h*.12)/p-(punct&&i===widths.length-1?.45:0)));
+  if(counts.some(c=>c<1)||counts.reduce((a,b)=>a+b,0)!==n)continue;
+  const errors=widths.map((v,i)=>Math.abs((v+h*.12)/p-counts[i]-(punct&&i===widths.length-1?.45:0)));
+  if(Math.max(...errors)>.38)continue;
+  const gaps=groups.slice(1).map((v,i)=>(v[0]-groups[i][1])/p);
+  // Large interior gaps argue against merging real words. Very small selected gaps argue against
+  // cutting a syllable (e.g. a narrow vertical vowel). Prefer plausible regular Korean glyph pitch.
+  const inside=parts.slice(1).map((v,i)=>(v[0]-parts[i][1])/p).filter((_,i)=>groups.some(([a,b])=>parts[i][0]>=a&&parts[i+1][1]<=b));
+  const hidden=inside.reduce((s,v)=>s+Math.max(0,v-.25)*1.9,0);
+  const falseCuts=gaps.reduce((s,v)=>s+Math.max(0,.34-v)*1.6,0);
+  const score=errors.reduce((a,b)=>a+b*b,0)/errors.length+Math.abs(p/h-1)*.24+hidden+falseCuts;
+  let pos=0;const spaced=counts.map(c=>{const v=m[1].slice(pos,pos+c);pos+=c;return v}).join(' ')+punct;
+  hypotheses.set(key,{text:spaced,score,counts,groups:groups.map(([a,b])=>({x0:x0+a,x1:x0+b,y0:top,y1:bottom})),pitch:p,height:h});
+ }
+ const sorted=[...hypotheses.values()].sort((a,b)=>a.score-b.score);
+ const best=sorted[0];if(!best||best.score>.28)return null;
+ const rival=sorted.find(x=>x.text!==best.text);
+ // When close, preserve existing OCR spaces rather than guessing from pixels.
+ if(rival&&rival.score-best.score<.035&&best.text!==text)return null;
+ return {...best,margin:rival?rival.score-best.score:null};
+}
+
+function explicitMarker(s){return s.match(/^([①②③④⑤⑥⑦⑧⑨⑩]|\([1-9]\)|[1-9]\)|[1-9]\.(?=\s|[가-힣]|$))\s*/)}
+function plainNumber(m){if(!m)return 0;const n=CIRCLES.indexOf(m[1]);return n>=0?n+1:Number(m[1].match(/\d+/)?.[0]||0)}
+function normalizeFull(raw){
+ // Require a complete, explicit sequential group; don't interpret stray digits, @ or equations as options.
+ const lines=raw.replace(/\r/g,'').split('\n').map(x=>x.trim()).filter(Boolean);
+ const list=lines.map((x,i)=>({i,m:explicitMarker(x)})).filter(x=>x.m);
+ const sequential=list.length>=2&&list.length<=8&&list[0].i>0&&list.every((x,i)=>plainNumber(x.m)===i+1);
+ if(sequential){
+ for(let i=0;i<list.length;i++){const {i:j,m}=list[i];lines[j]=CIRCLES[i]+' '+lines[j].slice(m[0].length).trim()}
+ }
+ return {text:lines.join('\n'),explicit:sequential?list.length:0};
+}
+function compactText(s){return String(s||'').replace(/\s/g,'')}
+function fragmentRatio(s){
+ const tokens=String(s||'').trim().split(/\s+/).filter(t=>/[가-힣]/.test(t));
+ if(tokens.length<2)return 0;
+ return tokens.filter(t=>/^[가-힣][?!.！？。]?$/.test(t)).length/tokens.length;
+}
+function photoSymbolSpacing(raw,data){
+ const text=String(raw||'').replace(/\s+/g,' ').trim(),symbols=getWords(data||{}).flatMap(w=>w.symbols||[]).filter(z=>z?.bbox&&z.text?.trim());
+ if(symbols.length<4||symbols.some(z=>[...z.text.trim()].length!==1))return null;
+ const chars=[...text.replace(/\s/g,'')];if(symbols.map(z=>z.text.trim()).join('')!==chars.join(''))return null;
+ const ko=symbols.filter(z=>hangul.test(z.text)),pitch=median(ko.map(z=>z.bbox.x1-z.bbox.x0)),height=median(ko.map(z=>z.bbox.y1-z.bbox.y0));
+ if(ko.length<4||pitch<4||height<4||symbols.some((z,i)=>i&&z.bbox.x0<symbols[i-1].bbox.x0))return null;
+ const gaps=[];for(let i=1;i<symbols.length;i++)if(hangul.test(chars[i-1])&&hangul.test(chars[i]))gaps.push((symbols[i].bbox.x0-symbols[i-1].bbox.x1)/pitch);
+ if(gaps.length<3)return null;
+ let lo=median(gaps),hi=Math.max(...gaps);for(let i=0;i<5;i++){const mid=(lo+hi)/2,a=gaps.filter(g=>g<=mid),b=gaps.filter(g=>g>mid);if(!a.length||!b.length)break;lo=a.reduce((x,y)=>x+y,0)/a.length;hi=b.reduce((x,y)=>x+y,0)/b.length}
+ const cut=(hi-lo>=.17&&hi>=.26&&lo<=.24)?(lo+hi)/2:null;if(cut===null)return null;
+ let j=0,out='';for(let i=0;i<chars.length;i++){let space='';while(text[j]===' '){space=' ';j++}const ch=text[j++];if(i&&hangul.test(chars[i-1])&&hangul.test(ch)){const gap=(symbols[i].bbox.x0-symbols[i-1].bbox.x1)/pitch;if(gap<cut-.055)space='';else if(gap>cut+.055)space=' '}out+=space+ch}
+ return out.trim();
+}
+// For mixed Latin/numeric/Korean lines, preserve non-Korean tokens as-is; only repair
+// a contiguous Hangul span when all OCR word boxes map unambiguously to the original row.
+function photoMixedSpacing(raw,data,pre,ac,r){
+ if(!pre||!data||!ac?.photo||!/[A-Za-z0-9]/.test(raw)||!hangul.test(raw))return null;
+ const words=getWords(data).filter(w=>w.bbox&&w.text?.trim()).sort((a,b)=>a.bbox.x0-b.bbox.x0);
+ if(!words.length||words.map(w=>w.text.trim()).join(' ')!==raw.trim())return null;
+ const x0=x=>pre.box.x0+(x-pre.pad)/pre.kx,segments=[];
+ for(let i=0;i<words.length;){
+  if(!/^[가-힣]+[?!.！？。]?$/.test(words[i].text.trim())){segments.push(words[i++].text.trim());continue}
+  let j=i+1;while(j<words.length&&/^[가-힣]+[?!.！？。]?$/.test(words[j].text.trim()))j++;
+  const t=words.slice(i,j).map(w=>w.text.trim()).join(' ');
+  const a=Math.max(r.x0,Math.floor(x0(words[i].bbox.x0)-r.h*.06)),b=Math.min(r.x1,Math.ceil(x0(words[j-1].bbox.x1)+r.h*.06));
+  if(b>a&&j-i>=2){const fit=photoPixelSpacing(t,ac,{...r,x0:a,x1:b},a,ac.photoThreshold||180);segments.push(fit?.text||t)}else segments.push(t);i=j;
+ }
+ const out=segments.join(' ');return out!==raw?out:null;
+}
+function photoPixelSpacing(raw,ac,r,body,t){
+ const base=sourceWordSpacing(raw,ac,r,body,t);
+ if(base&&fragmentRatio(raw)<.30&&raw.split(' ').length>=base.text.split(' ').length&&raw.split(' ').length-base.text.split(' ').length<=2)return base;
+ if(!ac.otherGray||!r||!ac.gray||!/^([가-힣\s]+)[?!.！？。]?$/.test(raw))return base;
+ // Use multiple ink thresholds because faint strokes and annotations influence a single threshold.
+ // In color-marked rows prefer the color-suppressed image, otherwise compare both variants.
+ let changed=0,sampled=0;const w=ac.canvas.width;
+ for(let y=r.y0;y<r.y1;y+=3)for(let x=body;x<r.x1;x+=3){sampled++;if(Math.abs(ac.gray[y*w+x]-ac.otherGray[y*w+x])>=25)changed++}
+ const marked=ac.photoKey==='color'&&changed/Math.max(1,sampled)>.018;
+ const variants=[{gray:ac.gray,offset:0,w:1}];if(!marked)variants.push({gray:ac.otherGray,offset:0,w:1});
+ for(const offset of [-35,-20,-10,10,20]){variants.push({gray:ac.gray,offset,w:1});if(!marked)variants.push({gray:ac.otherGray,offset,w:1})}
+ const all=[];for(const q of variants){const z=q.gray===ac.gray&&q.offset===0?base:sourceWordSpacing(raw,{gray:q.gray,canvas:ac.canvas},r,body,Math.max(100,Math.min(235,t+q.offset)));if(z)all.push({...z,offset:q.offset})}
+ if(!all.length)return base;
+ const rank=x=>x.score+.20*Math.max(0,fragmentRatio(x.text)-.28)-Math.min(4,all.filter(z=>z.text===x.text).length)*.022+(marked&&x.offset>=0?.06:0);
+ return all.sort((a,b)=>rank(a)-rank(b))[0];
+}
+function prepareCandidate(candidate,ac,r,body,t){
+ const raw=String(candidate.raw||'').replace(/\s+/g,' ').trim();
+ const pixel=ac.photo?photoPixelSpacing(raw,ac,r,body,t):sourceWordSpacing(raw,ac,r,body,t);
+ const symbol=ac.photo?(photoMixedSpacing(raw,candidate.data,candidate.pre,ac,r)||photoSymbolSpacing(raw,candidate.data)):null;const {data,pre,...base}=candidate;
+ // Keep clean v0.4 behavior. On photos, a plausible raw nonfragmented result is retained when
+ // pixel spacing would merge a few existing words; OCR candidate agreement is checked later.
+ const plausible=ac.photo&&pixel&&fragmentRatio(raw)<.30&&raw.split(' ').length>=pixel.text.split(' ').length&&raw.split(' ').length-pixel.text.split(' ').length<=2&&!/^[가-힣]{9,}[?!.]?$/.test(raw);
+ const evidence=ac.photo?(candidate.evidence||photoWordEvidence(candidate.data,candidate.pre,raw)):null;
+ const glyphs=ac.photo?(candidate.glyphs||photoGlyphEvidence(candidate.data,candidate.pre,raw)):null;
+ return {...base,...(ac.photo?{evidence,glyphs}:{}),raw,text:plausible?raw:pixel?.text||symbol||raw,pixel:plausible?null:pixel,photo:!!ac.photo,spacingSource:plausible?'사진 OCR 정상 공백 보존':pixel?'픽셀 간격':symbol?'문자 좌표':'OCR 원문'};
+}
+function spacingForWhole(data,pre,ac,layout){
+ const f=normalizeFull(data.text||'');
+ if(!layout.reliable||layout.choices.length||!layout.rows.length)return f;
+ const lines=f.text.split('\n');
+ if(lines.length!==layout.rows.length)return f;
+ const mapped=layout.rows.map(r=>fullRowCandidate(data,pre,r,r.x0,'전체 위치 대조'));
+ if(mapped.some((x,i)=>!x||compactText(x.text)!==compactText(lines[i])))return f;
+ return {...f,text:lines.map((line,i)=>sourceWordSpacing(line,ac,layout.rows[i],layout.rows[i].x0,layout.threshold)?.text||line).join('\n')};
+}
+function lineCandidate(data,source,label,box){
+ const raw=(data.text||'').trim(),words=getWords(data);
+ const bb=words.filter(w=>w.bbox).map(w=>w.bbox);
+ const conf=Number.isFinite(data.confidence)?data.confidence:0;
+ const flat=raw.replace(/\s+/g,' ').trim(),len=[...compactText(flat)].length;
+ const right=bb.length?Math.max(...bb.map(b=>b.x1)):0,left=bb.length?Math.min(...bb.map(b=>b.x0)):0;
+ const width=source?Math.max(1,(box.x1-box.x0)*source.kx):1;
+ const coverage=source&&bb.length?Math.min(1,(right-left)/width):null;
+ const quality=conf+(coverage===null?0:coverage*16)-(!len?150:0)-(/^[\W_]+$/u.test(flat)&&!hangul.test(flat)?12:0);
+ return {text:flat,raw,confidence:conf,coverage,quality,label,data,pre:source};
+}
+function fullRowCandidate(data,source,r,body,label){
+ const words=getWords(data).filter(w=>w.bbox&&w.text?.trim());
+ const sx=x=>source.box.x0+(x-source.pad)/source.kx,sy=y=>source.box.y0+(y-source.pad)/source.ky;
+ const related=words.filter(w=>{const y=(sy(w.bbox.y0)+sy(w.bbox.y1))/2;return y>=r.y0-r.h*.23&&y<r.y1+r.h*.23&&sx(w.bbox.x1)>body-r.h*.1});
+ if(!related.length||related.some(w=>sx(w.bbox.x0)<body-r.h*.15))return null;
+ related.sort((a,b)=>a.bbox.x0-b.bbox.x0);
+ const left=sx(related[0].bbox.x0),right=Math.max(...related.map(w=>sx(w.bbox.x1)));
+ if(left>body+r.h*.38||right<r.x1-r.h*.42)return null;
+ const raw=related.map(w=>w.text.trim()).join(' ');
+ const confidence=related.reduce((a,w)=>a+(Number(w.confidence)||0),0)/related.length;
+ const coverage=Math.min(1,(right-left)/Math.max(1,r.x1-body));
+ return {text:raw,raw,confidence,coverage,quality:confidence+16*coverage,label,evidence:photoWordEvidence(data,source,raw,related),glyphs:photoGlyphEvidence(data,source,raw,related)};
+}
+function chooseCandidate(list,koreanContext=false){
+ const valid=list.filter(x=>x?.text&&!x.detailOnly);if(!valid.length)return null;
+ const byConsensus=x=>valid.filter(y=>compactText(y.text)===compactText(x.text)).length;
+ // First select literal characters by confidence, coverage and independent agreement. Spacing must not
+ // cause a lower-quality lexical candidate to win. Geometry is used after characters are selected.
+ const best=[...valid].sort((a,b)=>rank(b)-rank(a))[0];
+ const same=valid.filter(x=>compactText(x.text)===compactText(best.text));
+ const photo=best.photo;const sameRaw=photo?same.filter(x=>x.spacingSource==='사진 OCR 정상 공백 보존'):[];const stableRaw=sameRaw.find(x=>sameRaw.filter(y=>y.raw===x.raw).length>=2);if(stableRaw)return {...best,text:stableRaw.raw,pixel:null,spacingSource:'사진 OCR 공백 합의'};
+ const pixel=same.find(x=>x.pixel);
+ if(pixel)return {...best,text:pixel.text,pixel:pixel.pixel,spacingSource:'원본 픽셀'};
+ // Without reliable pixel evidence, choose an existing raw OCR alternative, not an invented spacing.
+ // Only prefer less fragmented Korean text for all-Korean lines, never modify mixed scripts or formulas.
+ if(/^[가-힣\s]+[?!.！？。]?$/.test(best.text)){
+  const picked=[...same].sort((a,b)=>spacingRank(b)-spacingRank(a))[0];
+  return {...best,text:picked.text,spacingSource:'OCR 후보: '+picked.label};
+ }
+ return best;
+ function rank(x){const consensus=Math.min(2,byConsensus(x)-1)*8;const shortSuspicion=koreanContext&&!hangul.test(x.text)&&/^[A-Z@®QOD=()"']{1,5}$/i.test(x.text)?7:0;return x.quality+consensus-shortSuspicion+(x.photo&&x.pixel?4:0)+(x.reverseVerified?12:0);}
+ function spacingRank(x){const agreement=same.filter(y=>y.text===x.text).length;return x.quality+Math.min(2,agreement-1)*5-20*Math.max(0,fragmentRatio(x.text)-.40);}
+}
+function lexicalDisagree(list){return new Set(list.filter(x=>x.text).map(x=>compactText(x.text))).size>1}
+function spacingReview(row){
+ if(row.best?.photo&&fragmentRatio(row.text)>.55&&row.text.split(/\s+/).length>=4)return true;
+ return !row.best?.pixel&&/^[가-힣\s]+[?!.！？。]?$/.test(row.text)&&row.text.split(/\s+/).length>=3&&fragmentRatio(row.text)>.55;
+}
+function buildRows(rows,choices,tailStart=rows.length){
+ const selected=new Map(choices.map((r,i)=>[r,i]));const out=[];let lastGroup=null;
+ for(let i=0;i<rows.length;i++){const txt=rows[i].text.trim();if(i>=tailStart)lastGroup=null;if(selected.has(i)){out.push(CIRCLES[selected.get(i)]+' '+txt);lastGroup='option';}else if(lastGroup==='option'){if(txt)out[out.length-1]+=' '+txt;}else{if(txt)out.push(txt);}}
+ return out.join('\n');
+}
+function bounded(promise,ms,label){let timer;return Promise.race([promise,new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error(label+' 시간 초과')),ms)})]).finally(()=>clearTimeout(timer))}
+async function runOCR(source){
+ const start=performance.now(),guard={cancelled:false,worker:null};let MAX_CALLS=44,MAX_MS=110000;
+ ocrAbort=guard;guard.signal=new Promise((_,reject)=>{guard.rejectCancel=reject});guard.signal.catch(()=>{});
+ const job=(p,ms,label)=>bounded(Promise.race([p,guard.signal]),Math.max(1,Math.min(ms,MAX_MS-(performance.now()-start))),label);
+ let ac,full=null,worker,bestWorker,model='kor+eng',calls=0,log=[],result=null,bestState='미사용';
+ const check=()=>{if(guard.cancelled)throw Error('취소됨');if(performance.now()-start>MAX_MS)throw Error('문자 추출 제한 시간 초과')};
+ const stage=label=>{check();setOCRStatus(label);};
+ async function recognize(pre,psm,label,engine=worker,engineModel=model){
+ try{check();if(calls>=MAX_CALLS)throw Error('재인식 횟수 제한');calls++;stage(label+' · '+calls+'회');
+ await job(engine.setParameters({tessedit_pageseg_mode:String(psm),preserve_interword_spaces:'0'}),12000,'OCR 설정');
+ const {data}=await job(engine.recognize(pre.canvas,{}, {text:true,blocks:true}),35000,'OCR 실행');check();
+ log.push({label,psm,model:engineModel,confidence:Math.round(data.confidence||0),text:(data.text||'').trim()});return data;
+ }finally{freeCanvas(pre.canvas)}
+ }
+ async function switchModel(next){check();if(model===next)return;stage('한글 단독 인식 준비 중…');await job(worker.reinitialize(next,1),25000,'OCR 언어 변경');model=next}
+ try{
+ stage('원본 이미지 분석 중…');ac=await analysisCanvas(source);const layout=selectOCRLayout(ac,$('forcePhotoOCR')?.checked===true);if(ac.photo){MAX_CALLS=96;MAX_MS=215000;try{publishOCRPreviews(ac)}catch(e){appendOCRLog('복원 미리보기 표시 실패: '+(e?.message||e));}}else ac.rgba=null;
+ appendOCRLog('OCR v'+OCR_VERSION+' | 기존 Tesseract v0.8 경로 | 원본 '+ac.originalWidth+'×'+ac.originalHeight+' / 분석 '+layout.w+'×'+layout.h+'\n테두리 '+(layout.frame?'확인':'미확인')+' / 물리적 줄 '+layout.rows.length+' / 원형 번호 후보 '+layout.choices.length+' / 구조 모드 '+(layout.reliable?'가능':'보류')+(ac.photo?' / 후속 본문 시작 '+((layout.tailStart??layout.rows.length)+1):''));
+ appendOCRLog('줄 위치: '+layout.rows.map((r,i)=>'#'+(i+1)+' y='+r.y0+'~'+r.y1+(r.ring?' 원형 후보':'')).join(', '));
+ stage('OCR 준비 중… (최초 언어 데이터 다운로드 가능)');const T=await job(loadOCR(),30000,'OCR 로딩');check();
+ const creating=T.createWorker('kor+eng',1,{logger:m=>{if(!guard.cancelled&&(!worker||m.status!=='recognizing text'))setOCRStatus('OCR 준비: '+m.status+' '+Math.round((m.progress||0)*100)+'%')}});
+ creating.then(w=>{if(guard.cancelled||ocrAbort!==guard)w.terminate().catch(()=>{})}).catch(()=>{});
+ worker=await job(creating,60000,'OCR 초기화');guard.worker=worker;check();
+ const totalBox={x0:0,y0:0,x1:layout.w,y1:layout.h};
+ const fullPre=cropOCR(ac.restorationOK?ac.restoredCanvas:ac.canvas,layout.frame||totalBox,{scale:Math.min(4,Math.max(1,48/Math.max(1,layout.typical))),mode:0});
+ const fd=await recognize(fullPre,6,ac.restorationOK?'복원 영상 전체 문자 추출':'전체 문자 추출');const f=spacingForWhole(fd,fullPre,ac,layout);full={...f,confidence:fd.confidence||0};
+ if(!layout.reliable||(!layout.choices.length&&!ac.photo)){
+ // Irregular page: conservative full-frame alternatives, preserve source numbers and line breaks.
+ const altPre=cropOCR(ac.photo?ac.originalCanvas:ac.canvas,layout.frame||totalBox,{scale:Math.min(4,Math.max(1,50/Math.max(1,layout.typical))),mode:1});const alt=await recognize(altPre,6,'전체 대비 재추출');
+ const a=spacingForWhole(alt,altPre,ac,layout);const score=(x,c)=>c+(x.explicit?12:0)+Math.min(8,x.text.length/20);
+ if(score(a,alt.confidence||0)>score(full,full.confidence)){full={...a,confidence:alt.confidence||0}}
+ if(!full.text||full.confidence<70){const loose=await recognize(cropOCR(ac.canvas,totalBox,{scale:Math.min(3,Math.max(1,48/Math.max(1,layout.typical))),mode:0}),11,'분산 문자 재추출');const l=normalizeFull(loose.text||'');if(score(l,loose.confidence||0)>score(full,full.confidence))full={...l,confidence:loose.confidence||0}}
+ if(!full.text)throw Error('읽을 수 있는 문자가 없습니다.');
+ result={text:full.text,message:'전체 문자 추출 완료. 보기 구조를 확정하지 못했습니다. 원본과 대조해 누락·번호·수식을 확인하세요.',mode:'전체 후보'};
+ }else{
+ const rows=[],choiceSet=new Set(layout.choices);const koreanContext=hangul.test(fd.text||'');
+ function addCandidate(x,c){if(c)x.list.push(prepareCandidate(c,ac,x.r,x.body,layout.threshold));x.best=chooseCandidate(x.list,koreanContext);x.text=x.best?.text||''}
+ // Complete the primary pass for every physical row BEFORE optional retries. This preserves all options.
+ for(let i=0;i<layout.rows.length;i++){
+  const r=layout.rows[i],isChoice=choiceSet.has(i),body=isChoice?r.ring.bodyX:r.x0;
+  const xPad=Math.max(1,Math.round(r.h*.05));const yp=ac.photo?Math.max(1,Math.round(r.h*.08)):0;
+  const b={x0:Math.max(isChoice?r.ring.x1+1:layout.box.x0,body-xPad),x1:Math.min(layout.box.x1,r.x1+xPad),y0:ac.photo?Math.max(i?Math.floor((layout.rows[i-1].y1+r.y0)/2):0,r.y0-yp):r.y0,y1:ac.photo?Math.min(i+1<layout.rows.length?Math.ceil((layout.rows[i+1].y0+r.y1)/2):layout.h,r.y1+yp):r.y1};
+  const x={r,b,body,list:[],best:null,text:''};rows.push(x);
+  addCandidate(x,fullRowCandidate(fd,fullPre,r,body,'전체 OCR 위치 대조'));
+  const scale=Math.min(5,Math.max(ac.photo?1:.65,(ac.photo?60:48)/r.h));
+  const restored=ac.restorationOK&&ac.restoredRows?.[i];
+  const pre=cropOCR(restored?ac.restoredCanvas:ac.canvas,b,{scale,mode:0});
+  const d=await recognize(pre,7,(restored?'복원 줄 ':'줄 ')+(i+1)+'/'+layout.rows.length+' 본문 인식');
+  addCandidate(x,lineCandidate(d,pre,restored?'복원 줄 PSM7':'줄 PSM7',b));
+ }
+ let optionalStopped=false;
+ const canRetry=()=>!optionalStopped&&!guard.cancelled&&calls<MAX_CALLS&&performance.now()-start<MAX_MS-18000;
+ const needsRetry=x=>!x.best||x.best.confidence<82||(x.best.coverage!==null&&x.best.coverage<.70)||lexicalDisagree(x.list)||spacingReview(x)||(koreanContext&&!hangul.test(x.text)&&x.r.x1-x.body<x.r.h*4);
+ // Optional failure must not discard previously recognized complete/numbered rows.
+ async function optional(fn){try{await fn();return true}catch(e){if(guard.cancelled)throw e;optionalStopped=true;appendOCRLog('선택적 추가 인식 중단: '+describe(e));return false}}
+ for(const x of (ac.photo?[]:rows.filter(needsRetry))){
+  if(!canRetry())break;
+  await optional(async()=>{const pre=cropOCR(ac.canvas,x.b,{scale:Math.min(5,Math.max(.8,62/x.r.h)),mode:1});const d=await recognize(pre,7,'줄 '+(rows.indexOf(x)+1)+' 대비 재인식');addCandidate(x,lineCandidate(d,pre,'줄 대비 PSM7',x.b))});
+ }
+ // Photo-specific optional candidates, before Korean-only mode. Re-read reverse color labels
+ // and disputed/long lines in chunks, while retaining all previous complete text.
+ if(ac.photo){
+  // Restore may improve ink but can erase portions of glyphs: compare baseline page
+  // and affected rows before optional detail passes. No reconstructed characters.
+  if(ac.restorationOK&&canRetry())await optional(async()=>{
+   const pre=cropOCR(ac.canvas,totalBox,{scale:Math.min(4,Math.max(1,48/Math.max(1,layout.typical))),mode:0});
+   const bd=await recognize(pre,6,'복원 전 전체 OCR 대조'),base=spacingForWhole(bd,pre,ac,layout);
+   for(const x of rows)addCandidate(x,fullRowCandidate(bd,pre,x.r,x.body,'복원 전 전체 위치'));
+   // Preserve a baseline fallback if it is demonstrably more complete.
+   if((base.explicit===layout.choices.length&&full.explicit!==base.explicit&&compactText(base.text).length>=compactText(full.text).length*.86)||compactText(base.text).length>compactText(full.text).length*1.22)full={...base,confidence:bd.confidence||0};
+  });
+  for(let i=0;i<rows.length;i++){
+   if(!ac.restorationOK||!canRetry()||calls>=MAX_CALLS-22)break;if(!ac.restoredRows?.[i])continue;
+   const x=rows[i];await optional(async()=>{const pre=cropOCR(ac.canvas,x.b,{scale:Math.min(5,Math.max(1,60/x.r.h)),mode:0});const d=await recognize(pre,7,'복원 전 줄 '+(i+1)+' 대조');const c=lineCandidate(d,pre,'복원 전 줄',x.b);addCandidate(x,c);});
+  }
+  // Original whole-page OCR as independent evidence; any unassigned recognized text is logged
+  // instead of silently inventing its position in the structured list.
+  if(canRetry())await optional(async()=>{
+   const pre=cropOCR(ac.originalCanvas,totalBox,{scale:Math.min(4,Math.max(1,50/Math.max(1,layout.typical))),mode:1});
+   const od=await recognize(pre,6,'사진 원본 전체 대조');
+   for(const x of rows)addCandidate(x,fullRowCandidate(od,pre,x.r,x.body,'사진 원본 전체 위치'));
+   const outside=getWords(od).filter(w=>w.bbox&&w.confidence>=76&&w.text?.trim()&&![...rows].some(x=>{const y=pre.box.y0+((w.bbox.y0+w.bbox.y1)/2-pre.pad)/pre.ky;return y>=x.r.y0-x.r.h*.25&&y<=x.r.y1+x.r.h*.25}));if(outside.length)appendOCRLog('행 외 원문 인식 후보(잘린 번호/필기/누락 여부 확인): '+outside.map(w=>w.text).join(' '));
+  });
+  for(const x of rows){
+   if(!canRetry())break;
+   const rb=reverseLabelBox(ac.gray,layout.w,x.r,layout.threshold);
+   if(rb&&!(choiceSet.has(rows.indexOf(x)))){
+    await optional(async()=>{
+     const lp=cropOCR(ac.canvas,rb.label,{scale:Math.min(4,Math.max(1,65/x.r.h)),mode:3});const ld=await recognize(lp,7,'반전 색상 제목');
+     const bp=cropOCR(ac.canvas,rb.body,{scale:Math.min(4,Math.max(1,65/x.r.h)),mode:0});const bd=await recognize(bp,7,'제목 본문 분리');
+     const lr=(ld.text||'').trim().replace(/\s+/g,' '),br=(bd.text||'').trim().replace(/\s+/g,' ');const l=photoSymbolSpacing(lr,ld)||lr,b=photoMixedSpacing(br,bd,bp,ac,{...x.r,...rb.body,h:x.r.h})||photoSymbolSpacing(br,bd)||br;
+     x.reverseBody={text:b,confidence:bd.confidence};x.reverseLabel={text:l,confidence:ld.confidence};
+     if(l&&b&&ld.confidence>=62&&bd.confidence>=55){const conf=Math.min(ld.confidence,bd.confidence);addCandidate(x,{raw:l+' '+b,text:l+' '+b,confidence:conf,coverage:1,quality:(ld.confidence+bd.confidence)/2+20,reverseVerified:true,label:'반전 라벨+본문'});
+       // Two spatially separate, readable regions are substantive evidence for a label missing in full pass.
+       const combined=x.list.at(-1);const partial=compactText(x.text),complete=compactText(combined.text);
+       if(complete.endsWith(partial)&&complete.length>partial.length){x.best=combined;x.text=combined.text;}
+     }else{x.photoReview=true;appendOCRLog('반전 제목 일부 인식 불확실: 원본과 대조 필요');}
+    });
+   }
+  }
+  // Reread annotated/unreliable photo rows at larger glyph size, with two local ink treatments.
+  // Prioritize marked question/tail rows; all primary rows and number layout already preserved.
+  const detailOrder=rows.map((x,i)=>{x.marks=photoMarkRegions(ac,x.r,x.body,layout.typical);if(x.marks.length)x.photoReview=true;return {x,i,priority:(x.marks.length?40:0)+(needsRetry(x)?15:0)+(!choiceSet.has(i)?12:0)+(i>=layout.tailStart?8:0)}}).sort((a,b)=>b.priority-a.priority);
+  for(const {x,i} of detailOrder.filter(({x})=>x.marks.length||needsRetry(x)).slice(0,4)){
+   if(!canRetry())break;if(reverseLabelBox(ac.gray,layout.w,x.r,layout.threshold))continue;
+   appendOCRLog('사진 정밀 대상 '+(i+1)+'행: 표시 후보 '+(x.marks.map(m=>m.x0+'~'+m.x1).join(', ')||'없음'));
+   const baseLen=compactText(x.text).length,detail=[];
+   for(let m=0;m<2;m++){
+    if(!canRetry())break;
+    await optional(async()=>{const pre=photoDetailPre(ac,x.b,x.r,m),d=await recognize(pre,7,'정밀 줄 '+(i+1)+' / '+(m?'국소 적응 대비':'진한 인쇄 획'));const c=lineCandidate(d,pre,'사진 정밀 '+(m?'적응 대비':'진한 획'),pre.box);
+     if(c.confidence>=58&&compactText(c.text).length>=Math.max(2,baseLen*.83)&&(c.coverage===null||c.coverage>=.70))detail.push(c);});
+   }
+   for(const c of detail){
+    const key=compactText(c.text),same=x.list.some(v=>!v.detailOnly&&compactText(v.text)===key)||detail.filter(v=>compactText(v.text)===key).length===2;
+    const mixedSafe=photoProse(x.text)||JSON.stringify(x.text.match(/[A-Za-z0-9=×÷√∑±≤≥^]+/g)||[])===JSON.stringify(c.text.match(/[A-Za-z0-9=×÷√∑±≤≥^]+/g)||[]);
+    if(same&&mixedSafe)addCandidate(x,c);
+    else{x.list.push({...prepareCandidate(c,ac,x.r,x.body,layout.threshold),detailOnly:true});x.photoReview=true;appendOCRLog('정밀 단독 후보 보류 '+(i+1)+'행: '+c.text);}
+   }
+  }
+  // Load the non-quantized Korean model only for photo mode. Its cache is named separately
+  // from the default best_int model. Release its worker before continuing ordinary retries.
+  if(canRetry()&&performance.now()-start<MAX_MS-70000){
+   let abandoned=false;
+   try{
+    stage('사진 고정밀 한글 모델 준비 중… (최초 다운로드)');
+    bestState='준비 중';
+    const creatingBest=T.createWorker('kor',1,{langPath:PHOTO_BEST_PATH,gzip:false,cachePath:'test-env-v08-tessdata-best-4.1.0',logger:m=>{if(!guard.cancelled&&!abandoned&&!bestWorker)setOCRStatus('사진 고정밀 모델: '+m.status+' '+Math.round((m.progress||0)*100)+'%')}});
+    creatingBest.then(w=>{if(abandoned||guard.cancelled||ocrAbort!==guard)w.terminate().catch(()=>{})}).catch(()=>{});
+    bestWorker=await job(creatingBest,45000,'사진 고정밀 한글 모델 초기화');check();
+    bestState='초기화 완료';appendOCRLog('v0.8 고정밀 모델 실제 초기화 성공: tessdata_best 4.1.0 / kor / 별도 캐시');
+    const bestRead=async(pre,psm,label)=>recognize(pre,psm,label,bestWorker,'kor / tessdata_best 4.1.0');
+    const order=rows.map((x,i)=>({x,i,priority:(x.marks?.length?30:0)+(needsRetry(x)?14:0)+(!choiceSet.has(i)?8:0)+(i>=layout.tailStart?5:0)})).sort((a,b)=>b.priority-a.priority);
+    // Every eligible Korean row gets one primary read (including short high-confidence
+    // options). A second raster is used for the first six prioritized rows.
+    let modelReads=0;
+    for(const {x,i} of order){
+     if(modelReads>=12||calls>=MAX_CALLS-16||performance.now()-start>=MAX_MS-35000)break;
+     const rb=reverseLabelBox(ac.gray,layout.w,x.r,layout.threshold);
+     if(rb&&!choiceSet.has(i)){
+      const labels=[];
+      for(let m=0;m<2;m++){
+       const pre=photoReversePre(m?ac.originalCanvas:ac.canvas,rb.label,x.r.h,!!m);
+       const d=await bestRead(pre,m?8:7,'고정밀 반전 제목 '+(i+1)+' / '+(m+1));modelReads++;
+       labels.push({text:String(d.text||'').trim().replace(/\s+/g,''),confidence:Number(d.confidence)||0});
+      }
+      if(x.reverseLabel?.text)labels.push({text:compactText(x.reverseLabel.text),confidence:Number(x.reverseLabel.confidence)||0});
+      const valid=labels.filter(z=>/^[가-힣]{2,8}$/.test(z.text)&&z.confidence>=69);
+      const chosen=valid.find(z=>z.confidence>=78&&valid.some(q=>q!==z&&q.text===z.text));
+      const body=x.reverseBody;
+      if(chosen&&body?.confidence>=65&&body.text){
+       const raw=chosen.text+' '+body.text;const combined={raw,text:raw,confidence:Math.min(chosen.confidence,body.confidence),coverage:1,quality:(chosen.confidence+body.confidence)/2+20,reverseVerified:true,label:'고정밀 반전 제목 합의'};
+       addCandidate(x,combined);const now=compactText(x.text),complete=compactText(raw);
+       if(complete.endsWith(now)&&complete.length>now.length){x.best=x.list.at(-1);x.text=raw;}
+       appendOCRLog('고정밀 반전 제목 확인 '+(i+1)+'행: '+raw);
+      }else appendOCRLog('고정밀 반전 제목 보류 '+(i+1)+'행: '+labels.map(z=>z.text+' ['+Math.round(z.confidence)+']').join(' / '));
+      continue;
+     }
+     if(!photoProse(x.text)&&!(/^[가-힣\s]+[?!.！？。]?$/.test(x.text)&&x.text))continue;
+     const pre=photoDetailPre(ac,x.b,x.r,0),d=await bestRead(pre,7,'고정밀 줄 '+(i+1)+' / 진한 획');modelReads++;
+     const c=lineCandidate(d,pre,'고정밀 진한 획',pre.box);
+     if(c.text)x.list.push({...prepareCandidate(c,ac,x.r,x.body,layout.threshold),bestModel:true,family:'best-dark',detailOnly:true});
+    }
+    for(const {x,i} of order.slice(0,8)){
+     if(modelReads>=20||calls>=MAX_CALLS-14||performance.now()-start>=MAX_MS-32000)break;
+     if(!x.list.some(c=>c.bestModel))continue;
+     const pre=photoDetailPre(ac,x.b,x.r,1),d=await bestRead(pre,7,'고정밀 줄 '+(i+1)+' / 국소 대비');modelReads++;
+     const c=lineCandidate(d,pre,'고정밀 국소 대비',pre.box);
+     if(c.text)x.list.push({...prepareCandidate(c,ac,x.r,x.body,layout.threshold),bestModel:true,family:'best-adaptive',detailOnly:true});
+    }
+    // A short actual crop from each disputed row can recover characters even if its
+    // complete-line transcription differs. Anchor matching is mandatory.
+    let localCount=0;
+    for(const {x,i} of order){
+     if(localCount>=4||calls>=MAX_CALLS-12||performance.now()-start>=MAX_MS-28000)break;
+     const plans=photoLocalPlans(x,x.marks||[],layout);if(!plans.length)continue;
+     const plan=plans[0],pre=photoDetailPre(ac,plan.b,x.r,0),d=await bestRead(pre,7,'고정밀 실제 구간 '+(i+1)+'행');modelReads++;localCount++;
+     const c=lineCandidate(d,pre,'고정밀 좌표 구간',pre.box),ev=photoLocalEvidence(x.text,plan,c,'best-local-dark');
+     if(ev)x.list.push({...ev,bestModel:true});else appendOCRLog('고정밀 구간 보류 '+(i+1)+'행: '+c.text);
+    }
+    bestState=modelReads?'사용 ('+modelReads+'회)':'초기화 완료, 대상 줄 없음';appendOCRLog('v0.8 고정밀 인식 '+modelReads+'회; 줄 전체 자동 교체 대신 부분 근거 비교');
+   }catch(e){if(guard.cancelled)throw e;bestState='일부/미사용(기본 OCR 계속)';appendOCRLog('v0.8 고정밀 모델 실패 또는 중단, 기존 OCR 결과 유지: '+describe(e));}
+   finally{abandoned=true;if(bestWorker){try{await bounded(bestWorker.terminate(),3000,'고정밀 OCR 종료')}catch{}bestWorker=null;}}
+  }else{bestState='시간/횟수 제한으로 생략';appendOCRLog('v0.8 고정밀 모델 생략: 기본 OCR 결과 유지');}
+  for(const x of rows){
+   if(!canRetry()||calls>=MAX_CALLS-18||performance.now()-start>MAX_MS-42000)break;
+   if(!needsRetry(x)&&x.best?.pixel&&!(x.r.x1-x.body>x.r.h*12&&!choiceSet.has(rows.indexOf(x))))continue;
+   await optional(async()=>{const pre=cropOCR(ac.otherCanvas,x.b,{scale:Math.min(5,Math.max(1,64/x.r.h)),mode:0});const d=await recognize(pre,7,'사진 다른 전처리 줄 '+(rows.indexOf(x)+1));addCandidate(x,lineCandidate(d,pre,'사진 다른 전처리',x.b));});
+  }
+  // Prefer chunk pass for visually wide/uncertain rows, not as unconditional replacement.
+  for(const x of [...rows].sort((a,b)=>Number(choiceSet.has(rows.indexOf(a)))-Number(choiceSet.has(rows.indexOf(b))))){
+   if(!canRetry()||calls>=MAX_CALLS-16||performance.now()-start>MAX_MS-42000)break;
+   if(!needsRetry(x)&&x.best?.pixel&&!(x.r.x1-x.body>x.r.h*12&&!choiceSet.has(rows.indexOf(x))))continue;
+   if(reverseLabelBox(ac.gray,layout.w,x.r,layout.threshold))continue;
+   const chunks=photoChunks(ac.gray,layout.w,x.r,x.body,layout.threshold);
+   if(chunks.length<2||calls+chunks.length>MAX_CALLS)continue;
+   await optional(async()=>{
+    const parts=[];for(const b of chunks){if(!canRetry())return;const pre=cropOCR(ac.canvas,b,{scale:Math.min(5,Math.max(1,70/x.r.h)),mode:0});const d=await recognize(pre,7,'긴 줄 분할 '+(rows.indexOf(x)+1)+'-'+(parts.length+1));const p=lineCandidate(d,pre,'부분',b);if(!p.text)return;parts.push(p)}
+    const conf=parts.reduce((n,p)=>n+p.confidence,0)/parts.length,raw=parts.map(p=>p.text).join(' ');let offset=0;const mappedParts=parts.map(p=>{const ev=photoWordEvidence(p.data,p.pre,p.raw);const base=offset;offset+=compactText(p.raw).length;return ev?.map(z=>({...z,start:z.start+base,end:z.end+base}));});const evidence=mappedParts.every(Boolean)?mappedParts.flat():null;
+    const length=[...compactText(raw)].length,prev=[...compactText(x.text)].length;
+    // completeness may outweigh a short high-confidence output only if all chunks were recognized.
+    if(parts.every(p=>p.confidence>=58)&&length>=Math.max(2,prev*.8))addCandidate(x,{text:raw,raw,confidence:conf,coverage:Math.min(1,parts.reduce((n,p)=>n+(p.coverage??.75),0)/parts.length),quality:conf+13+(length>prev?4:0),evidence,label:'긴 줄 분할 대조'});
+   });
+  }
+ }
+ const retry=rows.filter(x=>koreanContext&&(!ac.photo||photoProse(x.text)||!/[A-Za-z0-9]/.test(x.text))&&(!x.best||x.best.confidence<78||(!hangul.test(x.text)&&x.r.x1-x.body<x.r.h*4)||lexicalDisagree(x.list)||spacingReview(x)));
+ if(retry.length&&canRetry()&&await optional(()=>switchModel('kor'))){
+  // Korean-only candidate competes with original mixed-language result; never blindly replaces it.
+  for(const x of (ac.photo?[...retry].sort((a,b)=>Number(!!b.marks?.length)-Number(!!a.marks?.length)||Number(choiceSet.has(rows.indexOf(a)))-Number(choiceSet.has(rows.indexOf(b)))):retry)){
+   if(!canRetry()||(ac.photo&&(calls>=MAX_CALLS-12||performance.now()-start>MAX_MS-35000)))break;
+   await optional(async()=>{const pre=cropOCR(ac.canvas,x.b,{scale:Math.min(5,Math.max(.8,62/x.r.h)),mode:0});const d=await recognize(pre,x.r.x1-x.body<x.r.h*4?8:7,'한글 단독 줄 '+(rows.indexOf(x)+1)+' 재인식');addCandidate(x,lineCandidate(d,pre,'한글 단독',x.b))});
+  }
+ }
+ // For unresolved lexical disagreement, re-read only the disputed word from physical ink groups.
+ // Only accept words already seen among independent line candidates, with matching length/high confidence.
+ for(const x of (ac.photo?[]:rows)){
+  if(!canRetry())break;
+  if(!x.best?.pixel||!lexicalDisagree(x.list))continue;
+  const groups=x.best.pixel.groups,current=x.best.text.split(' ');
+  if(current.length!==groups.length)continue;
+  const alternatives=x.list.filter(v=>v.pixel&&v.text.split(' ').length===current.length&&v.pixel.counts.join(',')===x.best.pixel.counts.join(',')).map(v=>v.text.split(' '));
+  for(let j=0;j<current.length;j++){
+   if(!canRetry())break;
+   const choices=[...new Set([current[j],...alternatives.map(v=>v[j])])];if(choices.length<2)continue;
+   await optional(async()=>{const b=groups[j],pre=cropOCR(ac.canvas,b,{scale:Math.min(5,Math.max(1,60/(b.y1-b.y0))),mode:1});const d=await recognize(pre,8,'불일치 어절 '+(rows.indexOf(x)+1)+'-'+(j+1));const word=compactText(d.text||'');
+    if(d.confidence>=86&&choices.includes(word)){appendOCRLog('어절 재인식 채택: '+current[j]+' → '+word);current[j]=word}
+   });
+  }
+  x.text=current.join(' ');
+ }
+ // Local recovery may discover a word absent in every full-line result.
+ // Only dual OCR agreement with unchanged context can change the selected text.
+ if(ac.photo){
+  let remaining=6;const ordered=rows.map((x,i)=>({x,i,plans:photoLocalPlans(x,x.marks||[],layout)})).filter(q=>q.plans.length).sort((a,b)=>(b.plans[0].priority+(!choiceSet.has(b.i)?16:0))-(a.plans[0].priority+(!choiceSet.has(a.i)?16:0)));
+  // Round-robin first region of each row, then second; prevent one long line consuming budget.
+  const jobs=[];for(let k=0;k<3;k++)for(const q of ordered)if(q.plans[k])jobs.push({...q,plan:q.plans[k]});
+  const accepted=new Map();
+  for(const {x,i,plan} of jobs){
+   if(!canRetry()||remaining<=0||calls+2>MAX_CALLS)break;
+   if((accepted.get(x)||[]).some(a=>a.start<plan.end&&plan.start<a.end))continue;
+   remaining--;
+   await optional(async()=>{
+    const results=[];for(let m=0;m<2;m++){if(!canRetry())return;const pre=photoDetailPre(ac,plan.b,x.r,m),d=await recognize(pre,7,'표시/불일치 구간 '+(i+1)+'행 / '+(m+1));results.push(lineCandidate(d,pre,'좌표 구간',pre.box));}
+    for(let m=0;m<results.length;m++){const ev=photoLocalEvidence(x.text,plan,results[m],'local-'+m);if(ev)x.list.push(ev);}
+    const candidate=photoLocalAgreement(plan,results[0],results[1]);
+    if(candidate){const a=accepted.get(x)||[];a.push({...plan,replacement:candidate});accepted.set(x,a);appendOCRLog('구간 합의 후보 '+(i+1)+'행: '+plan.old+' → '+candidate+' (원본 확인 필요)');}
+    else {x.photoReview=true;appendOCRLog('구간 대조 보류 '+(i+1)+'행: '+plan.old+' / '+results.map(r=>r.text+' ['+Math.round(r.confidence)+']').join(' | '));}
+   });
+  }
+  for(const x of rows){
+   const patches=accepted.get(x)||[],partial=photoSegmentPatches(x.text,x.list,x.marks||[]);
+   for(const p of partial)if(!patches.some(q=>q.start<p.end&&p.start<q.end)){patches.push(p);appendOCRLog('v0.8 부분 문자 근거 '+(rows.indexOf(x)+1)+'행: '+p.old+' → '+p.replacement+' ['+p.support+'] (원본 확인 필요)');}
+   for(const p of patches.sort((a,b)=>b.start-a.start))x.text=replaceCompactSpan(x.text,p.start,p.end,p.replacement);
+   if(patches.length)x.text=x.text.replace(/ {2,}/g,' ').trim();
+   if(patches.length)x.photoReview=true;
+  }
+ }
+ if(ac.photo)for(const x of rows){const fix=photoVerifiedSpacing(x.text,x.list,ac,x.r,x.body,layout.threshold);if(fix){appendOCRLog('공백 좌표 합의 '+(rows.indexOf(x)+1)+'행: '+x.text+' → '+fix.text+' (경계 '+fix.count+'개 / 픽셀 후보 '+fix.pixelVotes+'표)');x.text=fix.text;}}
+ if(ac.photo)for(const x of rows){const fix=photoCenterSpacing(x.text,x.list,x.r);if(fix){appendOCRLog('v0.8 글자 중심 간격 '+(rows.indexOf(x)+1)+'행: '+x.text+' → '+fix.text+' (경계 '+fix.count+'개)');x.text=fix.text;}}
+ const missing=rows.filter(x=>!x.text),uncertain=rows.filter(x=>!x.best||x.best.confidence<78||(x.best.coverage!==null&&x.best.coverage<.65)||lexicalDisagree(x.list)||spacingReview(x)||x.photoReview);
+ // Blank body is not invented. Preserve full candidate if region recognition yielded nothing.
+ // Use whole-page OCR if a confident explicit sequence contradicts the inferred number count.
+ const structured=buildRows(rows,layout.choices,layout.tailStart??rows.length);
+ const markerEvidence=layout.choices.map((rowIndex,idx)=>{
+   const r=layout.rows[rowIndex],matches=getWords(fd).filter(w=>w.bbox&&w.confidence>=86&&sourceMarker(w,r,fullPre));
+   const n=matches.map(w=>plainNumber(explicitMarker(w.text.trim()))).find(Boolean)||0;
+   return {expected:idx+1,recognized:n};
+ });
+ function sourceMarker(w,r,p){const x=p.box.x0+(w.bbox.x0-p.pad)/p.kx,y=p.box.y0+((w.bbox.y0+w.bbox.y1)/2-p.pad)/p.ky;
+ return x>=r.x0-r.h*.25&&x<r.ring.x1&&y>=r.y0&&y<=r.y1}
+ const numberConflict=markerEvidence.filter(x=>x.recognized).length>=2&&markerEvidence.some(x=>x.recognized&&x.expected!==x.recognized);
+ appendOCRLog('번호 원문 OCR 근거: '+markerEvidence.map(x=>x.expected+'→'+(x.recognized||'미확인')).join(', '));
+ if(missing.length||!structured||numberConflict||(layout.choices.length>0&&full.explicit>0&&full.explicit!==layout.choices.length)){
+ result={text:full.text||structured,message:'주의: 누락 또는 원본 번호 불일치 가능성이 있습니다. 전체 OCR 결과를 표시합니다. 진단 정보와 원본을 대조하세요.',mode:'전체 보존(영역 불완전)'};
+ }else{
+ result={text:layout.choices.length?structured:normalizeFull(structured).text,message:(uncertain.length?'주의: '+uncertain.length+'개 줄의 인식 결과가 일치하지 않거나 신뢰도가 낮습니다. ':'문자 추출 완료. ')+(layout.choices.length?layout.choices.length+'개 원형 번호 위치를 확인해 순서로 추정 보정했습니다. ':'보기 번호를 확정하지 못했습니다. ')+(ac.photo?'사진 복원·원본 후보 및 정밀 구간 대조. 고정밀 모델: '+bestState+'. 특히 부정 표현·숫자·필기 겹침·해설은 반드시 확인하세요. ':'')+(optionalStopped?'추가 인식이 중단되었습니다. ':'')+'원본과 대조하세요.',mode:'영역별 재인식'};
+ }
+ for(let i=0;i<rows.length;i++){const x=rows[i];appendOCRLog('줄 '+(i+1)+' 선택: '+(x.best?.label||'미인식')+' / '+(x.best?Math.round(x.best.confidence):'-')+' / '+x.best?.spacingSource+' / '+x.text+'\n  후보: '+x.list.map(v=>v.label+' ['+Math.round(v.confidence)+'] 원문 '+(v.raw||v.text)+' → '+v.text+(v.pixel?' (픽셀 '+v.pixel.score.toFixed(3)+')':'')).join(' | '))}
+ }
+ if(guard.cancelled)throw Error('취소됨');if(!result?.text?.trim())throw Error('빈 OCR 결과');
+ return result;
+ }catch(e){
+ if(!guard.cancelled&&full?.text){result={text:full.text,message:'주의: 추가 인식이 완료되지 않아 전체 OCR 결과를 표시합니다. '+describe(e)+' 원본과 비교하세요.',mode:'전체 보존(시간/오류)'};return result}
+ if(guard.cancelled)throw Error('취소됨');
+ throw e;
+ }finally{
+ guard.cancelled=true;if(bestWorker)try{await bounded(bestWorker.terminate(),3000,'고정밀 OCR 종료')}catch{}if(worker)try{await bounded(worker.terminate(),5000,'OCR 종료')}catch{}
+ freeCanvas(ac?.canvas);freeCanvas(ac?.originalCanvas);freeCanvas(ac?.otherCanvas);freeCanvas(ac?.restoredCanvas);
+ for(const x of log)appendOCRLog('['+x.label+' / PSM '+x.psm+' / '+x.model+' / '+x.confidence+'점]\n'+x.text);
+ appendOCRLog('최종: '+(result?.mode||'취소/실패')+' / '+calls+'회 / '+((performance.now()-start)/1000).toFixed(1)+'초'+(result?'\n'+result.text:''));
+ if(ocrAbort===guard)ocrAbort=null;
+ }
+}
+// v1.0: preserve the recognition model and input path verified by the user in v0.9.
+// Original-image-first, preserve model-produced spaces and punctuation; processed
+// frames are optional/fallback candidates. Never silently replace user text.
+const PADDLE_MODEL={
+ name:'korean_PP-OCRv5_mobile_rec_onnx',revision:'5c6f574b8e2230adf4287b33e736d71b9fabd28e',
+ base:'https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx/resolve/5c6f574b8e2230adf4287b33e736d71b9fabd28e/',
+ sha256:'92f0b7785e64fc9090106a241cf4c1eb97472824558272751b88a2a4476d3a08',
+ ort:'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/',yaml:'https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js'
+};
+// PaddleX CTC: blank at zero, repeat-collapse BEFORE blank removal. The official
+// dictionary contains Jamo, so compose recognized modern Hangul with NFC.
+function paddleDictionary(config){
+ const d=config?.PostProcess?.character_dict;
+ const pre=config?.PreProcess?.transform_ops?.find(x=>x.RecResizeImg)?.RecResizeImg?.image_shape;
+ if(config?.Global?.model_name!=='korean_PP-OCRv5_mobile_rec'||config.PostProcess.name!=='CTCLabelDecode'||!Array.isArray(d)||d.length<100||!d.every(x=>typeof x==='string'&&x.length>0)||!Array.isArray(pre)||pre.join(',')!=='3,48,320')throw Error('공식 모델 설정/문자 사전 형식이 일치하지 않습니다.');
+ return ['',...d,...(config.PostProcess.use_space_char===false?[]:[' '])];
+}
+function paddleDecode(data,dims,dict){
+ if(dims.length!==3||dims[0]!==1||dims[2]!==dict.length||dims[1]<1||data.length!==dims[1]*dims[2])throw Error('CTC 출력 모양과 공식 문자 사전 불일치: '+dims.join('×')+' / 사전 '+dict.length);
+ const [_,steps,classes]=dims;
+ let past=-1,text='',sum=0,n=0,probability=true;
+ for(let t=0;t<steps;t++){
+  let id=0,max=-Infinity,total=0,min=Infinity;const offset=t*classes;
+  for(let j=0;j<classes;j++){const v=data[offset+j];if(!Number.isFinite(v))throw Error('CTC 출력에 비정상 수치가 있습니다.');total+=v;min=Math.min(min,v);if(v>max){max=v;id=j;}}
+  if(!Number.isFinite(max))throw Error('CTC 출력에 유효한 값이 없습니다.');
+  if(min<-.0001||max>1.0001||Math.abs(total-1)>.03)probability=false;
+  if(id!==0&&id!==past){text+=dict[id];sum+=max;n++;}
+  past=id;
+ }
+ return {text:text.normalize('NFC').trim(),confidence:n&&probability?Math.min(1,Math.max(0,sum/n)):null,tokens:n};
+}
+function paddleWorkerMain(){
+ let session,dict;
+ const progress=message=>self.postMessage({kind:'progress',message});
+ const fetchFile=async(url,type)=>{const response=await fetch(url,{credentials:'omit',cache:'force-cache',redirect:'follow'});if(!response.ok)throw Error('HTTP '+response.status+' · '+type);return response;};
+ self.onmessage=async ev=>{
+  const msg=ev.data,{id,kind}=msg;
+  try{
+   if(kind==='init'){
+    const settings=msg.settings;
+    progress('PaddleOCR 실행 라이브러리 준비 중…');
+    importScripts(settings.ort+'ort.min.js',settings.yaml);
+    if(!self.ort||!self.jsyaml)throw Error('ONNX Runtime 또는 YAML 파서가 로드되지 않았습니다.');
+    self.ort.env.wasm.numThreads=1;self.ort.env.wasm.proxy=false;self.ort.env.wasm.wasmPaths=settings.ort;
+    progress(msg.localYaml?'선택한 모델 설정 읽는 중…':'한국어 모델 설정과 문자 사전 다운로드 중…');
+    const config=self.jsyaml.load(msg.localYaml?await msg.localYaml.text():await (await fetchFile(settings.base+'inference.yml','설정')).text());
+    dict=paddleDictionary(config);
+    progress(msg.localModel?'선택한 공식 ONNX 모델 파일 읽는 중…':'공식 한국어 ONNX 모델 약 13.4MB 다운로드 중…');
+    const bytes=msg.localModel?await msg.localModel.arrayBuffer():await (await fetchFile(settings.base+'inference.onnx','모델')).arrayBuffer();
+    if(bytes.byteLength<10_000_000||bytes.byteLength>40_000_000)throw Error('모델 파일 크기 이상: '+bytes.byteLength);
+    progress('모델 무결성 확인 및 실행 준비 중…');
+    if(!self.crypto?.subtle)throw Error('HTTPS 브라우저의 Web Crypto 지원이 필요합니다.');
+    const digest=Array.from(new Uint8Array(await self.crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+    if(digest!==settings.sha256)throw Error('ONNX 모델 SHA-256 불일치: 파일을 실행하지 않습니다.');
+    session=await self.ort.InferenceSession.create(new Uint8Array(bytes),{executionProviders:['wasm'],graphOptimizationLevel:'all'});
+    if(session.inputNames.length!==1||session.outputNames.length!==1)throw Error('지원하지 않는 모델 입력/출력 개수');
+    self.postMessage({id,kind:'result',result:{input:session.inputNames[0],output:session.outputNames[0],classes:dict.length,bytes:bytes.byteLength,sha256:digest}});
+   }else if(kind==='infer'){
+    if(!session||!dict)throw Error('모델이 초기화되지 않았습니다.');
+    const width=msg.width,values=msg.values;
+    if(!Number.isInteger(width)||width<320||width>3200||!(values instanceof Float32Array)||values.length!==3*48*width)throw Error('OCR 입력 크기가 모델 사양과 다릅니다.');
+    const x=new self.ort.Tensor('float32',values,[1,3,48,width]);let outputs;
+    try{
+     outputs=await session.run({[session.inputNames[0]]:x});
+     const tensor=outputs[session.outputNames[0]];
+     if(!tensor)throw Error('OCR 모델에서 출력이 없습니다.');
+     const result=paddleDecode(tensor.data,tensor.dims,dict);
+     self.postMessage({id,kind:'result',result:{...result,dims:[...tensor.dims]}});
+    }finally{try{x.dispose?.()}catch{}if(outputs)for(const value of Object.values(outputs))try{value.dispose?.()}catch{}}
+   }else throw Error('알 수 없는 OCR 작업');
+  }catch(e){self.postMessage({id,kind:'error',message:(e?.name||'Error')+': '+(e?.message||String(e))});}
+ };
+}
+function paddleCreateClient(progress,guard){
+ // A single-thread Worker isolates OCR from the UI and is terminated on cancel/failure.
+ const script=[paddleDictionary.toString(),paddleDecode.toString(),'('+paddleWorkerMain.toString()+')();'].join('\n');
+ const url=URL.createObjectURL(new Blob([script],{type:'text/javascript'}));
+ let worker;
+ try{worker=new Worker(url);}catch(e){URL.revokeObjectURL(url);throw e}
+ let seq=0,closed=false,pending=null;
+ const fail=e=>{if(pending){const p=pending;pending=null;clearTimeout(p.timer);p.reject(e);}};
+ worker.onmessage=e=>{const m=e.data;if(closed||guard.cancelled)return;if(m.kind==='progress'){progress(m.message);return;}if(!pending||m.id!==pending.id)return;const p=pending;pending=null;clearTimeout(p.timer);if(m.kind==='error')p.reject(Error(m.message));else if(m.kind==='result')p.resolve(m.result);else p.reject(Error('잘못된 OCR Worker 응답'));};
+ worker.onerror=e=>fail(Error('PaddleOCR Worker 실패: '+(e.message||'라이브러리 또는 WASM 초기화 오류')));
+ worker.onmessageerror=()=>fail(Error('PaddleOCR Worker 메시지 오류'));
+ return {
+  request(kind,body,ms,transfer=[]){
+   if(closed||guard.cancelled)return Promise.reject(Error('취소됨'));
+   if(pending)return Promise.reject(Error('OCR Worker 중복 요청'));
+   return new Promise((resolve,reject)=>{const id=++seq;pending={id,resolve,reject,timer:setTimeout(()=>fail(Error(kind==='init'?'신규 OCR 초기화 시간 초과':'신규 OCR 인식 시간 초과')),ms)};try{worker.postMessage({id,kind,...body},transfer);}catch(e){fail(e);}});
+  },
+  close(){if(closed)return;closed=true;fail(Error('OCR Worker 종료'));worker.terminate();URL.revokeObjectURL(url);}
+ };
+}
+// The physical text-line geometry (not the recognized text) comes from v0.7.
+// Crop only the actual option body; infer the ordinal from the verified ring position.
+// v1.2: detect an actual two-column, two-row block of four circled options.
+// Keep logical cell crops separate from physical rows; never crop a stem as a choice.
+function paddleGridMarker(gray,w,h,r,xs){
+ if(xs.length<2)return null;
+ const hh=r.y1-r.y0,a=xs[0][0];let b=xs[0][1],j=1;
+ while(j<xs.length&&xs[j][0]-b<=hh*.09&&xs[j][1]-a<=hh*1.24){b=xs[j][1];j++;}
+ const body=xs[j]?.[0],ww=b-a;
+ if(!Number.isFinite(body)||ww<hh*.43||ww>hh*1.36||body-b<hh*.10||body-b>hh*1.35)return null;
+ // Sample circumference. Both half outlines have to exist; arbitrary Hangul
+ // or a long underline cannot supply four independently aligned markers.
+ const top=Math.max(0,r.y0-Math.round(hh*.18)),bottom=Math.min(h,r.y1+Math.round(hh*.18));
+ let y0=bottom,y1=top;
+ for(let y=top;y<bottom;y++){let n=0;for(let x=a;x<b;x++)if(gray[y*w+x]<230)n++;if(n>=Math.max(1,ww*.075)){y0=Math.min(y0,y);y1=Math.max(y1,y+1)}}
+ if(y1<=y0||ww/(y1-y0)<.51||ww/(y1-y0)>1.5)return null;
+ const cx=(a+b-1)/2,cy=(y0+y1-1)/2,rx=(ww-1)/2,ry=(y1-y0-1)/2;
+ let n=0,quadrants=[0,0,0,0];
+ for(let i=0;i<24;i++){const angle=Math.PI*2*i/24;let hit=false;for(const k of [.70,.80,.90,1,1.08]){const x=Math.round(cx+Math.cos(angle)*rx*k),y=Math.round(cy+Math.sin(angle)*ry*k);if(x>=0&&x<w&&y>=0&&y<h&&gray[y*w+x]<230){hit=true;break}}
+ if(hit){n++;quadrants[Math.floor(i/6)]++}}
+ return n>=17&&quadrants.every(v=>v>=3)?{x0:a,x1:b,bodyX:body,y0,y1,coverage:n}:null;
+}
+function paddleGridPair(gray,layout,r){
+ const {w,h,typical}=layout,hh=r.h;
+ if(!Number.isFinite(hh)||hh<typical*.42||hh>typical*1.7)return null;
+ let split=-1,best=0;
+ for(let j=1;j<r.xs.length;j++){
+  const gap=r.xs[j][0]-r.xs[j-1][1];
+  if(gap>Math.max(w*.075,hh*2.30)&&gap>best){best=gap;split=j;}
+ }
+ if(split<0)return null;
+ const a=r.xs.slice(0,split),b=r.xs.slice(split),left=paddleGridMarker(gray,w,h,r,a),right=paddleGridMarker(gray,w,h,r,b);
+ if(!left||!right||right.x0-left.x0<w*.24||right.x0-left.x0>w*.83)return null;
+ if(a.at(-1)[1]-left.bodyX<hh*.45||b.at(-1)[1]-right.bodyX<hh*.45)return null;
+ const mid=Math.round((a.at(-1)[1]+right.x0)/2);
+ return [{...r,x0:a[0][0],x1:a.at(-1)[1],ring:left,xs:a,cellLeft:layout.box.x0,cellRight:mid},
+         {...r,x0:b[0][0],x1:b.at(-1)[1],ring:right,xs:b,cellLeft:mid,cellRight:layout.box.x1}];
+}
+// Search uncovered gaps within the stem. Lower projection threshold locally on
+// short printed fragments, with a text-sized height, width and ink gate.
+function paddleRecoverStemGaps(gray,layout,stem,firstChoice){
+ const {w,h,typical:t}=layout,cut=layout.threshold;
+ const rows=[],left=Math.max(layout.box.x0,Math.floor(Math.min(...stem.filter(r=>r.x0>w*.006).map(r=>r.x0),firstChoice.x0)-t*.55));
+ const right=Math.min(layout.box.x1,Math.ceil(left+t*7));
+ if(!Number.isFinite(left)||right-left<t)return stem;
+ for(let i=0;i<stem.length;i++){
+  const prev=stem[i],next=stem[i+1]||firstChoice;rows.push(prev);
+  const from=Math.max(0,prev.y1+Math.round(t*.09)),to=Math.min(h,next.y0-Math.round(t*.09));
+  if(to-from<t*.55||to-from>t*5)continue;
+  const p=new Uint32Array(to-from);
+  for(let y=from;y<to;y++)for(let x=left;x<right;x++)p[y-from]+=+(gray[y*w+x]<cut);
+  const bands=runs(p.length,i=>p[i]>=Math.max(2,Math.round(t*.13)),Math.max(1,Math.round(t*.18)));
+  for(const [a,b] of bands){
+   const y0=from+a,y1=from+b,hh=b-a;
+   if(hh<t*.40||hh>t*1.5)continue;
+   const cols=new Uint16Array(right-left);let ink=0,outside=0;
+   for(let y=y0;y<y1;y++)for(let x=layout.box.x0;x<layout.box.x1;x++)if(gray[y*w+x]<cut){if(x>=left&&x<right){cols[x-left]++;ink++;}else outside++;}
+   const xs=runs(cols.length,i=>cols[i]>=Math.max(1,Math.round(hh*.06)),0).map(([x,z])=>[x+left,z+left]);
+   if(!xs.length)continue;
+   const x0=xs[0][0],x1=xs.at(-1)[1],ww=x1-x0;
+   if(ww<hh*.65||ww>t*5.5||x0>left+t*1.3||ink<t*t*.085||outside>ink*.50||xs.length<2)continue;
+   rows.push({x0,x1,y0,y1,h:hh,xs,ink,recoveredShort:true});
+  }
+ }
+ return rows.sort((a,b)=>a.y0-b.y0);
+}
+function paddleGridPlan(base,gray){
+ const rows=base.rows,t=base.typical;
+ if(rows.length<3||!Number.isFinite(t)||t<5)return null;
+ // A grid must be two adjacent bands, with four rim shapes and vertically
+ // aligned marker positions. Allow later text (e.g. explanation) separately.
+ for(let i=1;i+1<rows.length;i++){
+  const p=paddleGridPair(gray,base,rows[i]),q=paddleGridPair(gray,base,rows[i+1]);
+  if(!p||!q)continue;
+  if(rows[i+1].y0-rows[i].y1>t*2.5||rows[i+1].y0<=rows[i].y0)continue;
+  if(p.some((c,k)=>Math.abs(c.ring.x0-q[k].ring.x0)>t*.65||Math.abs(c.ring.bodyX-q[k].ring.bodyX)>t*.8))continue;
+  const stem=paddleRecoverStemGaps(gray,base,rows.slice(0,i),rows[i]);
+  const all=[...stem,...p,...q,...rows.slice(i+2)];if(all.length>24)continue;const choices=[stem.length,stem.length+1,stem.length+2,stem.length+3];
+  const plans=all.map((r,k)=>{
+   const cell=choices.includes(k),prev=[...all.slice(0,k)].reverse().find(z=>z.y0<r.y0),next=all.slice(k+1).find(z=>z.y0>r.y0);
+   const padY=Math.max(1,Math.round(r.h*.15)),padX=Math.max(2,Math.round(r.h*.18));
+   const bounds={x0:Math.max(cell?r.ring.x1+1:base.box.x0,(cell?r.ring.bodyX:r.x0)-padX),
+     x1:Math.min(cell?r.cellRight:base.box.x1,r.x1+padX),
+     y0:Math.max(base.box.y0,prev?Math.floor((prev.y1+r.y0)/2):base.box.y0,r.y0-padY),
+     y1:Math.min(base.box.y1,next?Math.ceil((next.y0+r.y1)/2):base.box.y1,r.y1+padY)};
+   // No recognized marker text in the body crop. The four rim positions
+   // establish row-major ordinal numbering (left to right, top to bottom).
+   if(bounds.x1<=bounds.x0||bounds.y1<=bounds.y0)throw Error('2열 보기 좌표가 비어 있습니다.');
+   const label=(!cell&&k>=stem.length+4&&base.photo)?reverseLabelBox(gray,base.w,r,base.threshold):null;
+   if(label&&label.label.x1>label.label.x0&&label.body.x1>label.body.x0)return {parts:[{box:label.label,reverse:true},{box:{...bounds,x0:Math.max(bounds.x0,label.body.x0-1)},reverse:false}],choice:false};
+   return {parts:[{box:bounds,reverse:false}],choice:cell};
+  });
+  return {...base,rows:all,choices,tailStart:stem.length+4,grid:true,gridStem:stem.length,gridRecovered:stem.filter(r=>r.recoveredShort).length,reliable:true,gridPlans:plans};
+ }
+ return null;
+}
+// Prevent legacy one-column numbering on an unverified repeated wide gap.
+function paddleSuspectGrid(layout){
+ const {rows,w,typical:t}=layout;
+ if(!Number.isFinite(t))return false;
+ const wide=r=>r.xs?.slice(1).some((x,i)=>x[0]-r.xs[i][1]>Math.max(w*.075,r.h*2.30)&&x[0]-r.x0>w*.24);
+ return rows.some((r,i)=>i>0&&i+1<rows.length&&wide(r)&&wide(rows[i+1]));
+}
+function paddleResolveLayout(base,ac){
+ // Only promote a second path with positive geometry evidence, so one-column
+ // inputs (including the previously passing 17) keep their exact old plans.
+ const grid=paddleGridPlan(base,ac.gray);
+ if(grid)return grid;
+ if(ac.otherGray&&base.photo&&(base.choices.length!==4||paddleSuspectGrid(base))){
+  const other=analyzePhotoLayout(ac.otherGray,base.w,base.h),alternative=paddleGridPlan(other,ac.otherGray);
+  if(alternative)return alternative;
+ }
+ if(paddleSuspectGrid(base))throw Error('가로 배열 보기 구조를 확인하지 못했습니다. 원문을 더 선명하게 촬영하거나 직접 입력하세요. 잘못된 번호/누락을 방지하기 위해 자동 반영하지 않습니다.');
+ return base;
+}
+function paddleGridPrompt(texts,layout){
+ // Printed Korean paragraph wraps can split a word at the paper margin.
+ // Join only near a shared right margin, with aligned continuation starts.
+ // Keep other physical line breaks; never change recognized internal spaces.
+ const stem=layout.rows.slice(0,layout.gridStem),long=stem.filter(r=>r.x1-r.x0>layout.w*.43);
+ const right=median(long.map(r=>r.x1)),left=median(stem.filter(r=>!r.recoveredShort&&r.x0>layout.w*.006).map(r=>r.x0));
+ const t=layout.typical;let out=texts[0]?.text||'';
+ for(let i=1;i<stem.length;i++){
+  const prev=stem[i-1],row=stem[i],a=texts[i-1].text,b=texts[i].text;
+  const wraps=prev.x1-prev.x0>layout.w*.43&&Math.abs(prev.x1-right)<=t*.85&&(!Number.isFinite(left)||Math.abs(row.x0-left)<=t*1.1);
+  // Geometry suggests a hard wrap; keep printed punctuation/Latin units intact.
+  const join=wraps&&/[가-힣]$/.test(a)&&/^[가-힣]/.test(b)?'':wraps?' ':'\n';
+  out+=join+b;
+ }
+ return out;
+}
+
+function paddleRowPlan(layout,gray,i){
+ const r=layout.rows[i],isChoice=layout.choices.includes(i),body=isChoice?r.ring?.bodyX:r.x0;
+ if(!Number.isFinite(body))throw Error('보기 본문 위치 미확인');
+ const padX=Math.max(1,Math.round(r.h*.08)),padY=Math.max(1,Math.round(r.h*.10)),Bounds=layout.box;
+ const b={x0:Math.max(isChoice?r.ring.x1+1:Bounds.x0,body-padX),x1:Math.min(Bounds.x1,r.x1+padX),y0:Math.max(Bounds.y0,i?Math.floor((layout.rows[i-1].y1+r.y0)/2):Bounds.y0,r.y0-padY),y1:Math.min(Bounds.y1,i+1<layout.rows.length?Math.ceil((layout.rows[i+1].y0+r.y1)/2):Bounds.y1,r.y1+padY)};
+ const label=(!isChoice&&layout.photo)?reverseLabelBox(gray,layout.w,r,layout.threshold):null;
+ const valid=z=>z&&z.x1>z.x0&&z.y1>z.y0;
+ if(!valid(b))throw Error('잘못된 OCR 줄 좌표');
+ if(label&&valid(label.label)&&valid(label.body))return {parts:[{box:label.label,reverse:true},{box:{...b,x0:Math.max(b.x0,label.body.x0-1)},reverse:false}],choice:isChoice};
+ return {parts:[{box:b,reverse:false}],choice:isChoice};
+}
+// BGR CHW float32, normalized to [-1,1] with zero-valued model padding.
+// Kept as pure function for pixel-level tests.
+function paddleTensorFromRGBA(rgba,resizedWidth,width,height=48){
+ if(width<resizedWidth||rgba.length!==4*resizedWidth*height)throw Error('입력 픽셀 크기 불일치');
+ const plane=height*width,values=new Float32Array(3*plane);
+ for(let y=0;y<height;y++)for(let x=0;x<resizedWidth;x++){const i=(y*resizedWidth+x)*4,j=y*width+x;values[j]=rgba[i+2]/127.5-1;values[plane+j]=rgba[i+1]/127.5-1;values[2*plane+j]=rgba[i]/127.5-1;}
+ return values;
+}
+function paddleInverseRGBA(rgba){
+ // Isolate truly reverse-color labels. Percentile stretch uses only this crop.
+ const hist=new Uint32Array(256),n=rgba.length/4;
+ for(let i=0;i<rgba.length;i+=4)hist[Math.round(255-(.299*rgba[i]+.587*rgba[i+1]+.114*rgba[i+2]))]++;
+ const pct=q=>{let seen=0;for(let i=0;i<256;i++)if((seen+=hist[i])>=n*q)return i;return 255};
+ const lo=pct(.04),hi=pct(.90),stretch=hi-lo>=15;
+ for(let i=0;i<rgba.length;i+=4){const g=255-(.299*rgba[i]+.587*rgba[i+1]+.114*rgba[i+2]);const v=stretch?Math.max(0,Math.min(255,(g-lo)*255/(hi-lo))):g;rgba[i]=rgba[i+1]=rgba[i+2]=v;}
+ return rgba;
+}
+function paddleLineTensor(source,part){
+ const {box:b,reverse}=part,sw=b.x1-b.x0,sh=b.y1-b.y0;
+ if(sw<=0||sh<=0)throw Error('줄 영역이 비어 있습니다.');
+ // The model's own configuration specifies 48 px high / default width 320 / max 3200.
+ // Keep the line ratio. A small white border (2 px) guards against clipped edge glyphs.
+ const H=48,margin=2,contentWidth=Math.max(1,Math.min(3196,Math.ceil((H-2*margin)*sw/sh))),rw=contentWidth+2*margin,width=Math.max(320,Math.min(3200,Math.ceil(rw/32)*32));
+ const canvas=imgCanvas(rw,H);
+ try{
+  const ctx=canvas.getContext('2d',{willReadFrequently:true});if(!ctx)throw Error('Canvas를 사용할 수 없습니다.');
+  ctx.fillStyle='#fff';ctx.fillRect(0,0,rw,H);
+  ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(source,b.x0,b.y0,sw,sh,margin,margin,contentWidth,H-2*margin);
+  if(reverse){const inner=ctx.getImageData(margin,margin,contentWidth,H-2*margin);paddleInverseRGBA(inner.data);ctx.putImageData(inner,margin,margin);}
+  const image=ctx.getImageData(0,0,rw,H);return {width,values:paddleTensorFromRGBA(image.data,rw,width,H)};
+ }finally{freeCanvas(canvas)}
+}
+function paddleVariants(ac){
+ const list=[{id:'original',label:'원본',canvas:ac.originalCanvas||ac.canvas}];
+ if(ac.photo&&ac.canvas!==list[0].canvas)list.push({id:'contrast',label:'명암·색 표시 완화',canvas:ac.canvas});
+ if(ac.restoredCanvas&&ac.restorationOK)list.push({id:'restored',label:'필기 흔적 완화',canvas:ac.restoredCanvas});
+ return list;
+}
+function paddleAssemble(rows,layout){
+ // Missing rows/parts remain visible and disable application. Never borrow the old OCR
+ // text to make a new engine look complete, and never make up answer numbers.
+ const missing=rows.filter(r=>!r.complete).map(r=>r.index+1),texts=rows.map(r=>({text:r.text||(r.complete?'':'[미인식 '+(r.index+1)+'행]')}));
+ const text=layout.grid?[paddleGridPrompt(texts,layout),...layout.choices.map((r,i)=>CIRCLES[i]+' '+texts[r].text),...texts.slice(layout.tailStart).map(r=>r.text)].join('\n'):buildRows(texts,layout.choices,layout.tailStart??rows.length);
+ return {text,complete:missing.length===0&&!!text.trim(),missing};
+}
+// Scores are token-confidence summaries, NOT measured accuracy.
+// Require all parts (including reversed labels) to meet the conservative gate.
+// A missing/unknown/low score causes comparison, never semantic repair.
+const PADDLE_ORIGINAL_MIN=.94;
+function paddleScore(parts){
+ const values=parts.map(p=>p.confidence);
+ if(!values.length||values.some(x=>typeof x!=='number'||!Number.isFinite(x)||x<0||x>1))return {min:null,mean:null};
+ return {min:Math.min(...values),mean:values.reduce((sum,x)=>sum+x,0)/values.length};
+}
+function paddleOriginalStrong(item){
+ return item?.id==='original'&&item.complete&&Number.isFinite(item.score?.min)&&item.score.min>=PADDLE_ORIGINAL_MIN;
+}
+function paddlePreferred(items){
+ // Keep original when complete, irrespective of the competing model scores.
+ // If original is incomplete, choose a whole complete alternative, never splice.
+ const original=items.find(x=>x.id==='original');
+ return (original?.complete?original:null)||items.find(x=>x.complete)||original||items[0]||null;
+}
+function paddleScoreText(score){
+ return score?.min===null||!Number.isFinite(score?.min)?'모델 점수 미확인':'모델 평균 '+Math.round(score.mean*100)+'점 / 최저 '+Math.round(score.min*100)+'점';
+}
+async function runPaddleOCR(source,forcePhoto,onVariant,localFiles=null,compareAll=false){
+ const started=performance.now(),guard={cancelled:false};let ac,client,calls=0;
+ const result=[];ocrAbort=guard;guard.signal=new Promise((_,reject)=>{guard.rejectCancel=reject});guard.signal.catch(()=>{});
+ const check=()=>{if(guard.cancelled)throw Error('취소됨');if(performance.now()-started>240000)throw Error('신규 OCR 전체 제한 시간 초과');};
+ const work=(kind,payload,limit,transfer=[])=>{check();return Promise.race([client.request(kind,payload,Math.min(limit,Math.max(1,240000-(performance.now()-started))),transfer),guard.signal]);};
+ const notify=message=>{if(!guard.cancelled)setOCRStatus(message);};
+ try{
+  notify('PaddleOCR · 원본 및 물리적 줄 분석 중…');ac=await analysisCanvas(source);
+  const baseLayout=selectOCRLayout(ac,forcePhoto,true);const layout=paddleResolveLayout(baseLayout,ac);check();
+  if(layout.grid)appendOCRLog('v1.2 2열 보기 확인: 지문 '+layout.gridStem+'행 (짧은 줄 '+layout.gridRecovered+'개 복구), 원형 위치 4개, 좌→우·상→하 개별 보기 인식');
+  appendOCRLog('v1.2 PaddleOCR | 한국어 PP-OCRv5 ONNX / 원본 우선 / 공백·문장부호 보존 | '+layout.rows.length+'행 / '+layout.choices.length+'개 원형 번호 / '+(layout.reliable?'구조 가능':'구조 미확인'));
+  if(ac.photo)try{publishOCRPreviews(ac,true)}catch(e){appendOCRLog('전처리 미리보기 표시 실패: '+(e.message||e));}
+  if(!layout.reliable||!layout.rows.length||layout.rows.length>24)throw Error('신규 OCR은 물리적 줄 구조가 확인된 한 문제 사진만 지원합니다. 한 문제를 선명하게 촬영하거나 기존 OCR을 이용하세요.');
+  const plans=layout.grid?layout.gridPlans:layout.rows.map((r,i)=>paddleRowPlan(layout,ac.gray,i));
+  const variants=paddleVariants(ac);if(ac.restoredCanvas&&!ac.restorationOK)appendOCRLog('복원 영상 구조 불일치: 신규 OCR 후보에서 제외');
+  const anticipated=variants.length*plans.reduce((n,p)=>n+p.parts.length,0);
+  if(anticipated>100)throw Error('비교할 줄이 너무 많습니다. 한 문제씩 촬영하세요.');
+  client=paddleCreateClient(notify,guard);
+  const model=await work('init',{settings:PADDLE_MODEL,...(localFiles||{})},130000);
+  appendOCRLog('신규 OCR 실제 모델 초기화 성공: '+PADDLE_MODEL.name+' / 입력 '+model.input+' / 출력 '+model.output+' / CTC 사전 '+model.classes+'개 / '+model.bytes+'바이트 / SHA-256 확인');
+  // paddleVariants already orders original, contrast, restored. Recognize original
+  // exactly as in v0.9; no text cleanup, spelling dictionary or space reconstruction.
+  // If original is complete/strong, avoid unnecessary additional inferences.
+  for(const v of variants){
+   const rows=[],scores=[];const variantStart=performance.now();
+   for(let i=0;i<plans.length;i++){
+    const partResults=[];
+    for(const [j,part] of plans[i].parts.entries()){
+     check();notify('PaddleOCR · '+v.label+' '+(i+1)+'/'+plans.length+'행 ('+(calls+1)+'/'+anticipated+'회)');
+     const input=paddleLineTensor(v.canvas,part);
+     const datum=await work('infer',input,35000,[input.values.buffer]);calls++;
+     const text=String(datum.text||'').trim();
+     partResults.push({...datum,text});scores.push(datum);
+     appendOCRLog('신규 OCR ['+v.label+' / '+(i+1)+'행'+(plans[i].parts.length>1?' '+(j+1)+'부':'')+' / '+(datum.confidence===null?'점수 미확인':Math.round(datum.confidence*100)+'점')+' / 출력 '+datum.dims.join('×')+'] '+(text||'(미인식)'));
+    }
+    const complete=partResults.every(p=>p.text.trim()),text=partResults.map((p,i)=>p.text||('[미인식 '+(i+1)+'부]')).join(' ');
+    rows.push({index:i,text,complete});
+   }
+   const assembled=paddleAssemble(rows,layout);
+   const item={id:v.id,label:v.label,...assembled,score:paddleScore(scores),rows:rows.length,numbers:layout.choices.length,seconds:((performance.now()-variantStart)/1000).toFixed(1)};
+   result.push(item);onVariant?.(item);appendOCRLog('신규 OCR 후보 완료: '+v.label+' / '+item.seconds+'초 / '+(item.complete?'전체 행 반환':'일부 미인식 '+item.missing.join(','))+' / '+paddleScoreText(item.score)+'\n'+item.text);
+   if(item.id==='original'){
+    if(!compareAll&&paddleOriginalStrong(item)){
+     appendOCRLog('v1.0 원본 우선: 모든 영역 반환, 모든 인식 부분 점수 94점 이상 → 원본 공백·문장부호 그대로 유지, 전처리 후보 추가 인식 생략 (정확도 보장 아님)');
+     break;
+    }
+    appendOCRLog('v1.0 전처리 비교: '+(compareAll?'사용자 선택':'원본 미인식 또는 점수 낮음/미확인')+' / 가능 후보 '+Math.max(0,variants.length-1)+'개');
+   }
+  }
+  return result;
+ }catch(e){if(result.length&&!guard.cancelled){result.interrupted=e.message||String(e);appendOCRLog('신규 OCR 추가 비교 중단: '+result.interrupted);return result;}throw e;}
+ finally{
+  client?.close();guard.cancelled=true;if(ocrAbort===guard)ocrAbort=null;
+  for(const c of new Set([ac?.canvas,ac?.originalCanvas,ac?.otherCanvas,ac?.restoredCanvas].filter(Boolean)))freeCanvas(c);
+  appendOCRLog('신규 OCR 종료 / '+calls+'회 / '+((performance.now()-started)/1000).toFixed(1)+'초 / 완료 후보 '+result.length+'개 (인식 단계 종료)');
+ }
+}
+
+// v1.1 UI: one editable final text field. Preserve the v1.0 engine and preferred-candidate policy.
+let paddleComparison={source:null,items:[],appliedId:''};
+function clearPaddleComparison(){
+ paddleComparison={source:null,items:[],appliedId:''};
+ const choice=$('paddleChoice'),select=$('paddleVariant');
+ if(choice){choice.hidden=true;select.replaceChildren();const empty=document.createElement('option');empty.value='';empty.textContent='인식 후보 선택';select.append(empty);select.value='';$('paddleMeta').textContent='';}
+}
+function updatePaddleControls(){
+ if(!$('paddleOCR'))return;
+ $('paddleOCR').disabled=busy||(!editing&&records.length>=LIMIT);
+ $('paddleCompareAll').disabled=busy;$('paddleLocalOnnx').disabled=busy;$('paddleLocalYaml').disabled=busy;$('paddleClearFiles').disabled=busy;
+ const valid=paddleComparison.source===draft.question&&paddleComparison.items.some(r=>r.complete&&r.text?.trim());
+ $('paddleVariant').disabled=busy||!valid;
+}
+function renderPaddleChoice(){
+ const items=paddleComparison.items;
+ const valid=paddleComparison.source===draft.question&&items.some(r=>r.complete&&r.text?.trim());
+ // A successful single candidate needs no selector. Reveal it only for multiple
+ // candidates or when a complete candidate was not automatically applied.
+ $('paddleChoice').hidden=!valid||(items.length===1&&!!paddleComparison.appliedId);
+ $('paddleVariant').value=paddleComparison.appliedId||'';
+ const item=items.find(r=>r.id===paddleComparison.appliedId);
+ $('paddleMeta').textContent=item?item.rows+'행 · '+item.numbers+'개 원형 번호(위치 추정) · '+paddleScoreText(item.score)+' · 원문과 대조하세요.':'선택하면 음성 문자에 반영됩니다. 원문과 대조하세요.';
+ updatePaddleControls();
+}
+function addPaddleResult(item){
+ if(paddleComparison.source!==draft.question)return;
+ paddleComparison.items.push(item);
+ const option=document.createElement('option');option.value=item.id;
+ option.disabled=!item.complete||!item.text?.trim();
+ option.textContent=item.label+(item.id==='original'?' (우선 확인)':'')+(option.disabled?' (미인식 영역 있음)':'');
+ $('paddleVariant').append(option);
+ // Never modify the editable speech field until the recognition run has finished.
+}
+function applyPaddleCandidate(item){
+ if(paddleComparison.source!==draft.question||!item?.complete||!item.text?.trim()||!paddleComparison.items.includes(item))return false;
+ const current=$('speechText').value;
+ if(current.trim()&&current!==item.text&&!confirm('기존 음성 문자를 새 인식 결과로 교체할까요?'))return false;
+ $('speechText').value=item.text;
+ paddleComparison.appliedId=item.id;
+ appendOCRLog('v1.2 음성 문자 반영: '+item.label+' / 원문 대조 필요');
+ return true;
+}
+$('paddleVariant').onchange=()=>{
+ if(busy||paddleComparison.source!==draft.question){renderPaddleChoice();return;}
+ const item=paddleComparison.items.find(r=>r.id===$('paddleVariant').value);
+ if(item){
+  if(applyPaddleCandidate(item))setOCRStatus(item.label+' 후보를 음성 문자에 반영했습니다. 원문과 대조하세요.');
+  else setOCRStatus('기존 음성 문자를 유지합니다.');
+ }
+ renderPaddleChoice();
+};
+$('speechText').oninput=()=>{
+ const applied=paddleComparison.items.find(r=>r.id===paddleComparison.appliedId);
+ if(applied&&$('speechText').value!==applied.text){paddleComparison.appliedId='';renderPaddleChoice();}
+};
+$('paddleClearFiles').onclick=()=>{if(!busy){$('paddleLocalOnnx').value='';$('paddleLocalYaml').value='';}};
+$('paddleOCR').onclick=async()=>{
+ if(busy||ocrBusy)return;if(!draft.question){setOCRStatus('학습문제 이미지를 먼저 선택하세요.');return;}
+ const source=draft.question,baseline=$('speechText').value,force=$('forcePhotoOCR').checked,compareAll=$('paddleCompareAll').checked;
+ const localModel=$('paddleLocalOnnx').files?.[0],localYaml=$('paddleLocalYaml').files?.[0];
+ if(!!localModel!==!!localYaml){setOCRStatus('직접 지정하려면 공식 모델 파일과 설정 파일 두 개를 모두 선택하세요. 또는 파일 선택을 해제하세요.');return;}
+ const localFiles=localModel?{localModel,localYaml}:null;
+ if(localFiles&&(localModel.size>40000000||localYaml.size>1000000)){setOCRStatus('선택한 모델 파일의 크기가 올바르지 않습니다.');return;}
+ clearPaddleComparison();paddleComparison.source=source;
+ ocrBusy=true;busy=true;update();resetOCRDiag();$('cancelOCR').hidden=false;
+ try{
+  appendOCRLog('OCR v1.2 / v1.0 PaddleOCR 원본 우선 + 2열 보기 구조 / 전처리 전체 비교 '+(compareAll?'선택':'자동 판단')+'\n현재 음성 문자 사본(기존 OCR 또는 사용자 편집):\n'+(baseline||'(없음)'));
+  const candidates=await runPaddleOCR(source,force,addPaddleResult,localFiles,compareAll);
+  if(draft.question!==source)throw Error('학습문제 이미지가 변경되었습니다.');
+  const preferred=paddlePreferred(candidates);
+  if(candidates.interrupted){
+   // An optional comparison failed after at least one candidate was completed.
+   // Keep the previous text. A complete candidate remains explicitly selectable.
+   setOCRStatus('일부 추가 인식이 중단되었습니다. 기존 음성 문자를 유지합니다. '+(candidates.some(r=>r.complete&&r.text?.trim())?'OCR 고급 설정에서 완료 후보를 선택하거나 다시 추출하세요. ':'다시 추출하거나 직접 입력하세요. ')+candidates.interrupted);
+  }else if(!preferred?.complete||!preferred.text?.trim()){
+   setOCRStatus('모든 영역을 인식하지 못했습니다. 기존 음성 문자를 유지합니다. 다시 촬영하거나 OCR 고급 설정의 기존 OCR 또는 직접 입력을 이용하세요.');
+  }else if(applyPaddleCandidate(preferred)){
+   const warning=paddleOriginalStrong(preferred)?'':preferred.id==='original'?' 일부 인식 점수가 낮거나 미확인입니다.':' 원본에서 누락된 영역이 있어 전처리 후보를 사용했습니다.';
+   const compare=candidates.length>1?' 필요하면 OCR 고급 설정에서 후보를 변경하세요.':'';
+   setOCRStatus('문자 추출 완료 · '+preferred.label+' 결과를 음성 문자에 반영했습니다.'+warning+' 원문과 대조해 필요한 부분을 수정하세요.'+compare);
+  }else{
+   setOCRStatus('기존 음성 문자를 유지합니다. 새 인식 결과를 사용하려면 OCR 고급 설정에서 후보를 선택하세요.');
+  }
+ }catch(e){
+  clearPaddleComparison();
+  setOCRStatus(e.message==='취소됨'?'문자 추출을 취소했습니다. 기존 문자를 유지합니다.':'문자 추출 실패: '+describe(e)+' · 기존 문자를 유지합니다. OCR 고급 설정의 기존 OCR 또는 직접 입력을 이용하세요.');
+ }
+ finally{$('cancelOCR').hidden=true;ocrBusy=false;busy=false;update();renderPaddleChoice();}
+};
+
+$('cancelOCR').onclick=()=>{if(ocrAbort){ocrAbort.cancelled=true;ocrAbort.rejectCancel?.(Error('취소됨'));setOCRStatus('문자 추출 취소 중…');}};
+$('ocr').onclick=async()=>{if(busy||ocrBusy)return;if(!draft.question){setOCRStatus('학습문제 이미지를 먼저 선택하세요.');return}
+ if($('speechText').value.trim()&&!confirm('기존 음성 문자를 새 추출 결과로 교체할까요?'))return;
+ clearPaddleComparison();ocrBusy=true;busy=true;update();resetOCRDiag();$('cancelOCR').hidden=false;
+ try{const source=draft.question;const res=await runOCR(source);if(draft.question!==source)throw Error('학습문제 이미지가 변경되었습니다.');if(!res?.text?.trim())throw Error('인식된 문자가 없습니다.');$('speechText').value=res.text;setOCRStatus(res.message);}
+ catch(e){setOCRStatus(e.message==='취소됨'?'문자 추출을 취소했습니다. 기존 문자를 유지합니다.':'문자 추출 실패. 기존 문자는 유지됩니다. 다시 시도하거나 직접 입력하세요. '+describe(e));}
+ finally{$('cancelOCR').hidden=true;ocrBusy=false;busy=false;update();}
+};
+
+// Use explicit Korean readings, not Arabic digits which Korean voice engines may pronounce as native counts.
+function speechForTTS(text){const readings=['','일','이','삼','사','오','육','칠','팔','구','십'];return text.split(/\r?\n/).map(line=>{const m=line.trim().match(/^([①②③④⑤⑥⑦⑧⑨⑩]|\((?:10|[1-9])\)|(?:10|[1-9])\)|(?:10|[1-9])\.(?=\s|[가-힣]))\s*(.+)$/);if(!m)return line.trim();const n=CIRCLES.indexOf(m[1]);const k=n>=0?n+1:Number(m[1].match(/\d+/)?.[0]);return readings[k]+'번, '+m[2]+(/[.!?。！？]$/.test(m[2])?'':'.')}).join('\n')}
+
+
+function openDB(){return new Promise((resolve,reject)=>{const r=indexedDB.open('test-env',1);r.onupgradeneeded=()=>r.result.createObjectStore('content');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
 function store(mode,fn){return new Promise((resolve,reject)=>{const t=db.transaction('content',mode);const r=fn(t.objectStore('content'));t.oncomplete=()=>resolve(r.result);t.onerror=()=>reject(t.error);t.onabort=()=>reject(t.error||new Error('저장 중단'))})}
 function image(blob){return new Promise((resolve,reject)=>{const u=URL.createObjectURL(blob),im=new Image();im.onload=()=>{URL.revokeObjectURL(u);resolve(im)};im.onerror=()=>{URL.revokeObjectURL(u);reject(new Error('이미지를 읽을 수 없습니다.'))};im.src=u})}
 const describe=e=>`${e?.name||'Error'}: ${e?.message||String(e)}`;
@@ -29,21 +1659,21 @@ const nativeGUM=media?.getUserMedia?.bind(media);
 let selectedCamera='',cameraLog=[];
 function rearRank(d){return /back|rear|environment|후면|뒷면/i.test(d.label)?0:/front|user|전면|앞면/i.test(d.label)?2:1}
 async function cameras(){return (await media.enumerateDevices()).filter(d=>d.kind==='videoinput').sort((a,b)=>rearRank(a)-rearRank(b))}
-async function cameraFallback(constraints){if(!constraints?.video)return nativeGUM(constraints);let list=await cameras().catch(()=>[]);let preferred='';try{preferred=preferred||localStorage.getItem('ar-camera-v03')||''}catch{}const tried=new Set();let last;const attempt=async(id)=>{const key=id||'default';if(tried.has(key))return null;tried.add(key);const video=id?{deviceId:{exact:id}}:{facingMode:{ideal:'environment'}};try{const stream=await nativeGUM({video,audio:false});const track=stream.getVideoTracks()[0];if(!track){stream.getTracks().forEach(t=>t.stop());throw Error('영상 트랙 없음')}selectedCamera=track.getSettings().deviceId||id||'';cameraLog.push('카메라 연결: '+(track.label||key));return stream}catch(e){last=e;cameraLog.push(key+': '+describe(e));if(e.name==='NotAllowedError'||e.name==='SecurityError')throw e;return null}};let stream;if(preferred){stream=await attempt(preferred);if(stream)return stream}stream=await attempt('');if(stream)return stream;list=await cameras().catch(()=>list);for(const d of list){if(rearRank(d)===2||!d.deviceId)continue;stream=await attempt(d.deviceId);if(stream)return stream}throw last||Error('사용 가능한 카메라 없음')}
+async function cameraFallback(constraints){if(!constraints?.video)return nativeGUM(constraints);let list=await cameras().catch(()=>[]);let preferred='';try{preferred=preferred||localStorage.getItem('test-env-camera-v01')||''}catch{}const tried=new Set();let last;const attempt=async(id)=>{const key=id||'default';if(tried.has(key))return null;tried.add(key);const video=id?{deviceId:{exact:id}}:{facingMode:{ideal:'environment'}};try{const stream=await nativeGUM({video,audio:false});const track=stream.getVideoTracks()[0];if(!track){stream.getTracks().forEach(t=>t.stop());throw Error('영상 트랙 없음')}selectedCamera=track.getSettings().deviceId||id||'';cameraLog.push('카메라 연결: '+(track.label||key));return stream}catch(e){last=e;cameraLog.push(key+': '+describe(e));if(e.name==='NotAllowedError'||e.name==='SecurityError')throw e;return null}};let stream;if(preferred){stream=await attempt(preferred);if(stream)return stream}stream=await attempt('');if(stream)return stream;list=await cameras().catch(()=>list);for(const d of list){if(rearRank(d)===2||!d.deviceId)continue;stream=await attempt(d.deviceId);if(stream)return stream}throw last||Error('사용 가능한 카메라 없음')}
 
-const bytes=b=>b?.size||0;const id=()=>crypto.randomUUID();function update(){ $('count').textContent=records.length;$('remaining').textContent='추가 가능 '+(LIMIT-records.length)+'개';$('bar').style.width=records.length/LIMIT*100+'%';$('size').textContent='저장 용량 '+((records.reduce((a,r)=>a+bytes(r.target)+bytes(r.question),0)+records.reduce((a,r)=>a+bytes(r.mind),0))/1048576).toFixed(2)+' MB';$('save').disabled=busy||!db||(!editing&&records.length>=LIMIT);document.querySelectorAll('.nav button,.del,.detail,.learn,.pick button').forEach(b=>b.disabled=busy);$('name').disabled=busy;const full=!editing&&records.length>=LIMIT;$('limitNotice').hidden=!full;$('ocr').disabled=busy||full;$('speechText').disabled=busy;$('previewSpeech').disabled=busy; if(full&&page==='create'&&!busy)status('등록 제한: 15개 모두 사용 중');}
+const bytes=b=>b?.size||0;const id=()=>crypto.randomUUID();function update(){$('forcePhotoOCR').disabled=busy; $('count').textContent=records.length;$('remaining').textContent='추가 가능 '+(LIMIT-records.length)+'개';$('bar').style.width=records.length/LIMIT*100+'%';$('size').textContent='저장 용량 '+((records.reduce((a,r)=>a+bytes(r.target)+bytes(r.question),0)+records.reduce((a,r)=>a+bytes(r.mind),0))/1048576).toFixed(2)+' MB';$('save').disabled=busy||!db||(!editing&&records.length>=LIMIT);document.querySelectorAll('.nav button,.del,.detail,.learn,.pick button').forEach(b=>b.disabled=busy);$('name').disabled=busy;const full=!editing&&records.length>=LIMIT;$('limitNotice').hidden=!full;$('ocr').disabled=busy||full;$('speechText').disabled=busy;$('previewSpeech').disabled=busy;updatePaddleControls(); if(full&&page==='create'&&!busy)status('등록 제한: 15개 모두 사용 중');}
 function render(){thumbs.forEach(URL.revokeObjectURL);thumbs=[];$('list').replaceChildren();if(!records.length)$('list').textContent='등록된 콘텐츠가 없습니다.';for(const r of records){const row=document.createElement('div');row.className='item';const im=document.createElement('img');im.className='thumb';im.alt='인지대상';im.src=URL.createObjectURL(r.target);thumbs.push(im.src);im.onclick=()=>detail(r);const b=document.createElement('button');b.className='detail';b.textContent=r.name;b.onclick=()=>detail(r);const d=document.createElement('button');d.className='del';d.textContent='삭제';d.onclick=()=>remove(r);const l=document.createElement('button');l.className='learn';l.textContent='학습';l.onclick=()=>start(r);row.append(im,b,l,d);$('list').append(row)}update()}
-function clearDraft(){for(const k of ['target','question']){const im=$(k+'Preview');if(im.dataset.url)URL.revokeObjectURL(im.dataset.url);im.removeAttribute('src');delete im.dataset.url}draft={};$('speechText').value='';$('ocrStatus').textContent='';cancelSpeech();editing=null;$('name').value='';$('formtitle').textContent='새로운 콘텐츠 제작'}
+function clearDraft(){clearPaddleComparison();$('ocrAdvanced').open=false;$('forcePhotoOCR').checked=false;$('paddleCompareAll').checked=false;for(const k of ['target','question']){const im=$(k+'Preview');if(im.dataset.url)URL.revokeObjectURL(im.dataset.url);im.removeAttribute('src');delete im.dataset.url}draft={};$('speechText').value='';$('ocrStatus').textContent='';resetOCRDiag();cancelSpeech();editing=null;$('name').value='';$('formtitle').textContent='새로운 콘텐츠 제작'}
 function show(p,force=false){if(busy&&!force)return;if(page==='create'&&p!=='create'&&!force&&($('name').value||draft.target||draft.question||$('speechText').value)&&!confirm('저장하지 않은 내용을 취소할까요?'))return;if(page==='create'&&p!=='create')clearDraft();cancelSpeech();page=p;status('');for(const k of ['home','create','help'])$(k).hidden=k!==p;document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));window.scrollTo(0,0);update()}
 for(const [k,label] of [['target','인지대상 이미지'],['question','학습문제 이미지']]){const sec=document.createElement('section');sec.innerHTML=`<h2>${label}</h2><img class="preview" id="${k}Preview" alt="${label}"><div class="placeholder">${label} 등록</div><div class="pick"><button type="button">사진 촬영</button><button type="button">파일 선택</button></div>`;for(const [i,b] of [...sec.querySelectorAll('button')].entries()){const f=document.createElement('input');f.type='file';f.accept='image/*';f.hidden=true;if(i===0)f.setAttribute('capture','environment');sec.append(f);b.onclick=()=>f.click();f.onchange=()=>{if(f.files[0])setDraft(k,f.files[0]);f.value=''}}$('picks').append(sec)}
-function setDraft(k,file){if(busy)return;if(k==='question'){$('speechText').value='';$('ocrStatus').textContent='';}draft[k]=file;const im=$(k+'Preview');if(im.dataset.url)URL.revokeObjectURL(im.dataset.url);im.dataset.url=URL.createObjectURL(file);im.src=im.dataset.url}
+function setDraft(k,file){if(busy)return;if(k==='question'){clearPaddleComparison();$('forcePhotoOCR').checked=false;$('paddleCompareAll').checked=false;$('speechText').value='';$('ocrStatus').textContent='';resetOCRDiag();}draft[k]=file;const im=$(k+'Preview');if(im.dataset.url)URL.revokeObjectURL(im.dataset.url);im.dataset.url=URL.createObjectURL(file);im.src=im.dataset.url}
 document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>show(b.dataset.page));
 function detail(r){if(busy)return;const d=$('dialog');d.replaceChildren();const h=document.createElement('h2');h.textContent=r.name;d.append(h);const u=[];for(const k of ['target','question']){const im=document.createElement('img');im.src=URL.createObjectURL(r[k]);u.push(im.src);d.append(im)}const edit=document.createElement('button');edit.textContent='수정';edit.onclick=()=>{d.close();show('create');editing=r.id;$('formtitle').textContent='콘텐츠 수정';$('name').value=r.name;setDraft('target',r.target);setDraft('question',r.question);$('speechText').value=r.speechText||'';update()};const close=document.createElement('button');close.textContent='닫기';close.onclick=()=>d.close();d.append(edit,close);d.onclose=()=>u.forEach(URL.revokeObjectURL);d.showModal()}
 async function compile(next){if(!next.length)return null;const canvases=[];try{for(const r of next){const im=await image(r.target);const c=document.createElement('canvas');c.width=im.naturalWidth;c.height=im.naturalHeight;c.getContext('2d').drawImage(im,0,0);im.src='';canvases.push(c)}const compiler=new Compiler();$('progress').hidden=false;lastProgress=Date.now();let previous=-1;watch=setInterval(()=>{if(Date.now()-lastProgress>60000)status('처리가 지연되고 있습니다. 잠시 더 기다리세요. 계속 멈추면 새로고침 후 기존 목록을 확인하고 다시 등록하세요.')},5000);await compiler.compileImageTargets(canvases,p=>{if(p>previous){lastProgress=Date.now();previous=p}$('progress').value=p;status('AR 인식 데이터 생성 중 '+Math.round(p)+'%')});const b=new Blob([await compiler.exportData()],{type:'application/octet-stream'});if(!b.size)throw Error('인식 데이터 생성 실패');return b}finally{clearInterval(watch);canvases.forEach(c=>c.width=c.height=1);$('progress').hidden=true}}
 async function commit(next){await store('readwrite',s=>s.put({records:next},'v06'));records=next;render()}
-$('save').onclick=async()=>{if(busy)return;const name=$('name').value.trim();if(!name||!draft.target||!draft.question){status('이름과 이미지 두 장을 등록하세요.');return}if(!editing&&records.length>=LIMIT){status('최대 15개입니다. 암기한 콘텐츠를 삭제하세요.');return}busy=true;update();let t,q;try{status('이미지 최적화 중…');const old=records.find(x=>x.id===editing);if(!old||draft.target!==old.target)t=await normalize(draft.target,1024);if(!old||draft.question!==old.question)q=await normalize(draft.question,1600);const r={id:editing||id(),name,target:t?.blob||old.target,question:q?.blob||old.question,speechText:$('speechText').value.trim()};r.mind=!t&&old?.mind?old.mind:await compile([r]);await commit(editing?records.map(x=>x.id===editing?r:x):[...records,r]);show('home',true);status('저장 완료')}catch(e){status('저장 실패. 기존 목록을 확인하고 이미지 다시 선택 또는 저장 버튼으로 재시도하세요. 계속 실패하면 새로고침하세요.\n'+describe(e))}finally{if(t)t.canvas.width=t.canvas.height=1;if(q)q.canvas.width=q.canvas.height=1;busy=false;update()}};
+$('save').onclick=async()=>{if(busy)return;const name=$('name').value.trim();if(!name||!draft.target||!draft.question){status('이름과 이미지 두 장을 등록하세요.');return}if(!editing&&records.length>=LIMIT){status('최대 15개입니다. 기존 콘텐츠를 삭제하세요.');return}busy=true;update();let t,q;try{status('이미지 최적화 중…');const old=records.find(x=>x.id===editing);if(!old||draft.target!==old.target)t=await normalize(draft.target,1024);if(!old||draft.question!==old.question)q=await normalize(draft.question,1600);const r={id:editing||id(),name,target:t?.blob||old.target,question:q?.blob||old.question,speechText:$('speechText').value.trim()};r.mind=!t&&old?.mind?old.mind:await compile([r]);await commit(editing?records.map(x=>x.id===editing?r:x):[...records,r]);show('home',true);status('저장 완료')}catch(e){status('저장 실패. 기존 목록을 확인하고 이미지 다시 선택 또는 저장 버튼으로 재시도하세요. 계속 실패하면 새로고침하세요.\n'+describe(e))}finally{if(t)t.canvas.width=t.canvas.height=1;if(q)q.canvas.width=q.canvas.height=1;busy=false;update()}};
 async function remove(r){if(busy||!confirm('“'+r.name+'” 콘텐츠를 삭제할까요?'))return;busy=true;update();try{await commit(records.filter(x=>x.id!==r.id));status('삭제 완료')}catch(e){status('삭제 실패: '+describe(e))}finally{busy=false;update()}}
 async function stop(){cancelSpeech();activeRecord=null;$('speakAR').hidden=true;if(ar){try{ar.renderer.setAnimationLoop(null);ar.stop()}catch{}try{ar.renderer.dispose()}catch{}ar=null}resources.forEach(x=>x.dispose());resources=[];urls.forEach(URL.revokeObjectURL);urls=[];for(const el of $('ar').querySelectorAll('video,canvas')){el.srcObject?.getTracks().forEach(t=>t.stop());el.remove()}$('ar').style.display='none';busy=false;update()}
-$('close').onclick=stop;async function start(r){if(busy)return;if(!r.mind){busy=true;update();try{const mind=await compile([r]);const next={...r,mind};await commit(records.map(x=>x.id===r.id?next:x));r=next}catch(e){status('개별 인식 데이터 생성 실패. 다시 학습을 눌러 주세요. '+describe(e));return}finally{busy=false;update()}}busy=true;update();$('ar').style.display='block';$('close').disabled=true;$('hint').textContent='카메라 준비 중…';try{const u=URL.createObjectURL(r.mind);urls.push(u);ar=new MindARThree({container:$('ar'),imageTargetSrc:u,maxTrack:1,uiLoading:'no',uiScanning:'no',uiError:'no'});const {renderer,scene,camera}=ar;for(const [i,item] of [r].entries()){const r=item;const a=ar.addAnchor(i),q=URL.createObjectURL(r.question);urls.push(q);const tex=await new THREE.TextureLoader().loadAsync(q);resources.push(tex);tex.colorSpace=THREE.SRGBColorSpace;const ratio=tex.image.width/tex.image.height,w=Math.min(1,.85*ratio),g=new THREE.PlaneGeometry(w,w/ratio),m=new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide});resources.push(g,m);const mesh=new THREE.Mesh(g,m);mesh.position.z=.02;a.group.add(mesh);a.onTargetFound=()=>{if(activeRecord?.id!==r.id)cancelSpeech();activeRecord=r;$('speakAR').hidden=!r.speechText||!('speechSynthesis' in window);$('hint').textContent=r.name+' · 이미지 인식 성공'};a.onTargetLost=()=>{if(activeRecord?.id===r.id){cancelSpeech();activeRecord=null;$('speakAR').hidden=true;$('hint').textContent='인지대상 이미지를 비추세요.'}}}if(!nativeGUM)throw Error('카메라 API 사용 불가');cameraLog=[];selectedCamera='';const original=media.getUserMedia;try{media.getUserMedia=cameraFallback;if(media.getUserMedia!==cameraFallback)throw Error('카메라 설정 실패');await ar.start()}finally{media.getUserMedia=original}if(selectedCamera)try{localStorage.setItem('ar-camera-v03',selectedCamera)}catch{}renderer.setAnimationLoop(()=>renderer.render(scene,camera));$('hint').textContent='인지대상 이미지를 비추세요.';status('AR 실행 성공')}catch(e){await stop();status('AR 실행 실패: '+describe(e))}finally{$('close').disabled=false}};
+$('close').onclick=stop;async function start(r){if(busy)return;if(!r.mind){busy=true;update();try{const mind=await compile([r]);const next={...r,mind};await commit(records.map(x=>x.id===r.id?next:x));r=next}catch(e){status('개별 인식 데이터 생성 실패. 다시 학습을 눌러 주세요. '+describe(e));return}finally{busy=false;update()}}busy=true;update();$('ar').style.display='block';$('close').disabled=true;$('hint').textContent='카메라 준비 중…';try{const u=URL.createObjectURL(r.mind);urls.push(u);ar=new MindARThree({container:$('ar'),imageTargetSrc:u,maxTrack:1,uiLoading:'no',uiScanning:'no',uiError:'no'});const {renderer,scene,camera}=ar;for(const [i,item] of [r].entries()){const r=item;const a=ar.addAnchor(i),q=URL.createObjectURL(r.question);urls.push(q);const tex=await new THREE.TextureLoader().loadAsync(q);resources.push(tex);tex.colorSpace=THREE.SRGBColorSpace;const ratio=tex.image.width/tex.image.height,w=Math.min(1,.85*ratio),g=new THREE.PlaneGeometry(w,w/ratio),m=new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide});resources.push(g,m);const mesh=new THREE.Mesh(g,m);mesh.position.z=.02;a.group.add(mesh);a.onTargetFound=()=>{if(activeRecord?.id!==r.id)cancelSpeech();activeRecord=r;$('speakAR').hidden=!r.speechText||!('speechSynthesis' in window);$('hint').textContent=r.name+' · 이미지 인식 성공'};a.onTargetLost=()=>{if(activeRecord?.id===r.id){cancelSpeech();activeRecord=null;$('speakAR').hidden=true;$('hint').textContent='인지대상 이미지를 비추세요.'}}}if(!nativeGUM)throw Error('카메라 API 사용 불가');cameraLog=[];selectedCamera='';const original=media.getUserMedia;try{media.getUserMedia=cameraFallback;if(media.getUserMedia!==cameraFallback)throw Error('카메라 설정 실패');await ar.start()}finally{media.getUserMedia=original}if(selectedCamera)try{localStorage.setItem('test-env-camera-v01',selectedCamera)}catch{}renderer.setAnimationLoop(()=>renderer.render(scene,camera));$('hint').textContent='인지대상 이미지를 비추세요.';status('AR 실행 성공')}catch(e){await stop();status('AR 실행 실패: '+describe(e))}finally{$('close').disabled=false}};
 try{db=await openDB();const v=await store('readonly',s=>s.get('v06'));if(v){records=v.records}else{const prev=await store('readonly',s=>s.get('v04'));const old=prev?null:await store('readonly',s=>s.get('current'));records=prev?prev.records:old?[{id:id(),name:old.name,target:old.target,question:old.question,mind:old.mind}]:[];await commit(records)}render();status(records.some(r=>!r.mind)?'기존 콘텐츠를 보존했습니다. 각 콘텐츠 최초 학습 시 개별 인식 데이터를 한 번 생성합니다.':'준비 완료')}catch(e){status('내부 저장소 오류: '+describe(e))}
 </script></body></html>
